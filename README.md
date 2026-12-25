@@ -1,6 +1,10 @@
 # Ruby Academy
 
-**Kết nối Supabase và sao lưu:** xem [SUPABASE-SETUP.md](SUPABASE-SETUP.md). Khi đặt `SUPABASE_URL`, ứng dụng dùng Supabase Auth, Postgres và Storage. Nếu chưa cấu hình, website tiếp tục dùng cơ sở dữ liệu máy chủ hiện có.
+Đăng nhập và đăng ký học viên bằng tên đăng nhập/mật khẩu hoạt động trên cả SQLite lẫn Supabase. Google OAuth đã được gỡ khỏi ứng dụng.
+
+Khu học tập có bài giảng chia theo slide và mục từ vựng với từ loại, nghĩa tiếng Việt, định nghĩa tiếng Anh cùng ví dụ song ngữ. Giáo viên thêm bài giảng và từ mới trong **Quản trị trung tâm**. Định nghĩa mẫu được viết riêng cho Ruby Academy.
+
+Khi đặt `SUPABASE_URL`, ứng dụng dùng Supabase Auth, Postgres và Storage. Nếu chưa cấu hình, dữ liệu lưu trong SQLite trên máy chủ hiện tại; tài khoản không tự đồng bộ sang máy chủ khác.
 
 Cổng học tiếng Anh cho học sinh tiểu học và THCS. Gồm bài học theo cấp độ, thông tin kỳ thi Cambridge, câu hỏi luyện tập, điểm danh, điểm Ruby, đổi quà và trang quản lý giáo viên.
 
@@ -11,9 +15,19 @@ Cần Node.js 22.13 trở lên (đã kiểm tra với Node.js 24).
 1. Mở PowerShell trong thư mục dự án.
 2. Chạy `npm start`.
 3. Mở http://127.0.0.1:3000 .
-4. Lần đầu, lấy mã thiết lập giáo viên hiển thị trong cửa sổ PowerShell. Chọn tên học viên ở góc trên, sau đó chọn **Thiết lập giáo viên**. Tạo tài khoản, đăng nhập và thêm học viên tại **Quản lý trung tâm**.
+4. Website mở trang đăng nhập. Với SQLite lần đầu, đặt một mật khẩu quản trị riêng bằng `RUBY_ADMIN_PASSWORD` trước khi chạy lệnh reset bên dưới. Quản trị viên vào **Quản trị trung tâm** để tạo và quản lý tài khoản.
 
-Trang tổng quan ban đầu là hồ sơ mẫu lưu trong trình duyệt. Tài khoản thật và dữ liệu học được lưu trong `data/ruby.sqlite`. Sao lưu tệp này định kỳ khi máy chủ đã dừng. Mã thiết lập thay đổi mỗi lần khởi động nếu chưa đặt biến môi trường `RUBY_SETUP_CODE`. Chỉ một tài khoản giáo viên được thiết lập ban đầu.
+Khi chạy `npm start`, tài khoản và dữ liệu học lưu trong SQLite tại `data/ruby.sqlite`. Khi chạy `npm run start:supabase`, chúng lưu trên Supabase. Hai nơi lưu dữ liệu độc lập nhau.
+
+Để đặt lại tài khoản và lịch sử học trong SQLite, dừng máy chủ rồi chạy trong PowerShell:
+
+```powershell
+$env:RUBY_ADMIN_PASSWORD = "Use-a-unique-password-of-at-least-16-characters"
+npm run reset:admin
+Remove-Item Env:RUBY_ADMIN_PASSWORD
+```
+
+Để đặt lại tài khoản và lịch sử học trong Supabase, dùng `npm run reset:admin:supabase` thay cho `npm run reset:admin`. Các lệnh reset giữ bài học, đề và tệp đã tải lên.
 
 ## Quy tắc điểm
 
@@ -21,9 +35,12 @@ Trang tổng quan ban đầu là hồ sơ mẫu lưu trong trình duyệt. Tài 
 - Hoàn thành mỗi bài học hoặc nộp bài luyện của mỗi cấp độ lần đầu nhận 10 điểm.
 - Đổi quà trừ điểm khi gửi yêu cầu. Giáo viên duyệt hoặc từ chối, khi từ chối điểm được hoàn lại.
 - Giáo viên có thể tạo tài khoản học viên và thêm bài học. Mật khẩu được băm, phiên đăng nhập dùng cookie HttpOnly.
-- Giáo viên có thể tạo đề trắc nghiệm tối đa 100 câu tại **Quản lý trung tâm**. Mỗi dòng gồm câu hỏi, ba lựa chọn và đáp án, phân cách bằng dấu `|`.
+- Quản trị viên có thể tạo đề trắc nghiệm tối đa 100 câu tại **Quản trị trung tâm**. Mỗi dòng gồm câu hỏi, ba lựa chọn và đáp án, phân cách bằng dấu `|`.
+- Mỗi bộ luyện Cambridge có 10 câu. Bài làm và lịch sử gắn với tài khoản đã đăng nhập.
 
 ## Kiểm tra và triển khai
+
+Để làm mới bài nghe có nguồn mở từ Tatoeba, chạy `npm run import:listening`. Lệnh lấy câu tiếng Anh, chỉ giữ câu và audio có giấy phép CC0/CC BY phù hợp, tải các audio được chọn vào `public/audio/` và ghi tác giả/giấy phép vào `open-listening.mjs`. Bài nghe xuất hiện trong mục **Luyện đề**; học viên đăng nhập để nộp bài và lưu lịch sử. API có thể trả về số ví dụ khác nhau theo thời điểm. Xem [Tatoeba API](https://api.tatoeba.org/) và [điều khoản dùng dữ liệu](https://tatoeba.org/en/terms_of_use).
 
 Chạy `npm test` để kiểm tra các luồng tài khoản, quyền, điểm danh, bài học, luyện tập và đổi quà. `npm run build` tạo Worker ESM trong `dist/server/index.js`. Bản Worker cần binding D1 tên `DB`, migration trong `drizzle/` và biến bí mật `RUBY_SETUP_CODE` để thiết lập giáo viên. Với máy chủ Internet, cần cấu hình HTTPS, giới hạn thử đăng nhập, sao lưu và chính sách bảo vệ dữ liệu học sinh trước khi đưa vào sử dụng thực tế.
 

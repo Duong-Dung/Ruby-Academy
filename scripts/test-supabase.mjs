@@ -46,6 +46,13 @@ async function call(path,data,cookie){
  const text=await r.text();return {status:r.status,body:text&&r.headers.get('content-type')?.includes('json')?JSON.parse(text):text,cookie:r.headers.get('set-cookie')?.split(';')[0],location:r.headers.get('location')};
 }
 try{
+ const newStudent=await call('signup',{name:'New Student',username:'newstudent',password:'password123'});
+ assert.equal(newStudent.status,201);assert.equal(newStudent.body.user.role,'student');assert.ok(newStudent.cookie);
+ const imported=(await call('catalog')).body.tests.find(t=>t.audioCount);
+ assert.ok(imported&&imported.size>=1);
+ const importedQuestions=(await call('quiz/'+imported.id)).body;
+ assert.equal(importedQuestions.length,imported.size);
+ assert.ok(importedQuestions.every(q=>q.audioUrl&&Array.isArray(q.options)));
  assert.equal((await call('setup',{code:'test-code',name:'Teacher',username:'teacher',password:'password123'})).status,200);
  const teacher=await call('login',{username:'teacher',password:'password123'});assert.ok(teacher.cookie);
  assert.equal((await call('students',{name:'Student',username:'student',password:'password123'},teacher.cookie)).status,200);
@@ -53,8 +60,8 @@ try{
  assert.equal((await call('manage',undefined,student.cookie)).status,403);
  assert.equal((await call('attendance',{},student.cookie)).body.user.points,5);
  assert.equal((await call('attendance',{},student.cookie)).body.user.points,5);
- const attemptId=crypto.randomUUID(),submission={level:'starters',answers:[1,0,0],attemptId};
- let a=await call('grade',submission,student.cookie);assert.equal(a.body.result.score,3);assert.equal(a.body.user.points,15);
+ const attemptId=crypto.randomUUID(),submission={level:'starters',answers:[1,0,0,1,1,0,2,1,0,0],attemptId};
+ let a=await call('grade',submission,student.cookie);assert.equal(a.body.result.score,10);assert.equal(a.body.result.total,10);assert.equal(a.body.user.points,15);
  a=await call('grade',submission,student.cookie);assert.equal(a.body.user.attempts.length,1);assert.equal(a.body.user.points,15);
  const form=new FormData();form.set('lessonId','s-hello');form.set('title','Lesson PDF');form.set('file',new Blob(['%PDF-test'],{type:'application/pdf'}),'lesson.pdf');
  assert.equal((await call('files',form,student.cookie)).status,403);

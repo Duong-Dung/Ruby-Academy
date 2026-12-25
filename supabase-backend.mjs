@@ -1,4 +1,4 @@
-import {levels,programs,lessons,rewards,publicCatalog,publicQuiz,grade} from './catalog.mjs';
+import {levels,programs,lessons,vocabulary,rewards,publicCatalog,publicQuiz,grade,listeningTest} from './catalog.mjs';
 const enc=new TextEncoder();
 const hex=b=>Array.from(new Uint8Array(b),v=>v.toString(16).padStart(2,'0')).join('');
 const random=()=>hex(crypto.getRandomValues(new Uint8Array(24)));
@@ -38,7 +38,8 @@ function client(env) {
 async function identity(db,request) {
  const token=cookie(request);if(!token)return null;
  const s=await db.first('ruby_sessions',{token:'eq.'+await digest(token),expires:'gt.'+new Date().toISOString()});
- return s?await db.first('ruby_profiles',{id:'eq.'+s.user_id}):null;
+ if(!s||await db.first('ruby_account_archive',{user_id:'eq.'+s.user_id}))return null;
+ return await db.first('ruby_profiles',{id:'eq.'+s.user_id});
 }
 function requireUser(u,role){if(!u)fail('Vui lòng đăng nhập.',401);if(role&&u.role!==role)fail('Bạn không có quyền thực hiện thao tác này.',403)}
 async function all(db,table,params={}) {
@@ -61,6 +62,22 @@ async function createUser(db,b,role) {
  const id=created.id||created.user?.id;if(!id)fail('Không nhận được tài khoản Supabase.',502);
  try{await db.insert('ruby_profiles',{id,name,username,role})}
  catch(e){try{await db.call('/auth/v1/admin/users/'+id,{method:'DELETE'})}catch{}fail('Không thể lưu hồ sơ tài khoản.')}
+ return id;
+}
+function splitLearningContent(rows){
+ const customLessons=[],customVocabulary=[],hiddenVocabulary=[];
+ for(const row of rows){let data;try{data=JSON.parse(row.content)}catch{data=null}
+  if(data?.type==='vocabulary')customVocabulary.push({id:row.id,level:row.level,word:row.title,...data});
+  else if(data?.type==='vocabulary_deleted')hiddenVocabulary.push(row.id);
+  else customLessons.push(row);
+ }
+ return {customLessons,customVocabulary,hiddenVocabulary};
+}
+function parseSlides(value){
+ if(typeof value!=='string'||value.length>30000)fail('Nội dung slide không hợp lệ.');
+ const slides=value.split(/^\s*---\s*$/m).map(block=>block.trim()).filter(Boolean).map(block=>{const [title,...lines]=block.split(/\r?\n/);return {title:title.trim(),body:lines.join('\n').trim()}});
+ if(!slides.length||slides.length>30||slides.some(s=>s.title.length<2||s.title.length>120||s.body.length<5||s.body.length>4000))fail('Mỗi slide cần tiêu đề và nội dung từ 5 đến 4.000 ký tự; tối đa 30 slide.');
+ return slides;
 }
 function parseQuestions(value) {
  if(typeof value!=='string')fail('Nội dung đề không hợp lệ.');
@@ -70,13 +87,15 @@ function parseQuestions(value) {
 }
 async function testQuestions(db,id) {
  const builtin=publicQuiz(id);if(builtin)return builtin;
+ if(id===listeningTest.id)return listeningTest.items.map(({question,options,audioUrl,sourceUrl,audioAuthor,audioLicense,audioAttributionUrl})=>({question,options,audioUrl,sourceUrl,audioAuthor,audioLicense,audioAttributionUrl}));
  const t=await db.first('ruby_tests',{id:'eq.'+id});if(!t)fail('Không tìm thấy đề.',404);
  return t.questions.map(([question,options])=>({question,options}));
 }
 async function gradeTest(db,id,answers) {
  const t=await db.first('ruby_tests',{id:'eq.'+id});
- if(!t){try{return grade(id,answers)}catch(e){fail(e.message)}}
- const q=t.questions;
+ const imported=id===listeningTest.id?listeningTest:null;
+ if(!t&&!imported){try{return grade(id,answers)}catch(e){fail(e.message)}}
+ const q=imported?.questions||t.questions;
  if(!Array.isArray(answers)||answers.length!==q.length||answers.some(a=>!Number.isInteger(a)||a<0||a>2))fail('Câu trả lời chưa hợp lệ.');
  return {score:q.filter((v,i)=>v[2]===answers[i]).length,total:q.length,details:q.map((v,i)=>({correct:v[2],chosen:answers[i]}))};
 }
@@ -101,14 +120,18 @@ export async function supabaseApi(request,env) {
    if(path==='/api/me')return json({user:u?await profile(db,u):null,setupMode:'code',setupAvailable:!!env.RUBY_SETUP_CODE&&!(await db.first('ruby_profiles',{role:'eq.teacher'})),storage:'supabase'});
    if(path==='/api/catalog'){
     const [ls,ts,files]=await Promise.all([all(db,'ruby_lessons'),all(db,'ruby_tests'),all(db,'ruby_files')]);
-    return json({...publicCatalog(ls),tests:ts.map(t=>({id:t.id,title:t.title,level:t.level,size:t.questions.length})),files:files.map(f=>({id:f.id,lesson_id:f.lesson_id,title:f.title,mime:f.mime})),storage:'supabase'});
+    const split=splitLearningContent(ls);
+    const [rewardOverrides,notices,settingsRows]=await Promise.all([all(db,'ruby_reward_overrides'),all(db,'ruby_announcements',{active:'eq.true',order:'created.desc'}),all(db,'ruby_site_settings')]);
+    const settings=Object.fromEntries(settingsRows.map(s=>[s.key,s.value]));
+    return json({...publicCatalog(split.customLessons,split.customVocabulary,split.hiddenVocabulary,rewardOverrides,notices,settings),tests:[{id:listeningTest.id,title:listeningTest.title,level:listeningTest.level,size:listeningTest.items.length,audioCount:listeningTest.items.length,audioUrl:listeningTest.items[0]?.audioUrl},...ts.map(t=>({id:t.id,title:t.title,level:t.level,size:t.questions.length}))],files:files.map(f=>({id:f.id,lesson_id:f.lesson_id,title:f.title,mime:f.mime})),storage:'supabase'});
    }
    if(path.startsWith('/api/quiz/'))return json(await testQuestions(db,path.split('/').pop()));
    if(path==='/api/manage'){
     requireUser(u,'teacher');
-    const [users,attendance,rs,attempts]=await Promise.all([all(db,'ruby_profiles',{role:'eq.student',select:'id,name,username,points',order:'name.asc'}),all(db,'ruby_attendance'),all(db,'ruby_redemptions',{order:'created.desc'}),all(db,'ruby_attempts',{select:'id,user_id,test_id,score,total,created',order:'created.desc'})]);
+    const [users,attendance,rs,attempts,tests,archives]=await Promise.all([all(db,'ruby_profiles',{select:'id,name,username,role,points',order:'role.asc,name.asc'}),all(db,'ruby_attendance'),all(db,'ruby_redemptions',{order:'created.desc'}),all(db,'ruby_attempts',{select:'id,user_id,test_id,score,total,created',order:'created.desc'}),all(db,'ruby_tests',{select:'id,title,level,questions',order:'title.asc'}),all(db,'ruby_account_archive')]);
+    const archived=new Map(archives.map(a=>[a.user_id,a.archived_at]));for(const p of users)p.archived_at=archived.get(p.id)||null;
     const names=new Map(users.map(p=>[p.id,p.name]));
-    return json({users,attendance,redemptions:rs.map(r=>({...r,name:names.get(r.user_id)})),attempts});
+    return json({users,attendance,redemptions:rs.map(r=>({...r,name:names.get(r.user_id)})),attempts,tests});
    }
    if(path==='/api/backup'){
     requireUser(u,'teacher');const snap=await db.rpc('ruby_backup_snapshot',{});
@@ -139,6 +162,11 @@ export async function supabaseApi(request,env) {
   }
   const raw=await request.text();if(raw.length>100000)fail('Yêu cầu quá lớn.',413);
   let b;try{b=JSON.parse(raw)}catch{fail('Dữ liệu không hợp lệ.')}if(!b||typeof b!=='object')fail('Dữ liệu không hợp lệ.');
+  if(path==='/api/signup'){
+   const id=await createUser(db,b,'student'),p=await db.first('ruby_profiles',{id:'eq.'+id}),token=random();
+   await db.insert('ruby_sessions',{token:await digest(token),user_id:id,expires:new Date(Date.now()+7*86400000).toISOString()});
+   return json({user:await profile(db,p)},201,{'set-cookie':cookieHeader(token,url,604800)});
+  }
   if(path==='/api/setup'){
    if(!env.RUBY_SETUP_CODE||!equal(String(b.code||''),env.RUBY_SETUP_CODE))fail('Mã thiết lập không đúng.',403);
    if(await db.first('ruby_profiles',{role:'eq.teacher'}))fail('Đã có tài khoản giáo viên.');
@@ -147,7 +175,7 @@ export async function supabaseApi(request,env) {
   if(path==='/api/login'){
    const username=String(b.username||'').trim().toLowerCase().slice(0,40),password=String(b.password||'').slice(0,128);
    if(!/^[a-z0-9._-]{3,40}$/.test(username))fail('Tên đăng nhập hoặc mật khẩu không đúng.',401);
-   const p=await db.first('ruby_profiles',{username:'eq.'+username});if(!p)fail('Tên đăng nhập hoặc mật khẩu không đúng.',401);
+   const p=await db.first('ruby_profiles',{username:'eq.'+username});if(!p||await db.first('ruby_account_archive',{user_id:'eq.'+p.id}))fail('Tài khoản đang được lưu trữ hoặc thông tin đăng nhập không đúng.',401);
    try{await db.call('/auth/v1/token?grant_type=password',{method:'POST',auth:'public',body:{email:emailFor(username),password}})}catch(e){if(e.status===429)fail('Thử lại sau ít phút.',429);fail('Tên đăng nhập hoặc mật khẩu không đúng.',401)}
    const token=random();await db.insert('ruby_sessions',{token:await digest(token),user_id:p.id,expires:new Date(Date.now()+7*86400000).toISOString()});
    return json({user:await profile(db,p)},200,{'set-cookie':cookieHeader(token,url,604800)});
@@ -163,7 +191,52 @@ export async function supabaseApi(request,env) {
    return json({ok:true},200,{'set-cookie':cookieHeader('',url,0)});
   }
   if(path==='/api/students'){requireUser(u,'teacher');await createUser(db,b,'student');return json({ok:true})}
-  if(path==='/api/lessons'){requireUser(u,'teacher');if(![...levels,...programs].some(x=>x.id===b.level))fail('Cấp độ không hợp lệ.');await db.insert('ruby_lessons',{id:random(),level:b.level,title:field(b.title,3,100,'Tiêu đề'),content:field(b.content,10,10000,'Nội dung')});return json({ok:true})}
+  if(path==='/api/admin'){
+   requireUser(u,'teacher');const action=String(b.action||'');
+   if(action==='user-create'){const role=String(b.role||'student');if(!['student','teacher'].includes(role))fail('Vai trò không hợp lệ.');await createUser(db,b,role);return json({ok:true})}
+   if(action==='user-save'){
+    const id=field(b.id,1,100,'Tài khoản'),name=field(b.name,2,80,'Họ tên'),username=field(b.username,3,40,'Tên đăng nhập').toLowerCase(),role=String(b.role||'student'),points=Number(b.points);
+    if(!/^[a-z0-9._-]+$/.test(username)||!['student','teacher'].includes(role)||!Number.isInteger(points)||points<0||points>1000000)fail('Thông tin tài khoản không hợp lệ.');
+    const target=await db.first('ruby_profiles',{id:'eq.'+id});if(!target)fail('Không tìm thấy tài khoản.',404);
+    if(await db.first('ruby_profiles',{username:'eq.'+username,'id':'neq.'+id}))fail('Tên đăng nhập đã tồn tại.');
+    if(target.role==='teacher'&&role!=='teacher'&&(await all(db,'ruby_profiles',{role:'eq.teacher',select:'id'})).length<=1)fail('Không thể hạ quyền quản trị viên cuối cùng.');
+    await db.call('/rest/v1/ruby_profiles?id=eq.'+encodeURIComponent(id),{method:'PATCH',body:{name,username,role,points},headers:{Prefer:'return=minimal'}});
+    if(typeof b.password==='string'&&b.password){if(b.password.length<8||b.password.length>128)fail('Mật khẩu cần từ 8 đến 128 ký tự.');await db.call('/auth/v1/admin/users/'+encodeURIComponent(id),{method:'PUT',body:{password:b.password,email:emailFor(username)}});await db.remove('ruby_sessions',{user_id:'eq.'+id});}
+    else if(username!==target.username)await db.call('/auth/v1/admin/users/'+encodeURIComponent(id),{method:'PUT',body:{email:emailFor(username)}});
+    return json({ok:true});
+   }
+   if(action==='user-delete'){const id=field(b.id,1,100,'Tài khoản'),target=await db.first('ruby_profiles',{id:'eq.'+id});if(!target)fail('Không tìm thấy tài khoản.',404);if(id===u.id)fail('Không thể lưu trữ tài khoản đang đăng nhập.');if(target.role==='teacher'){const [teachers,archives]=await Promise.all([all(db,'ruby_profiles',{role:'eq.teacher',select:'id'}),all(db,'ruby_account_archive')]);const archived=new Set(archives.map(x=>x.user_id));if(teachers.filter(p=>!archived.has(p.id)).length<=1)fail('Không thể lưu trữ quản trị viên cuối cùng.')}await db.call('/rest/v1/ruby_account_archive?on_conflict=user_id',{method:'POST',body:{user_id:id,archived_at:new Date().toISOString()},headers:{Prefer:'resolution=merge-duplicates,return=minimal'}});await db.remove('ruby_sessions',{user_id:'eq.'+id});return json({ok:true})}
+   if(action==='user-restore'){const id=field(b.id,1,100,'Tài khoản');if(!await db.first('ruby_profiles',{id:'eq.'+id}))fail('Không tìm thấy tài khoản đã lưu trữ.',404);await db.remove('ruby_account_archive',{user_id:'eq.'+id});return json({ok:true})}
+   if(action==='vocab-delete'){
+    const id=field(b.id,1,100,'Từ vựng');await db.call('/rest/v1/ruby_lessons?on_conflict=id',{method:'POST',body:{id,level:String(b.level||'starters'),title:String(b.word||id),content:JSON.stringify({type:'vocabulary_deleted'})},headers:{Prefer:'resolution=merge-duplicates,return=minimal'}});return json({ok:true});
+   }
+   if(action==='vocab-save'){
+    const id=field(b.id,1,100,'Từ vựng'),level=String(b.level||'');if(![...levels,...programs].some(x=>x.id===level))fail('Cấp độ không hợp lệ.');
+    const word=field(b.word,2,60,'Từ vựng'),partOfSpeech=field(b.partOfSpeech,2,40,'Loại từ'),meaningVi=field(b.meaningVi,1,160,'Nghĩa tiếng Việt'),opt=(v,n)=>typeof v==='string'?v.trim().slice(0,n):'';
+    const content={type:'vocabulary',partOfSpeech,meaningVi,definitionEn:opt(b.definitionEn,600),exampleEn:opt(b.exampleEn,300),exampleVi:opt(b.exampleVi,300),ipa:opt(b.ipa,50),topic:opt(b.topic,60)||'Khác',emoji:opt(b.emoji,12)||'📘',audioUrl:opt(b.audioUrl,500)};
+    await db.call('/rest/v1/ruby_lessons?on_conflict=id',{method:'POST',body:{id,level,title:word,content:JSON.stringify(content)},headers:{Prefer:'resolution=merge-duplicates,return=minimal'}});return json({ok:true});
+   }
+   if(action==='lesson-delete'){await db.remove('ruby_lessons',{id:'eq.'+field(b.id,1,100,'Bài giảng')});return json({ok:true})}
+   if(action==='lesson-save'){const id=field(b.id,1,100,'Bài giảng'),level=String(b.level||'');if(![...levels,...programs].some(x=>x.id===level))fail('Cấp độ không hợp lệ.');const slides=parseSlides(b.slides);await db.call('/rest/v1/ruby_lessons?id=eq.'+encodeURIComponent(id),{method:'PATCH',body:{level,title:field(b.title,3,100,'Tiêu đề'),content:JSON.stringify({type:'slides',slides})},headers:{Prefer:'return=minimal'}});return json({ok:true})}
+   if(action==='test-delete'){await db.remove('ruby_tests',{id:'eq.'+field(b.id,1,100,'Đề')});return json({ok:true})}
+   if(action==='test-save'){const id=field(b.id,1,100,'Đề'),level=String(b.level||'');if(!levels.some(x=>x.id===level))fail('Cấp độ không hợp lệ.');await db.call('/rest/v1/ruby_tests?id=eq.'+encodeURIComponent(id),{method:'PATCH',body:{title:field(b.title,3,100,'Tên đề'),level,questions:parseQuestions(b.questions)},headers:{Prefer:'return=minimal'}});return json({ok:true})}
+   if(action==='reward-save'||action==='reward-delete'){const id=field(b.id,2,80,'Mã quà');if(action==='reward-delete'){const old=await db.first('ruby_reward_overrides',{id:'eq.'+id});const base=rewards.find(r=>r.id===id);await db.call('/rest/v1/ruby_reward_overrides?on_conflict=id',{method:'POST',body:{id,name:String(b.name||old?.name||base?.name||id),cost:Number(b.cost||old?.cost||base?.cost||1),icon:String(b.icon||old?.icon||base?.icon||'gift'),deleted:true},headers:{Prefer:'resolution=merge-duplicates,return=minimal'}});return json({ok:true})}const name=field(b.name,2,100,'Tên quà'),cost=Number(b.cost),icon=field(b.icon||'gift',2,30,'Biểu tượng');if(!Number.isInteger(cost)||cost<1||cost>1000000)fail('Điểm đổi quà không hợp lệ.');await db.call('/rest/v1/ruby_reward_overrides?on_conflict=id',{method:'POST',body:{id,name,cost,icon,deleted:false},headers:{Prefer:'resolution=merge-duplicates,return=minimal'}});return json({ok:true})}
+   if(action==='announcement-save'){const id=field(b.id||random(),8,100,'Thông báo'),title=field(b.title,2,120,'Tiêu đề'),body=field(b.body,2,2000,'Nội dung');await db.call('/rest/v1/ruby_announcements?on_conflict=id',{method:'POST',body:{id,title,body,created:new Date().toISOString(),active:true},headers:{Prefer:'resolution=merge-duplicates,return=minimal'}});return json({ok:true})}
+   if(action==='announcement-delete'){await db.call('/rest/v1/ruby_announcements?id=eq.'+encodeURIComponent(field(b.id,8,100,'Thông báo')),{method:'PATCH',body:{active:false},headers:{Prefer:'return=minimal'}});return json({ok:true})}
+   if(action==='settings-save'){const key=String(b.key||'');if(!['overviewTitle','overviewDescription'].includes(key))fail('Cài đặt không hợp lệ.');const value=field(b.value,2,220,'Nội dung');await db.call('/rest/v1/ruby_site_settings?on_conflict=key',{method:'POST',body:{key,value},headers:{Prefer:'resolution=merge-duplicates,return=minimal'}});return json({ok:true})}
+   fail('Thao tác quản trị không hợp lệ.');
+  }
+  if(path==='/api/vocab-review'){
+   requireUser(u);const id=field(b.id,3,100,'Từ vựng'),status=String(b.status||'');if(!['again','unsure','mastered'].includes(status))fail('Trạng thái ôn tập không hợp lệ.');
+   let exists=publicCatalog().vocabulary.some(v=>v.id===id);if(!exists){const row=await db.first('ruby_lessons',{id:'eq.'+id,select:'content'});try{exists=JSON.parse(row?.content||'{}').type==='vocabulary'}catch{}}
+   if(!exists)fail('Không tìm thấy từ vựng.',404);
+   const item='vocab:'+id,old=await db.first('ruby_completions',{user_id:'eq.'+u.id,item:'eq.'+item,select:'score'}),awarded=old&&(old.score===2||old.score>=10),value=({again:0,unsure:1,mastered:2})[status]+(awarded?10:0);
+   await db.call('/rest/v1/ruby_completions?on_conflict=user_id,item',{method:'POST',body:{user_id:u.id,item,score:value,created:new Date().toISOString()},headers:{Prefer:'resolution=merge-duplicates,return=minimal'}});
+   if(status==='mastered'&&!awarded)await db.call('/rest/v1/ruby_profiles?id=eq.'+u.id,{method:'PATCH',body:{points:u.points+2},headers:{Prefer:'return=minimal'}});
+   const updated=await db.first('ruby_profiles',{id:'eq.'+u.id});return json({user:await profile(db,updated),awarded:status==='mastered'&&!awarded});
+  }
+  if(path==='/api/lessons'){requireUser(u,'teacher');if(![...levels,...programs].some(x=>x.id===b.level))fail('Cấp độ không hợp lệ.');const slides=parseSlides(b.slides);await db.insert('ruby_lessons',{id:random(),level:b.level,title:field(b.title,3,100,'Tiêu đề'),content:JSON.stringify({type:'slides',slides})});return json({ok:true})}
+  if(path==='/api/vocabulary'){requireUser(u,'teacher');if(![...levels,...programs].some(x=>x.id===b.level))fail('Cấp độ không hợp lệ.');const word=field(b.word,2,60,'Từ vựng'),partOfSpeech=field(b.partOfSpeech,2,40,'Loại từ'),meaningVi=field(b.meaningVi,2,160,'Nghĩa tiếng Việt'),definitionEn=field(b.definitionEn,8,600,'Giải thích tiếng Anh'),exampleEn=field(b.exampleEn,5,300,'Ví dụ tiếng Anh'),exampleVi=field(b.exampleVi,5,300,'Dịch ví dụ'),optional=(value,max)=>typeof value==='string'?value.trim().slice(0,max):'';await db.insert('ruby_lessons',{id:random(),level:b.level,title:word,content:JSON.stringify({type:'vocabulary',partOfSpeech,meaningVi,definitionEn,exampleEn,exampleVi,ipa:optional(b.ipa,50),topic:optional(b.topic,60)||'Khác',emoji:optional(b.emoji,12)||'📘',memoryTip:optional(b.memoryTip,300),synonym:optional(b.synonym,80),antonym:optional(b.antonym,80)})});return json({ok:true})}
   if(path==='/api/tests'){requireUser(u,'teacher');if(!levels.some(x=>x.id===b.level))fail('Cấp độ không hợp lệ.');await db.insert('ruby_tests',{id:random(),title:field(b.title,3,100,'Tên đề'),level:b.level,questions:parseQuestions(b.questions)});return json({ok:true})}
   if(path==='/api/review'){requireUser(u,'teacher');if(!['approved','rejected'].includes(b.status)||!await db.rpc('ruby_review',{p_id:String(b.id),p_status:b.status}))fail('Yêu cầu đã được xử lý hoặc không hợp lệ.');return json({ok:true})}
   requireUser(u,'student');
@@ -177,7 +250,7 @@ export async function supabaseApi(request,env) {
    const saved=await gradeTest(db,b.level,a.answers);
    const p=await db.first('ruby_profiles',{id:'eq.'+u.id});return json({result:saved,user:await profile(db,p)});
   }else if(path==='/api/redeem'){
-   const r=rewards.find(x=>x.id===b.id);if(!r)fail('Không tìm thấy quà.');
+   const overrides=await all(db,'ruby_reward_overrides');const r=publicCatalog([],[],[],overrides).rewards.find(x=>x.id===b.id);if(!r)fail('Không tìm thấy quà.');
    if(!await db.rpc('ruby_redeem',{p_id:random(),p_user:u.id,p_reward:r.id,p_cost:r.cost}))fail('Bạn chưa đủ điểm Ruby.');
   }else fail('Không tìm thấy thao tác.',404);
   return json({user:await profile(db,await db.first('ruby_profiles',{id:'eq.'+u.id}))});

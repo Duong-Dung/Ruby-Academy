@@ -1,0 +1,104 @@
+word,level,topic,emoji,type,meaningVi,definitionEn,exampleEn,exampleVi
+apple,starters,Food,🍎,n.,quả táo,A round fruit that may be red green or yellow.,I eat an apple after lunch.,Mình ăn một quả táo sau bữa trưa.
+book,starters,School,📚,n.,quyển sách,A set of pages with writing or pictures.,I read a book before bed.,Mình đọc sách trước khi đi ngủ.
+family,starters,Family,👨‍👩‍👧,n.,gia đình,A group of people who are related to each other.,My family eats dinner together.,Gia đình mình ăn tối cùng nhau.
+teacher,starters,School,👩‍🏫,n.,giáo viên,A person whose job is to help people learn.,Our teacher is kind and helpful.,Giáo viên của chúng mình tốt bụng và hay giúp đỡ.
+happy,starters,Daily Life,😊,adj.,vui vẻ,Feeling pleased or glad.,I feel happy when I play with my friends.,Mình thấy vui khi chơi cùng bạn bè.
+animal,starters,Animals,🐾,n.,động vật,A living thing that can move and needs food.,A rabbit is a small animal.,Thỏ là một loài động vật nhỏ.
+water,starters,Food,💧,n.,nước,A clear liquid that people and animals drink.,Please drink some water after running.,Hãy uống một chút nước sau khi chạy.
+house,starters,Daily Life,🏡,n.,ngôi nhà,A building where people live.,There are flowers in front of our house.,Có hoa ở phía trước nhà chúng mình.
+breakfast,movers,Food,🥣,n.,bữa sáng,The first meal of the day.,We have breakfast at seven o'clock.,Chúng mình ăn sáng lúc bảy giờ.
+garden,movers,Daily Life,🌷,n.,khu vườn,An area outside where people grow plants.,There are three tall trees in the garden.,Có ba cây cao trong khu vườn.
+usually,movers,Daily Life,🕒,adv.,thường xuyên,In most situations or on most days.,I usually walk to school with my sister.,Mình thường đi bộ đến trường cùng chị gái.
+careful,movers,Daily Life,🧠,adj.,cẩn thận,Taking care to avoid mistakes or danger.,Be careful when you cross the busy street.,Hãy cẩn thận khi băng qua con phố đông đúc.
+library,movers,School,🏫,n.,thư viện,A place where people can read or borrow books.,We borrowed a story from the library.,Chúng mình đã mượn một câu chuyện ở thư viện.
+journey,flyers,Travel,🧳,n.,chuyến đi,Travel from one place to another.,The train journey took two hours.,Chuyến đi bằng tàu mất hai giờ.
+discover,flyers,Daily Life,🔎,v.,khám phá,To find something for the first time.,We discovered a quiet path near the river.,Chúng mình khám phá một con đường yên tĩnh gần sông.
+protect,flyers,Animals,🛡️,v.,bảo vệ,To keep someone or something safe from harm.,People can protect animals by caring for their homes.,Mọi người có thể bảo vệ động vật bằng cách chăm sóc nơi ở của chúng.
+improve,flyers,School,📈,v.,cải thiện,To make something better.,Reading every day can improve your English.,Đọc sách mỗi ngày có thể cải thiện tiếng Anh của bạn.
+environment,ket,Daily Life,🌱,n.,môi trường,The natural world around people animals and plants.,We should keep our environment clean.,Chúng ta nên giữ môi trường sạch sẽ.
+advice,ket,Daily Life,💡,n.,lời khuyên,A suggestion about what someone should do.,My teacher gave me useful advice about studying.,Giáo viên đã cho mình lời khuyên hữu ích về việc học.
+prepare,ket,School,✏️,v.,chuẩn bị,To get ready for an activity or event.,I need to prepare for my English test.,Mình cần chuẩn bị cho bài kiểm tra tiếng Anh.
+although,ket,Daily Life,🔗,conj.,mặc dù,Used to show that one fact does not change another.,Although it was raining we walked to the shop.,Mặc dù trời mưa chúng mình vẫn đi bộ đến cửa hàng.
+opportunity,pet,School,🚪,n.,cơ hội,A situation that makes it possible to do something.,The course gave her an opportunity to practise speaking.,Khóa học cho cô ấy cơ hội luyện nói.
+communicate,pet,Daily Life,💬,v.,giao tiếp,To share information or ideas with other people.,We communicate with our friends by message and phone.,Chúng mình giao tiếp với bạn bè bằng tin nhắn và điện thoại.
+confident,pet,Daily Life,⭐,adj.,tự tin,Feeling sure about your ability or decisions.,He felt more confident after practising his speech.,Cậu ấy cảm thấy tự tin hơn sau khi luyện bài nói.
+reliable,pet,Daily Life,🤝,adj.,đáng tin cậy,Someone or something that can be trusted to work well.,We need a reliable source of information.,Chúng ta cần một nguồn thông tin đáng tin cậy.
+recommend,pet,Daily Life,👍,v.,đề xuất,To say that something is good or suitable for someone.,Can you recommend a book for young readers?,Bạn có thể giới thiệu một cuốn sách cho độc giả nhỏ tuổi không?
+independent,pet,Daily Life,🧭,adj.,độc lập,Able to do things without help from other people.,The project helped students become more independent.,Dự án giúp học sinh trở nên tự lập hơn.
+achievement,pet,School,🏆,n.,thành tựu,Something good that someone has succeeded in doing.,Finishing the course was a great achievement.,Hoàn thành khóa học là một thành tựu lớn.
+ball,primary,Daily Life,⚽,n.,quả bóng,A round object used in many games and sports.,We kick the ball across the field.,Chúng mình đá quả bóng qua sân.
+bird,primary,Animals,🐦,n.,con chim,A small animal with wings and feathers.,A little bird is sitting in the tree.,Một chú chim nhỏ đang đậu trên cây.
+chair,primary,School,🪑,n.,cái ghế,A seat for one person usually with a back.,Please put your chair beside the desk.,Hãy đặt ghế cạnh bàn học.
+friend,primary,Family,🧒,n.,người bạn,A person you know and like.,My friend and I walk home together.,Mình và bạn cùng đi bộ về nhà.
+mother,primary,Family,👩,n.,mẹ,A female parent.,My mother makes soup for dinner.,Mẹ nấu súp cho bữa tối.
+window,primary,Daily Life,🪟,n.,cửa sổ,An opening in a wall that lets in light and air.,We opened the window to let in fresh air.,Chúng mình mở cửa sổ để đón không khí trong lành.
+affect,secondary,School,🔄,v.,ảnh hưởng,To make a change to someone or something.,Lack of sleep can affect your concentration.,Thiếu ngủ có thể ảnh hưởng đến khả năng tập trung.
+advantage,secondary,School,⚖️,n.,lợi thế,A condition that helps someone succeed.,Speaking two languages can be an advantage.,Biết nói hai ngôn ngữ có thể là một lợi thế.
+behave,secondary,Daily Life,🙂,v.,cư xử,To act in a particular way.,Students should behave respectfully in class.,Học sinh nên cư xử lễ phép trong lớp.
+create,secondary,School,🎨,v.,tạo ra,To make something new.,The class will create a poster about animals.,Cả lớp sẽ tạo một tấm áp phích về động vật.
+culture,secondary,Travel,🌏,n.,văn hóa,The customs and ideas of a group or country.,Food is an important part of Vietnamese culture.,Ẩm thực là một phần quan trọng của văn hóa Việt Nam.
+explain,secondary,School,🗣️,v.,giải thích,To make an idea clear by giving details.,Could you explain the answer in another way?,Bạn có thể giải thích đáp án theo cách khác không?
+morning,starters,Daily Life,🌅,n.,buổi sáng,The early part of the day.,I brush my teeth every morning.,Mình đánh răng mỗi buổi sáng.
+park,starters,Daily Life,🌳,n.,công viên,A public place with grass and trees.,We play badminton in the park.,Chúng mình chơi cầu lông trong công viên.
+swim,starters,Daily Life,🏊,v.,bơi,To move through water using your arms and legs.,The children swim in the pool on Saturday.,Các bạn nhỏ bơi trong hồ vào thứ Bảy.
+yellow,starters,Daily Life,🟡,adj.,màu vàng,Having the colour of a lemon or the sun.,She has a yellow raincoat.,Bạn ấy có một chiếc áo mưa màu vàng.
+autumn,movers,Daily Life,🍂,n.,mùa thu,The season between summer and winter.,Leaves turn orange in autumn.,Lá cây chuyển sang màu cam vào mùa thu.
+between,movers,Daily Life,↔️,prep.,ở giữa,In the space separating two things or people.,The small shop is between the bank and the cafe.,Cửa hàng nhỏ nằm giữa ngân hàng và quán cà phê.
+forget,movers,Daily Life,🧠,v.,quên,To be unable to remember something.,Do not forget to bring your English book.,Đừng quên mang sách tiếng Anh nhé.
+message,movers,Daily Life,✉️,n.,tin nhắn,Information sent from one person to another.,I sent a message to my cousin.,Mình đã gửi tin nhắn cho anh họ.
+station,movers,Travel,🚉,n.,nhà ga,A place where trains or buses stop for passengers.,We waited at the station for the train.,Chúng mình đợi tàu ở nhà ga.
+compare,flyers,School,🔍,v.,so sánh,To look at two things and notice how they are similar or different.,Compare the two pictures and describe them.,Hãy so sánh hai bức tranh và miêu tả chúng.
+energy,flyers,Daily Life,⚡,n.,năng lượng,The power needed to do work or move.,A good breakfast gives me energy for the day.,Bữa sáng đủ chất cho mình năng lượng cả ngày.
+island,flyers,Travel,🏝️,n.,hòn đảo,An area of land surrounded by water.,They visited a small island by boat.,Họ đã đi thuyền đến thăm một hòn đảo nhỏ.
+prepare,flyers,School,📝,v.,chuẩn bị,To get ready for something.,We need to prepare our notes before the lesson.,Chúng mình cần chuẩn bị ghi chú trước buổi học.
+science,flyers,School,🔬,n.,khoa học,The study of the natural world through experiments and facts.,Our science class learned about plants.,Lớp khoa học đã học về thực vật.
+accept,ket,Daily Life,✅,v.,chấp nhận,To agree to take or receive something.,She accepted the invitation to the school show.,Bạn ấy đã nhận lời mời đến buổi biểu diễn của trường.
+decide,ket,Daily Life,🧭,v.,quyết định,To choose what you will do after thinking about it.,We decided to travel by train.,Chúng mình quyết định đi bằng tàu hỏa.
+education,ket,School,🎓,n.,giáo dục,The process of teaching and learning.,Education can open many opportunities.,Giáo dục có thể mở ra nhiều cơ hội.
+experience,ket,Daily Life,🌟,n.,trải nghiệm,Something that happens to you and teaches you something.,Volunteering was a rewarding experience.,Làm tình nguyện là một trải nghiệm ý nghĩa.
+possible,ket,Daily Life,💭,adj.,có thể,Something that can happen or be done.,Is it possible to finish the task today?,Có thể hoàn thành nhiệm vụ hôm nay không?
+ambition,pet,School,🎯,n.,hoài bão,A strong wish to achieve something.,Her ambition is to become a doctor.,Hoài bão của cô ấy là trở thành bác sĩ.
+atmosphere,pet,Daily Life,🌤️,n.,bầu không khí,The feeling or mood in a place or situation.,The friendly atmosphere helped everyone relax.,Bầu không khí thân thiện giúp mọi người thư giãn.
+contribute,pet,Daily Life,🤲,v.,đóng góp,To give help money or ideas to achieve something.,Every student can contribute an idea to the project.,Mỗi học sinh có thể đóng góp một ý tưởng cho dự án.
+encourage,pet,Daily Life,👏,v.,khuyến khích,To give someone support or confidence.,Our coach encourages us to keep practising.,Huấn luyện viên khuyến khích chúng mình tiếp tục luyện tập.
+influence,pet,Daily Life,🪄,v.,ảnh hưởng,To have an effect on the way someone thinks or acts.,Friends can influence the books we choose.,Bạn bè có thể ảnh hưởng đến những cuốn sách chúng ta chọn.
+mention,pet,Daily Life,💬,v.,đề cập,To speak or write about something briefly.,Please mention your favourite activity in the email.,Hãy đề cập hoạt động yêu thích trong email.
+purpose,pet,School,🧩,n.,mục đích,The reason why something is done or exists.,The purpose of this activity is to practise new words.,Mục đích của hoạt động này là luyện từ mới.
+solution,pet,School,🛠️,n.,giải pháp,A way of solving a problem.,The class found a simple solution to the problem.,Cả lớp tìm ra giải pháp đơn giản cho vấn đề.
+blue,primary,Daily Life,🔵,adj.,màu xanh dương,Having the colour of a clear sky.,My school bag is blue.,Cặp sách của mình màu xanh dương.
+grandmother,primary,Family,👵,n.,bà,The mother of your mother or father.,My grandmother tells us stories.,Bà kể chuyện cho chúng mình nghe.
+leg,primary,Animals,🦵,n.,chân,One of the parts of the body used for standing and walking.,The dog hurt its leg.,Con chó bị đau chân.
+rainy,primary,Daily Life,🌧️,adj.,có mưa,Having a lot of rain.,It is rainy so take your umbrella.,Trời mưa nên hãy mang ô nhé.
+schoolbag,primary,School,🎒,n.,cặp sách,A bag used for carrying school books and supplies.,I put my pencil case in my schoolbag.,Mình bỏ hộp bút vào cặp sách.
+week,primary,Daily Life,📅,n.,tuần,A period of seven days.,We have English lessons twice a week.,Chúng mình có tiết tiếng Anh hai lần một tuần.
+develop,secondary,School,🌱,v.,phát triển,To grow or make something become better.,Reading can help develop your vocabulary.,Đọc sách có thể giúp phát triển vốn từ của bạn.
+health,secondary,Daily Life,💚,n.,sức khỏe,The condition of your body and mind.,Sleep is important for good health.,Ngủ đủ giấc rất quan trọng đối với sức khỏe.
+imagine,secondary,Daily Life,💭,v.,tưởng tượng,To form a picture or idea in your mind.,Imagine living on a beautiful island.,Hãy tưởng tượng bạn sống trên một hòn đảo xinh đẹp.
+necessary,secondary,School,📌,adj.,cần thiết,Needed in order to do something.,It is necessary to read the instructions first.,Cần đọc hướng dẫn trước tiên.
+prefer,secondary,Daily Life,💛,v.,thích hơn,To like one thing more than another.,I prefer reading to watching television.,Mình thích đọc sách hơn xem truyền hình.
+result,secondary,School,📊,n.,kết quả,Something that happens because of an action or event.,Hard work can lead to a good result.,Chăm chỉ có thể mang lại kết quả tốt.
+bedroom,starters,Daily Life,🛏️,n.,phòng ngủ,A room where someone sleeps.,My bedroom has a small desk.,Phòng ngủ của mình có một chiếc bàn nhỏ.
+green,starters,Daily Life,🟢,adj.,màu xanh lá,Having the colour of grass or leaves.,The frog is green.,Con ếch có màu xanh lá.
+horse,starters,Animals,🐴,n.,con ngựa,A large animal that people can ride.,The horse is running in the field.,Con ngựa đang chạy trên cánh đồng.
+lunch,starters,Food,🥪,n.,bữa trưa,A meal eaten in the middle of the day.,We eat lunch at school.,Chúng mình ăn trưa ở trường.
+noisy,movers,Daily Life,📣,adj.,ồn ào,Making a lot of sound.,The classroom was noisy after the bell.,Lớp học ồn ào sau tiếng chuông.
+tomorrow,movers,Daily Life,🌅,adv.,ngày mai,On the day after today.,We will visit the museum tomorrow.,Ngày mai chúng mình sẽ đến thăm bảo tàng.
+weekend,movers,Daily Life,🎈,n.,cuối tuần,Saturday and Sunday considered together.,My family often visits the beach at the weekend.,Gia đình mình thường đi biển vào cuối tuần.
+forgetful,movers,Daily Life,🤔,adj.,hay quên,Often unable to remember things.,My brother is forgetful about his keys.,Anh trai mình thường hay quên chìa khóa.
+fantastic,flyers,Daily Life,✨,adj.,tuyệt vời,Very good or enjoyable.,We had a fantastic day at the science museum.,Chúng mình đã có một ngày tuyệt vời ở bảo tàng khoa học.
+favourite,flyers,Daily Life,❤️,adj.,yêu thích,Liked more than all the others.,Blue is my favourite colour.,Màu xanh dương là màu mình yêu thích nhất.
+plastic,flyers,Daily Life,♻️,n.,nhựa,A light material used to make many objects.,We should use less plastic at home.,Chúng ta nên dùng ít đồ nhựa hơn ở nhà.
+reduce,flyers,Daily Life,📉,v.,giảm,To make something smaller in amount or size.,We can reduce waste by reusing bags.,Chúng ta có thể giảm rác bằng cách dùng lại túi.
+wild,flyers,Animals,🦊,adj.,hoang dã,Living or growing in nature rather than being cared for by people.,Wild animals need safe places to live.,Động vật hoang dã cần nơi an toàn để sống.
+appointment,ket,Daily Life,🗓️,n.,cuộc hẹn,An arrangement to meet someone at a particular time.,I have a dentist appointment this afternoon.,Chiều nay mình có cuộc hẹn với nha sĩ.
+entrance,ket,Travel,🚪,n.,lối vào,A place where you can enter a building or area.,The main entrance is beside the garden.,Lối vào chính ở cạnh khu vườn.
+repair,ket,Daily Life,🧰,v.,sửa chữa,To fix something that is broken or damaged.,They will repair the old classroom door.,Họ sẽ sửa cánh cửa lớp học cũ.
+responsible,ket,Daily Life,✅,adj.,có trách nhiệm,Having a duty to take care of something or someone.,Each student is responsible for keeping the room tidy.,Mỗi học sinh có trách nhiệm giữ phòng học gọn gàng.
+entrance,secondary,Travel,🚪,n.,lối vào,A place where you can enter a building or area.,The main entrance is beside the garden.,Lối vào chính ở cạnh khu vườn.
+ambitious,pet,School,🚀,adj.,đầy hoài bão,Having a strong wish to succeed or achieve something.,She is ambitious and works hard at school.,Bạn ấy có hoài bão và chăm chỉ học tập.
+decision,pet,Daily Life,🧠,n.,quyết định,A choice that you make after thinking about something.,Choosing a new course was an important decision.,Chọn khóa học mới là một quyết định quan trọng.
+local,pet,Travel,📍,adj.,địa phương,Connected with a particular area or nearby place.,We visited a local market on Sunday.,Chúng mình đã thăm một khu chợ địa phương vào Chủ nhật.
+organise,pet,School,🗂️,v.,sắp xếp,To arrange things or plan an activity.,Our class will organise a book fair.,Lớp chúng mình sẽ tổ chức hội chợ sách.
+recommendation,pet,Daily Life,💬,n.,lời giới thiệu,An opinion that something is good and worth trying.,I chose the book on my teacher's recommendation.,Mình chọn cuốn sách theo lời giới thiệu của giáo viên.
+convenient,pet,Daily Life,⏱️,adj.,tiện lợi,Easy to use or suitable for a particular situation.,Online dictionaries are convenient for quick searches.,Từ điển trực tuyến tiện lợi khi cần tra nhanh.

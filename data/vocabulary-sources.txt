@@ -1,0 +1,10 @@
+Sources used by scripts/fetch_vocab.py
+- Cambridge YLE CSV: https://raw.githubusercontent.com/ozbonus/yle-vocabulary-dataset/main/yle-vocabulary-dataset.csv (repository marks it CC BY-SA 4.0).
+- Cambridge official 2025 word-list PDF: https://www.cambridgeenglish.org/images/506166-starters-movers-flyers-word-list-2025.pdf.
+- Latest Cambridge test vocabulary repository: https://github.com/ozbonus/cambridge-english-test-vocabulary
+- Oxford word list JSON: https://raw.githubusercontent.com/tyypgzl/Oxford-5000-words/main/full-word.json (review upstream repository license before redistribution).
+- Oxford audio/definition dataset: https://raw.githubusercontent.com/winterdl/oxford-5000-vocabulary-audio-definition/main/data/oxford_5000.json (review upstream repository license before redistribution).
+- Concise Vietnamese word glosses: https://github.com/skypediacode/english-vietnamese-dictionary (CC BY-SA 4.0; database at https://github.com/skypediacode/english-vietnamese-dictionary/raw/main/dictionary_en_vi.db).
+- Pronunciation metadata: Free Dictionary API (dictionaryapi.dev).
+- Images: Openverse API results retain image credit, landing page, and per-image license. Openverse data is not endorsed or certified by Openverse.
+- If UNSPLASH_ACCESS_KEY is configured, Unsplash image URLs and creator credits are retained under its license.

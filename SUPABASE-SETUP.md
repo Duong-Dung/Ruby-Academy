@@ -4,20 +4,20 @@
 
 1. Mở https://supabase.com/dashboard và chọn **Sign in**. Có thể dùng GitHub, ChatGPT hoặc email theo các lựa chọn trên trang.
 2. Chọn **New project**, chọn tổ chức, đặt tên Ruby Academy, đặt mật khẩu database mạnh và chọn khu vực gần Việt Nam. Kiểm tra chi phí hiển thị trước khi tạo.
-3. Chờ project sẵn sàng. Trong **SQL Editor**, mở và chạy toàn bộ `supabase/migrations/202612250001_ruby.sql`. SQL tạo bảng, quyền và hai bucket riêng tư.
+3. Chờ project sẵn sàng. Trong **SQL Editor**, chạy lần lượt các tệp trong `supabase/migrations/` theo thứ tự tên: `202612250001_ruby.sql`, `202612250002_allow_multiple_teachers.sql`, rồi `202612250003_admin_archive_settings.sql`. Các migration sau bổ sung quyền tạo nhiều quản trị viên, lưu trữ/khôi phục tài khoản, phần quà, thông báo và nội dung trang Tổng quan.
 4. Mở **Project Settings → API Keys** hoặc nút **Connect** để lấy Project URL, publishable key và secret key. Khóa secret chỉ dành cho máy chủ.
 
 ## 2. Kết nối ứng dụng
 
-Sao chép `.env.supabase.example` thành `.env.supabase.local` và điền các giá trị. `SUPABASE_ANON_KEY` nhận publishable key hoặc legacy anon key. `SUPABASE_SERVICE_ROLE_KEY` nhận secret key hoặc legacy service_role key. Tạo `RUBY_SETUP_CODE` ngẫu nhiên dài ít nhất 32 ký tự. Không đưa tệp này vào Git hoặc gửi khóa qua chat.
+Sao chép `.env.supabase.example` thành `.env.supabase.local` và điền các giá trị. `SUPABASE_ANON_KEY` nhận publishable key hoặc legacy anon key. `SUPABASE_SERVICE_ROLE_KEY` nhận secret key hoặc legacy service_role key. Không đưa tệp này vào Git hoặc gửi khóa qua chat.
 
 Chạy tại máy bằng PowerShell
 
 ```powershell
-node --env-file=.env.supabase.local server.mjs
+npm run start:supabase
 ```
 
-Mở http://127.0.0.1:3000 . Nếu cơ sở dữ liệu trống, chọn hồ sơ góc trên bên phải → **Thiết lập giáo viên**, nhập mã thiết lập và tạo tài khoản. Giáo viên đăng nhập để tạo học viên, bài học, đề và tải tài liệu.
+Mở http://127.0.0.1:3000. Dùng tài khoản quản trị đã thiết lập riêng cho project. Nếu cần đặt lại tài khoản, đặt `RUBY_ADMIN_PASSWORD` (ít nhất 16 ký tự, riêng tư) trong PowerShell rồi chạy `npm run reset:admin:supabase`. Không dùng mật khẩu mẫu hoặc chia sẻ mật khẩu trong kho Git.
 
 Với website Sites đã triển khai, đặt bốn biến trên trong môi trường máy chủ của Site, đánh dấu khóa secret và mã thiết lập là bí mật, rồi triển khai lại. Khi `SUPABASE_URL` được đặt, ứng dụng sử dụng Supabase. Khi chưa đặt, bản Sites tiếp tục dùng cơ sở dữ liệu D1 cũ để giữ dữ liệu hiện có. Màn quản lý hiển thị trạng thái này.
 

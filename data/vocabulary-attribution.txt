@@ -1,0 +1,2 @@
+EnglishCue (2026). English vocabulary by topic and level dataset. https://englishcue.app/datasets/english-vocabulary-by-topic. Licensed under CC BY 4.0.
+Skypedia. English–Vietnamese Dictionary. https://github.com/skypediacode/english-vietnamese-dictionary. Vietnamese gloss data licensed under CC BY-SA 4.0. Derived vocabulary glosses are attributed in data/vocabulary.json and data/vocabulary-sources.txt.

@@ -4,10 +4,17 @@
   "type": "module",
   "scripts": {
     "start": "node server.mjs",
+    "start:supabase": "node --env-file=.env.supabase.local server.mjs",
+    "reset:admin": "node scripts/reset-admin.mjs",
+    "reset:admin:supabase": "node --env-file=.env.supabase.local scripts/reset-admin.mjs --supabase",
     "test": "node scripts/test.mjs",
     "test:supabase": "node scripts/test-supabase.mjs",
     "build": "node scripts/build.mjs",
-    "validate": "node scripts/validate-artifact.mjs"
+    "validate": "node scripts/validate-artifact.mjs",
+    "import:listening": "node scripts/import-tatoeba.mjs",
+    "vocabulary:build": "node scripts/build-vocabulary.mjs",
+    "vocabulary:curriculum": "node scripts/import-curriculum-vocabulary.mjs",
+    "vocabulary:fetch": "python scripts/fetch_vocab.py"
   },
   "engines": {"node": ">=22.13"}
 }
