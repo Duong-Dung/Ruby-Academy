@@ -1,0 +1,10 @@
+dist/
+data/
+*.sqlite*
+*.tar.gz
+.env*
+!.env.supabase.example
+node_modules/
+backups/
+*.credentials.csv
+*.private.json

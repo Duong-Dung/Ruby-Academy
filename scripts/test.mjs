@@ -1,0 +1,45 @@
+import assert from 'node:assert/strict';
+import {spawn} from 'node:child_process';
+import {mkdtempSync,cpSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join,resolve} from 'node:path';
+const dir=mkdtempSync(join(tmpdir(),'ruby-test-'));
+for(const f of ['server.mjs','router.mjs','supabase-backend.mjs','backend.mjs','catalog.mjs','schema.sql','public'])cpSync(resolve(f),join(dir,f),{recursive:true});
+const proc=spawn(process.execPath,['server.mjs'],{cwd:dir,env:{...process.env,PORT:'31847',RUBY_SETUP_CODE:'test-setup-code'},stdio:['ignore','pipe','pipe']});
+let output='';proc.stdout.on('data',c=>output+=c);
+const base='http://127.0.0.1:31847';
+async function call(path,data,cookie){let r=await fetch(base+'/api/'+path,data===undefined?{headers:{cookie:cookie||''}}:{method:'POST',headers:{'content-type':'application/json',cookie:cookie||''},body:JSON.stringify(data)});return {status:r.status,body:await r.json(),cookie:r.headers.get('set-cookie')?.split(';')[0]}}
+try{
+ for(let i=0;i<50&&!output.includes('Ruby Academy:');i++)await new Promise(r=>setTimeout(r,100));
+ assert.equal((await fetch(base)).status,200);
+ assert.equal((await call('catalog')).body.levels.length,5);
+ assert.equal((await call('setup',{code:'bad',name:'Teacher',username:'teacher',password:'password123'})).status,403);
+ assert.equal((await call('setup',{code:'test-setup-code',name:'Teacher',username:'teacher',password:'password123'})).status,200);
+ const teacher=await call('login',{username:'teacher',password:'password123'});assert.ok(teacher.cookie);
+ assert.equal((await call('students',{name:'Student',username:'student',password:'password123'},teacher.cookie)).status,200);
+ const student=await call('login',{username:'student',password:'password123'});assert.ok(student.cookie);
+ assert.equal((await call('manage',undefined,student.cookie)).status,403);
+ let a=await call('attendance',{},student.cookie);assert.equal(a.body.user.points,5);
+ a=await call('attendance',{},student.cookie);assert.equal(a.body.user.points,5);
+ a=await call('complete',{id:'s-hello'},student.cookie);assert.equal(a.body.user.points,15);
+ a=await call('grade',{level:'starters',answers:[1,0,0]},student.cookie);assert.equal(a.body.result.score,3);assert.equal(a.body.user.points,25);
+ a=await call('redeem',{id:'sticker'},student.cookie);assert.equal(a.body.user.points,5);
+ const id=a.body.user.redemptions[0].id;
+ assert.equal((await call('review',{id,status:'rejected'},teacher.cookie)).status,200);
+ assert.equal((await call('me',undefined,student.cookie)).body.user.points,25);
+ assert.equal((await call('tests',{title:'Teacher test',level:'starters',questions:'Choose a colour | Red | Blue | Green | A'},student.cookie)).status,403);
+ assert.equal((await call('tests',{title:'Teacher test',level:'starters',questions:'Choose a colour | Red | Blue | Green | A'},teacher.cookie)).status,200);
+ const test=(await call('catalog')).body.tests[0];
+ assert.equal(test.title,'Teacher test');assert.equal(test.size,1);
+ const questions=(await call('quiz/'+test.id)).body;assert.equal(questions[0].correct,undefined);
+ a=await call('grade',{level:test.id,answers:[0]},student.cookie);assert.equal(a.body.result.score,1);assert.equal(a.body.user.points,35);
+ const attemptId=crypto.randomUUID(),submission={level:'starters',answers:[1,0,0],attemptId};
+ a=await call('grade',submission,student.cookie);const count=a.body.user.attempts.length;
+ a=await call('grade',submission,student.cookie);assert.equal(a.body.user.attempts.length,count);
+ assert.equal((await call('backup',undefined,student.cookie)).status,403);
+ assert.equal((await call('backup',undefined,teacher.cookie)).body.profiles.length,2);
+ assert.equal((await call('password',{current:'password123',password:'newpassword123'},student.cookie)).status,200);
+ assert.equal((await call('me',undefined,student.cookie)).body.user,null);
+ assert.ok((await call('login',{username:'student',password:'newpassword123'})).cookie);
+ console.log('PASS: setup, login, authorization, attendance, lessons, quiz and redemption');
+}finally{proc.kill();await new Promise(r=>proc.once('exit',r));rmSync(dir,{recursive:true,force:true})}

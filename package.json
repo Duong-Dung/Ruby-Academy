@@ -1,0 +1,13 @@
+{
+  "name": "ruby-academy",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node scripts/test.mjs",
+    "test:supabase": "node scripts/test-supabase.mjs",
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate-artifact.mjs"
+  },
+  "engines": {"node": ">=22.13"}
+}

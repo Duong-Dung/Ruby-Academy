@@ -1,0 +1,15 @@
+import {mkdir,writeFile} from 'node:fs/promises';
+import {resolve,join} from 'node:path';
+import {snapshotCsv} from '../supabase-backend.mjs';
+const url=process.env.SUPABASE_URL?.replace(/\/$/,'');
+const key=process.env.SUPABASE_SERVICE_ROLE_KEY;
+if(!url||!key)throw Error('Set SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY in a protected environment file.');
+const headers={apikey:key,'content-type':'application/json',...(key.startsWith('eyJ')?{authorization:'Bearer '+key}:{})};
+const res=await fetch(url+'/rest/v1/rpc/ruby_backup_snapshot',{method:'POST',headers,body:'{}'});
+if(!res.ok)throw Error('Backup request failed: HTTP '+res.status);
+const snapshot=await res.json(),dir=resolve(process.argv[2]||'backups');
+await mkdir(dir,{recursive:true,mode:0o700});
+const stamp=new Date().toISOString().replace(/[:.]/g,'-');
+await writeFile(join(dir,'ruby-'+stamp+'.json'),JSON.stringify(snapshot,null,2),{mode:0o600,flag:'wx'});
+await writeFile(join(dir,'ruby-'+stamp+'.csv'),snapshotCsv(snapshot),{mode:0o600,flag:'wx'});
+console.log('Backup saved to '+dir);
