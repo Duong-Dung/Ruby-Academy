@@ -20,7 +20,7 @@ if(process.argv.includes('--supabase')){
  const key=process.env.SUPABASE_SERVICE_ROLE_KEY;
  if(!base||!key){console.error('Supabase URL and service role key are required.');process.exit(1)}
  async function call(path,{method='GET',body,prefer}={}){
-  const headers={apikey:key,authorization:'Bearer '+key};
+  const headers={apikey:key,...(key.startsWith('eyJ')?{authorization:'Bearer '+key}:{})};
   if(body!==undefined)headers['content-type']='application/json';
   if(prefer)headers.prefer=prefer;
   const response=await fetch(base+path,{method,headers,body:body===undefined?undefined:JSON.stringify(body)});
@@ -48,7 +48,7 @@ if(process.argv.includes('--supabase')){
  db.exec(await (await import('node:fs/promises')).readFile(resolve('schema.sql'),'utf8'));
  db.exec('BEGIN IMMEDIATE');
  try{
-  for(const table of ['sessions','attendance','completions','redemptions','attempts','login_attempts','users'])db.exec('DELETE FROM '+table);
+  for(const table of ['sessions','attendance','completions','redemptions','attempts','login_attempts','account_archive','student_academic','users'])db.exec('DELETE FROM '+table);
   db.prepare('INSERT INTO users(id,name,username,password,role) VALUES(?,?,?,?,?)').run(randomBytes(24).toString('hex'),name,username,passwordHash(password),'teacher');
   db.exec('COMMIT');
  }catch(error){db.exec('ROLLBACK');throw error}finally{db.close()}

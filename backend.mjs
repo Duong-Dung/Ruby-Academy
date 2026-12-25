@@ -28,7 +28,8 @@ async function profile(db,u) {
  const completions=await all(db,'SELECT item,score,created FROM completions WHERE user_id=? ORDER BY created DESC',u.id);
  const redemptions=await all(db,'SELECT id,reward,cost,status,created FROM redemptions WHERE user_id=? ORDER BY created DESC',u.id);
  const attempts=await all(db,'SELECT id,test_id,score,total,created FROM attempts WHERE user_id=? ORDER BY created DESC',u.id);
- return {id:u.id,name:u.name,role:u.role,points:u.points,attendance,streak:streak(attendance),completions,redemptions,attempts,today:day()};
+ const academic=await one(db,'SELECT school_grade,school_year,updated_at FROM student_academic WHERE user_id=?',u.id);
+ return {id:u.id,name:u.name,username:u.username,role:u.role,points:u.points,schoolGrade:academic?.school_grade||'',schoolYear:academic?.school_year||'',schoolUpdatedAt:academic?.updated_at||null,attendance,streak:streak(attendance),completions,redemptions,attempts,today:day()};
 }
 async function identity(db,request) {
  const cookie=request.headers.get('cookie')??'';
@@ -43,15 +44,18 @@ async function createUser(db,b,role) {
  if(!/^[a-z0-9._-]+$/.test(username))fail('Tên đăng nhập chỉ gồm chữ không dấu, số, dấu chấm, gạch dưới hoặc gạch ngang.');
  const password=textField(b.password,8,128,'Mật khẩu');
  if(await one(db,'SELECT id FROM users WHERE username=?',username))fail('Tên đăng nhập đã tồn tại.');
+ const academic=validateAcademic(b.schoolGrade,b.schoolYear),academicAt=academic.schoolGrade||academic.schoolYear?now():null;
  const id=random();
  await run(db,'INSERT INTO users(id,name,username,password,role) VALUES(?,?,?,?,?)',id,name,username,await passwordHash(password),role);
+ await run(db,'INSERT INTO student_academic(user_id,school_grade,school_year,updated_at) VALUES(?,?,?,?)',id,academic.schoolGrade,academic.schoolYear,academicAt);
  return id;
 }
+function validateAcademic(gradeValue,yearValue){const schoolGrade=String(gradeValue??'').trim(),schoolYear=String(yearValue??'').trim();if(schoolGrade&&!['not_attending',...Array.from({length:12},(_,i)=>'Lớp '+(i+1))].includes(schoolGrade))fail('Lớp học không hợp lệ.');if(schoolYear&&!/^\d{4}-\d{4}$/.test(schoolYear))fail('Năm học không hợp lệ.');return {schoolGrade,schoolYear}}
 async function testRecord(db,id) {return await one(db,'SELECT * FROM practice_tests WHERE id=?',String(id));}
 function splitLearningContent(rows){
  const customLessons=[],customVocabulary=[],hiddenVocabulary=[];
  for(const row of rows){let data;try{data=JSON.parse(row.content)}catch{data=null}
-  if(data?.type==='vocabulary')customVocabulary.push({id:row.id,level:row.level,word:row.title,...data});
+  if(data?.type==='vocabulary')customVocabulary.push({id:row.id,level:row.level,word:row.title,...data,type:data.partOfSpeech||'noun'});
   else if(data?.type==='vocabulary_deleted')hiddenVocabulary.push(row.id);
   else customLessons.push(row);
  }
@@ -117,7 +121,7 @@ export async function api(request,env) {
    }
    if(path==='/api/manage') {
     requireUser(u,'teacher');
-    const users=await all(db,"SELECT users.id,name,username,role,points,account_archive.archived_at FROM users LEFT JOIN account_archive ON account_archive.user_id=users.id ORDER BY account_archive.archived_at,role,name");
+    const users=await all(db,"SELECT users.id,name,username,role,points,account_archive.archived_at,student_academic.school_grade AS schoolGrade,student_academic.school_year AS schoolYear,student_academic.updated_at AS schoolUpdatedAt FROM users LEFT JOIN account_archive ON account_archive.user_id=users.id LEFT JOIN student_academic ON student_academic.user_id=users.id ORDER BY account_archive.archived_at,role,name");
     const attendance=await all(db,'SELECT user_id,day FROM attendance ORDER BY day DESC');
     const redemptions=await all(db,'SELECT redemptions.*,users.name FROM redemptions JOIN users ON users.id=redemptions.user_id ORDER BY created DESC');
     const attempts=await all(db,'SELECT id,user_id,test_id,score,total,created FROM attempts ORDER BY created DESC');
@@ -170,10 +174,12 @@ export async function api(request,env) {
    return json({ok:true},200,{'set-cookie':'ruby_session=; HttpOnly; SameSite=Lax; Path=/; Max-Age=0'+(url.protocol==='https:'?'; Secure':'')});
   }
   if(path==='/api/check') {
-   if(!publicQuiz(b.level))fail('Đăng nhập để nộp đề của giáo viên.',401);
+   if(!publicQuiz(b.level)&&u?.role!=='teacher')fail('Đăng nhập để nộp đề của giáo viên.',401);
    try{return json({result:await gradeFor(db,b.level,b.answers)});}catch(e){fail(e.message);}
   }
   requireUser(u);
+  if(path==='/api/academic'){const academic=validateAcademic(b.schoolGrade,b.schoolYear);await run(db,'INSERT INTO student_academic(user_id,school_grade,school_year,updated_at) VALUES(?,?,?,?) ON CONFLICT(user_id) DO UPDATE SET school_grade=excluded.school_grade,school_year=excluded.school_year,updated_at=excluded.updated_at',u.id,academic.schoolGrade,academic.schoolYear,now());return json({user:await profile(db,await one(db,'SELECT * FROM users WHERE id=?',u.id))});}
+  if(path==='/api/profile'){const name=textField(b.name,2,80,'Họ tên'),username=textField(b.username,3,40,'Tên đăng nhập').toLowerCase();if(!/^[a-z0-9._-]+$/.test(username))fail('Tên đăng nhập chỉ gồm chữ không dấu, số, dấu chấm, gạch dưới hoặc gạch ngang.');if(await one(db,'SELECT id FROM users WHERE username=? AND id<>?',username,u.id))fail('Tên đăng nhập đã tồn tại.');await run(db,'UPDATE users SET name=?,username=? WHERE id=?',name,username,u.id);return json({user:await profile(db,await one(db,'SELECT * FROM users WHERE id=?',u.id))});}
   if(path==='/api/password'){
    if(typeof b.password!=='string'||b.password.length<8||b.password.length>128)fail('Mật khẩu mới cần từ 8 đến 128 ký tự.');
    if(!equal(await passwordHash(String(b.current||''),u.password.split(':')[0]),u.password))fail('Mật khẩu hiện tại không đúng.',401);
@@ -189,8 +195,9 @@ export async function api(request,env) {
     if(!/^[a-z0-9._-]+$/.test(username)||!['student','teacher'].includes(role)||!Number.isInteger(points)||points<0||points>1000000)fail('Thông tin tài khoản không hợp lệ.');
     const target=await one(db,'SELECT * FROM users WHERE id=?',id);if(!target)fail('Không tìm thấy tài khoản.',404);
     if(await one(db,'SELECT id FROM users WHERE username=? AND id<>?',username,id))fail('Tên đăng nhập đã tồn tại.');
-    if(target.role==='teacher'&&role!=='teacher'&&(await one(db,"SELECT COUNT(*) AS n FROM users WHERE role='teacher'")).n<=1)fail('Không thể hạ quyền giáo viên cuối cùng.');
+    if(target.role==='teacher'&&role!=='teacher'&&(await one(db,"SELECT COUNT(*) AS n FROM users WHERE role='teacher' AND id NOT IN (SELECT user_id FROM account_archive)")).n<=1)fail('Không thể hạ quyền giáo viên cuối cùng.');
     await run(db,'UPDATE users SET name=?,username=?,role=?,points=? WHERE id=?',name,username,role,points,id);
+    const academic=validateAcademic(b.schoolGrade,b.schoolYear);await run(db,'INSERT INTO student_academic(user_id,school_grade,school_year,updated_at) VALUES(?,?,?,?) ON CONFLICT(user_id) DO UPDATE SET school_grade=excluded.school_grade,school_year=excluded.school_year,updated_at=excluded.updated_at',id,academic.schoolGrade,academic.schoolYear,now());
     if(typeof b.password==='string'&&b.password){if(b.password.length<8||b.password.length>128)fail('Mật khẩu cần từ 8 đến 128 ký tự.');await run(db,'UPDATE users SET password=? WHERE id=?',await passwordHash(b.password),id);await run(db,'DELETE FROM sessions WHERE user_id=?',id);}
     return json({ok:true});
    }
@@ -213,17 +220,29 @@ export async function api(request,env) {
    if(action==='reward-save'||action==='reward-delete'){const id=textField(b.id,2,80,'Mã quà');if(action==='reward-delete'){await run(db,'INSERT INTO reward_overrides(id,name,cost,icon,deleted) VALUES(?,?,? ,?,1) ON CONFLICT(id) DO UPDATE SET deleted=1',id,String(b.name||id),Math.max(1,Number(b.cost)||1),String(b.icon||'gift'));return json({ok:true})}const name=textField(b.name,2,100,'Tên quà'),cost=Number(b.cost),iconName=textField(b.icon||'gift',2,30,'Biểu tượng');if(!Number.isInteger(cost)||cost<1||cost>1000000)fail('Điểm đổi quà không hợp lệ.');await run(db,'INSERT INTO reward_overrides(id,name,cost,icon,deleted) VALUES(?,?,?,?,0) ON CONFLICT(id) DO UPDATE SET name=excluded.name,cost=excluded.cost,icon=excluded.icon,deleted=0',id,name,cost,iconName);return json({ok:true})}
    if(action==='announcement-save'){const id=textField(b.id||random(),8,100,'Thông báo'),title=textField(b.title,2,120,'Tiêu đề'),body=textField(b.body,2,2000,'Nội dung');await run(db,'INSERT INTO announcements(id,title,body,created,active) VALUES(?,?,?,?,1) ON CONFLICT(id) DO UPDATE SET title=excluded.title,body=excluded.body,active=1',id,title,body,now());return json({ok:true})}
    if(action==='announcement-delete'){await run(db,'UPDATE announcements SET active=0 WHERE id=?',textField(b.id,8,100,'Thông báo'));return json({ok:true})}
-   if(action==='settings-save'){const key=String(b.key||'');if(!['overviewTitle','overviewDescription'].includes(key))fail('Cài đặt không hợp lệ.');const value=textField(b.value,2,220,'Nội dung');await run(db,'INSERT INTO site_settings(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value',key,value);return json({ok:true})}
+   if(action==='settings-save'){const key=String(b.key||'');if(key==='schoolYears'){let years;try{years=JSON.parse(String(b.value||'[]'))}catch{fail('Danh sách năm học không hợp lệ.')}if(!Array.isArray(years)||years.length>100||years.some(y=>typeof y!=='string'||!/^\d{4}-\d{4}$/.test(y)||Number(y.slice(5))!==Number(y.slice(0,4))+1))fail('Danh sách năm học không hợp lệ.');const value=JSON.stringify([...new Set(years)]);await run(db,'INSERT INTO site_settings(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value',key,value);return json({ok:true})}if(!['overviewTitle','overviewDescription'].includes(key))fail('Cài đặt không hợp lệ.');const value=textField(b.value,2,220,'Nội dung');await run(db,'INSERT INTO site_settings(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value',key,value);return json({ok:true})}
    fail('Thao tác quản trị không hợp lệ.');
   }
   if(path==='/api/vocab-review') {
    requireUser(u);const id=textField(b.id,3,100,'Từ vựng'),status=String(b.status||'');if(!['again','unsure','mastered'].includes(status))fail('Trạng thái ôn tập không hợp lệ.');
    let exists=publicCatalog().vocabulary.some(v=>v.id===id);if(!exists){const row=await one(db,'SELECT content FROM lessons WHERE id=?',id);try{exists=JSON.parse(row?.content||'{}').type==='vocabulary'}catch{}}
    if(!exists)fail('Không tìm thấy từ vựng.',404);
-   const item='vocab:'+id,old=await one(db,'SELECT score FROM completions WHERE user_id=? AND item=?',u.id,item),awarded=old&&(old.score===2||old.score>=10),value=({again:0,unsure:1,mastered:2})[status]+(awarded?10:0);
-   await run(db,'INSERT INTO completions(user_id,item,score,created) VALUES(?,?,?,?) ON CONFLICT(user_id,item) DO UPDATE SET score=excluded.score,created=excluded.created',u.id,item,value,now());
-   if(status==='mastered'&&!awarded)await run(db,'UPDATE users SET points=points+2 WHERE id=?',u.id);
-   return json({user:await profile(db,await one(db,'SELECT * FROM users WHERE id=?',u.id)),awarded:status==='mastered'&&!awarded});
+   const item='vocab:'+id,ts=now();
+   let awarded=false;
+   if(status==='mastered'){
+    const res=await db.batch([
+     stmt(db,'INSERT OR IGNORE INTO completions(user_id,item,score,created) VALUES(?,?,2,?)',u.id,item,ts),
+     stmt(db,'UPDATE users SET points=points+2 WHERE id=? AND changes()=1',u.id),
+     stmt(db,'UPDATE completions SET score=2, created=? WHERE user_id=? AND item=? AND score<2',ts,u.id,item),
+     stmt(db,'UPDATE users SET points=points+2 WHERE id=? AND changes()=1',u.id),
+     stmt(db,'UPDATE completions SET score=12, created=? WHERE user_id=? AND item=? AND score>=10',ts,u.id,item)
+    ]);
+    awarded=Boolean(res[1]?.meta?.changes||res[3]?.meta?.changes);
+   }else{
+    const base=({again:0,unsure:1})[status];
+    await run(db,'INSERT INTO completions(user_id,item,score,created) VALUES(?,?,?,?) ON CONFLICT(user_id,item) DO UPDATE SET score=CASE WHEN score=2 OR score>=10 THEN ?+10 ELSE ? END, created=excluded.created',u.id,item,base,ts,base,base);
+   }
+   return json({user:await profile(db,await one(db,'SELECT * FROM users WHERE id=?',u.id)),awarded});
   }
   if(path==='/api/lessons') {
    requireUser(u,'teacher'); if(![...levels,...programs].some(x=>x.id===b.level))fail('Cấp độ không hợp lệ.');
@@ -261,8 +280,10 @@ export async function api(request,env) {
   } else if(path==='/api/complete' || path==='/api/grade') {
    let item,score;
    if(path==='/api/complete') {
-    const custom=await one(db,'SELECT id FROM lessons WHERE id=?',String(b.id));
-    if(!lessons.some(x=>x.id===b.id)&&!custom)fail('Không tìm thấy bài học.');
+    const custom=await one(db,'SELECT id,content FROM lessons WHERE id=?',String(b.id));
+    let customIsLesson=false;
+    if(custom){try{const parsed=JSON.parse(custom.content);customIsLesson=parsed?.type!=='vocabulary'&&parsed?.type!=='vocabulary_deleted';}catch{customIsLesson=true;}}
+    if(!lessons.some(x=>x.id===b.id)&&!customIsLesson)fail('Không tìm thấy bài học.');
     item='lesson:'+b.id;score=1;
    } else {
     let result;try{result=await gradeFor(db,b.level,b.answers);}catch(e){fail(e.message);}

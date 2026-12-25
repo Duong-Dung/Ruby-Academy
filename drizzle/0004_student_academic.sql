@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS student_academic (user_id TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE, school_grade TEXT NOT NULL DEFAULT '', school_year TEXT NOT NULL DEFAULT '', updated_at TEXT);

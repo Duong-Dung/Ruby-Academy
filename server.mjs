@@ -1,6 +1,6 @@
 import {createServer} from 'node:http';
 import {DatabaseSync} from 'node:sqlite';
-import {readFileSync,mkdirSync} from 'node:fs';
+import {readFileSync,mkdirSync,existsSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {dirname,join} from 'node:path';
 import {randomBytes} from 'node:crypto';
@@ -8,7 +8,7 @@ import {api} from './router.mjs';
 const root=dirname(fileURLToPath(import.meta.url));
 mkdirSync(join(root,'data'),{recursive:true});
 const sqlite=new DatabaseSync(join(root,'data','ruby.sqlite'));
-sqlite.exec('PRAGMA foreign_keys=ON; PRAGMA journal_mode=WAL;');
+sqlite.exec('PRAGMA foreign_keys=ON; PRAGMA journal_mode=WAL; PRAGMA busy_timeout=5000;');
 sqlite.exec(readFileSync(join(root,'schema.sql'),'utf8'));
 class Statement {
  constructor(sql,args=[]){this.sql=sql;this.args=args}
@@ -38,7 +38,7 @@ createServer(async(req,res)=>{
    res.writeHead(response.status,Object.fromEntries(response.headers));res.end(Buffer.from(await response.arrayBuffer()));return;
   }
   const audioMatch=url.pathname.match(/^\/audio\/tatoeba-(\d+)\.mp3$/);
-  if(audioMatch){const audio=readFileSync(join(root,'public','audio','tatoeba-'+audioMatch[1]+'.mp3'));res.writeHead(200,{'content-type':'audio/mpeg','x-content-type-options':'nosniff','cache-control':'public, max-age=86400'});res.end(audio);return}
+  if(audioMatch){const audioPath=join(root,'public','audio','tatoeba-'+audioMatch[1]+'.mp3');if(!existsSync(audioPath)){res.writeHead(404);res.end('Not found');return}const audio=readFileSync(audioPath);res.writeHead(200,{'content-type':'audio/mpeg','x-content-type-options':'nosniff','cache-control':'public, max-age=86400'});res.end(audio);return}
   const f=files[url.pathname];if(!f){res.writeHead(404);res.end('Not found');return}
   res.writeHead(200,{'content-type':f[1],'x-content-type-options':'nosniff'});res.end(readFileSync(join(root,'public',f[0])));
  }catch(e){res.writeHead(500);res.end('Server error')}

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {supabaseApi} from '../supabase-backend.mjs';
-const tables=Object.fromEntries(['profiles','sessions','attendance','completions','attempts','redemptions','lessons','tests','files'].map(x=>['ruby_'+x,[]]));
+const tables=Object.fromEntries(['profiles','sessions','attendance','completions','attempts','redemptions','lessons','tests','files','account_archive','reward_overrides','announcements','site_settings','student_academic'].map(x=>['ruby_'+x,[]]));
 const auth=[],objects=new Map(),realFetch=globalThis.fetch;
 const response=(v,status=200)=>new Response(v===null?null:JSON.stringify(v),{status,headers:{'content-type':'application/json'}});
 globalThis.fetch=async(url,opt={})=>{
@@ -31,7 +31,17 @@ globalThis.fetch=async(url,opt={})=>{
  if(u.pathname.startsWith('/rest/v1/')){
   assert.equal(h.get('apikey'),'test-secret');
   const t=tables[u.pathname.split('/').pop()];if(!t)throw Error('Unknown table');
-  if(method==='POST'){const row={...b};if(u.pathname.endsWith('ruby_profiles'))row.points??=0;if(u.pathname.endsWith('ruby_files'))row.id??=crypto.randomUUID();t.push(row);return response([row])}
+  if(method==='POST'){
+   const row={...b};if(u.pathname.endsWith('ruby_profiles'))row.points??=0;if(u.pathname.endsWith('ruby_files'))row.id??=crypto.randomUUID();
+   const conflict=u.searchParams.get('on_conflict');
+   if(conflict){const keys=conflict.split(',');const idx=t.findIndex(r=>keys.every(k=>String(r[k])===String(row[k])));if(idx>=0){t[idx]={...t[idx],...row};return response([t[idx]])}}
+   t.push(row);return response([row]);
+  }
+  if(method==='PATCH'){
+   const filters=[...u.searchParams];
+   for(const row of t)if(filters.every(([k,v])=>v.startsWith('eq.')?String(row[k])===v.slice(3):v.startsWith('neq.')?String(row[k])!==v.slice(4):true))Object.assign(row,b);
+   return response(null);
+  }
   if(method==='DELETE'){const filters=[...u.searchParams];for(let i=t.length-1;i>=0;i--)if(filters.every(([k,v])=>v.startsWith('eq.')&&String(t[i][k])===v.slice(3)))t.splice(i,1);return response(null)}
   let rows=t.filter(row=>[...u.searchParams].every(([k,v])=>v.startsWith('eq.')?String(row[k])===v.slice(3):v.startsWith('gt.')?String(row[k])>v.slice(3):true));
   const offset=Number(u.searchParams.get('offset')||0),limit=Number(u.searchParams.get('limit')||1000);
@@ -63,7 +73,9 @@ try{
  const attemptId=crypto.randomUUID(),submission={level:'starters',answers:[1,0,0,1,1,0,2,1,0,0],attemptId};
  let a=await call('grade',submission,student.cookie);assert.equal(a.body.result.score,10);assert.equal(a.body.result.total,10);assert.equal(a.body.user.points,15);
  a=await call('grade',submission,student.cookie);assert.equal(a.body.user.attempts.length,1);assert.equal(a.body.user.points,15);
- const form=new FormData();form.set('lessonId','s-hello');form.set('title','Lesson PDF');form.set('file',new Blob(['%PDF-test'],{type:'application/pdf'}),'lesson.pdf');
+ assert.equal((await call('lessons',{level:'starters',title:'Hello Lesson',slides:'Welcome\nHello everyone!'},teacher.cookie)).status,200);
+ const lessonId=(await call('catalog')).body.lessons[0].id;
+ const form=new FormData();form.set('lessonId',lessonId);form.set('title','Lesson PDF');form.set('file',new Blob(['%PDF-test'],{type:'application/pdf'}),'lesson.pdf');
  assert.equal((await call('files',form,student.cookie)).status,403);
  assert.equal((await call('files',form,teacher.cookie)).status,200);assert.equal(objects.size,1);
  const file=(await call('catalog')).body.files[0];assert.equal((await call('files/'+file.id,undefined,student.cookie)).status,302);

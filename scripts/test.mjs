@@ -1,10 +1,12 @@
 import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
-import {mkdtempSync,cpSync,rmSync} from 'node:fs';
+import {mkdtempSync,mkdirSync,cpSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join,resolve} from 'node:path';
 const dir=mkdtempSync(join(tmpdir(),'ruby-test-'));
 for(const f of ['server.mjs','router.mjs','supabase-backend.mjs','backend.mjs','catalog.mjs','open-listening.mjs','schema.sql','public'])cpSync(resolve(f),join(dir,f),{recursive:true});
+mkdirSync(join(dir,'data'),{recursive:true});
+cpSync(resolve('data/vocabulary.generated.mjs'),join(dir,'data/vocabulary.generated.mjs'));
 const proc=spawn(process.execPath,['server.mjs'],{cwd:dir,env:{...process.env,PORT:'31847',RUBY_SETUP_CODE:'test-setup-code'},stdio:['ignore','pipe','pipe']});
 let output='';proc.stdout.on('data',c=>output+=c);
 const base='http://127.0.0.1:31847';
@@ -32,7 +34,12 @@ try{
  assert.equal((await call('manage',undefined,student.cookie)).status,403);
  let a=await call('attendance',{},student.cookie);assert.equal(a.body.user.points,5);
  a=await call('attendance',{},student.cookie);assert.equal(a.body.user.points,5);
- a=await call('complete',{id:'s-hello'},student.cookie);assert.equal(a.body.user.points,15);
+ assert.equal((await call('lessons',{level:'starters',title:'Hello Lesson',slides:'Welcome\nHello everyone!'},teacher.cookie)).status,200);
+ const lessonId=(await call('catalog')).body.lessons[0].id;
+ a=await call('complete',{id:lessonId},student.cookie);assert.equal(a.body.user.points,15);
+ assert.equal((await call('vocabulary',{level:'starters',word:'starlight',partOfSpeech:'noun',meaningVi:'ánh sao',definitionEn:'Light that comes from the stars.',exampleEn:'We walked under the starlight.',exampleVi:'Chúng mình đi dạo dưới ánh sao.'},teacher.cookie)).status,200);
+ const addedVocab=(await call('catalog')).body.vocabulary.find(v=>v.word==='starlight'&&v.meaningVi==='ánh sao');
+ assert.ok(addedVocab&&addedVocab.type==='noun');
  const starterAnswers=[1,0,0,1,1,0,2,1,0,0];
  a=await call('grade',{level:'starters',answers:starterAnswers},student.cookie);assert.equal(a.body.result.score,10);assert.equal(a.body.result.total,10);assert.equal(a.body.user.points,25);
  a=await call('redeem',{id:'sticker'},student.cookie);assert.equal(a.body.user.points,5);
@@ -54,4 +61,4 @@ try{
  assert.equal((await call('me',undefined,student.cookie)).body.user,null);
  assert.ok((await call('login',{username:'student',password:'newpassword123'})).cookie);
  console.log('PASS: setup, login, authorization, attendance, lessons, quiz and redemption');
-}finally{proc.kill();await new Promise(r=>proc.once('exit',r));rmSync(dir,{recursive:true,force:true})}
+}finally{if(proc.exitCode===null){proc.kill();await new Promise(r=>proc.once('exit',r));}rmSync(dir,{recursive:true,force:true})}
