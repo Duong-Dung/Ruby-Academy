@@ -34,7 +34,8 @@ const files={'/':['index.html','text/html; charset=utf-8'],'/style.css':['style.
 const port=Number(process.env.PORT||3000),host=process.env.HOST||'127.0.0.1';
 createServer(async(req,res)=>{
  try{
-  const url=new URL(req.url,'http://'+(req.headers.host||'localhost:'+port));
+  const proto=String(req.headers['x-forwarded-proto']||'').split(',')[0].trim().toLowerCase()==='https'?'https':'http';
+  const url=new URL(req.url,proto+'://'+(req.headers.host||'localhost:'+port));
   if(url.pathname.startsWith('/api/')){
    let chunks=[],size=0;
    for await(const chunk of req){size+=chunk.length;if(size>30000000){res.writeHead(413);res.end();return}chunks.push(chunk)}

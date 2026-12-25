@@ -27,6 +27,9 @@ try{
  assert.equal((await call('setup',{code:'bad',name:'Teacher',username:'teacher',password:'password123'})).status,403);
  assert.equal((await call('setup',{code:'test-setup-code',name:'Teacher',username:'teacher',password:'password123'})).status,200);
  const teacher=await call('login',{username:'teacher',password:'password123'});assert.ok(teacher.cookie);
+ // Verify HTTPS reverse proxy (Render/Railway/Nginx) Origin + X-Forwarded-Proto handling
+ const proxied=await fetch(base+'/api/login',{method:'POST',headers:{'content-type':'application/json','x-forwarded-proto':'https',origin:'https://127.0.0.1:31847'},body:JSON.stringify({username:'teacher',password:'password123'})});
+ assert.equal(proxied.status,200);assert.match(proxied.headers.get('set-cookie')||'',/Secure/);
  const selfSignup=await call('signup',{name:'New Student',username:'newstudent',password:'password123'});
  assert.equal(selfSignup.status,201);assert.equal(selfSignup.body.user.role,'student');assert.ok(selfSignup.cookie);
  assert.equal((await call('students',{name:'Student',username:'student',password:'password123'},teacher.cookie)).status,200);
