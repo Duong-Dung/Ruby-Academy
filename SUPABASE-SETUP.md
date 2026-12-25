@@ -4,7 +4,7 @@
 
 1. Mở https://supabase.com/dashboard và chọn **Sign in**. Có thể dùng GitHub, ChatGPT hoặc email theo các lựa chọn trên trang.
 2. Chọn **New project**, chọn tổ chức, đặt tên Ruby Academy, đặt mật khẩu database mạnh và chọn khu vực gần Việt Nam. Kiểm tra chi phí hiển thị trước khi tạo.
-3. Chờ project sẵn sàng. Trong **SQL Editor**, chạy lần lượt các tệp trong `supabase/migrations/` theo thứ tự tên: `202612250001_ruby.sql`, `202612250002_allow_multiple_teachers.sql`, rồi `202612250003_admin_archive_settings.sql`, and `202612250004_student_academic.sql`. Các migration sau bổ sung quyền tạo nhiều quản trị viên, lưu trữ/khôi phục tài khoản, phần quà, thông báo và nội dung trang Tổng quan.
+3. Chờ project sẵn sàng. Trong **SQL Editor**, chạy lần lượt các tệp trong `supabase/migrations/` theo thứ tự tên: `202612250001_ruby.sql`, `202612250002_allow_multiple_teachers.sql`, `202612250003_admin_archive_settings.sql`, `202612250004_student_academic.sql`, và `202612250005_lesson_office_files.sql`. Các migration sau bổ sung quyền tạo nhiều quản trị viên, lưu trữ/khôi phục tài khoản, phần quà, thông báo, nội dung trang Tổng quan và hỗ trợ tải tệp PDF, Word, PowerPoint, ảnh lên bài giảng.
 4. Mở **Project Settings → API Keys** hoặc nút **Connect** để lấy Project URL, publishable key và secret key. Khóa secret chỉ dành cho máy chủ.
 
 ## 2. Kết nối ứng dụng

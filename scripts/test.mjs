@@ -10,7 +10,7 @@ cpSync(resolve('data/vocabulary.generated.mjs'),join(dir,'data/vocabulary.genera
 const proc=spawn(process.execPath,['server.mjs'],{cwd:dir,env:{...process.env,PORT:'31847',RUBY_SETUP_CODE:'test-setup-code'},stdio:['ignore','pipe','pipe']});
 let output='';proc.stdout.on('data',c=>output+=c);
 const base='http://127.0.0.1:31847';
-async function call(path,data,cookie){let r=await fetch(base+'/api/'+path,data===undefined?{headers:{cookie:cookie||''}}:{method:'POST',headers:{'content-type':'application/json',cookie:cookie||''},body:JSON.stringify(data)});return {status:r.status,body:await r.json(),cookie:r.headers.get('set-cookie')?.split(';')[0]}}
+async function call(path,data,cookie){const isForm=data instanceof FormData;let r=await fetch(base+'/api/'+path,data===undefined?{headers:{cookie:cookie||''}}:{method:'POST',headers:{...(isForm?{}:{'content-type':'application/json'}),cookie:cookie||''},body:isForm?data:JSON.stringify(data)});return {status:r.status,body:await r.json(),cookie:r.headers.get('set-cookie')?.split(';')[0]}}
 try{
  for(let i=0;i<50&&!output.includes('Ruby Academy:');i++)await new Promise(r=>setTimeout(r,100));
  assert.equal((await fetch(base)).status,200);
@@ -34,8 +34,21 @@ try{
  assert.equal((await call('manage',undefined,student.cookie)).status,403);
  let a=await call('attendance',{},student.cookie);assert.equal(a.body.user.points,5);
  a=await call('attendance',{},student.cookie);assert.equal(a.body.user.points,5);
- assert.equal((await call('lessons',{level:'starters',title:'Hello Lesson',slides:'Welcome\nHello everyone!'},teacher.cookie)).status,200);
- const lessonId=(await call('catalog')).body.lessons[0].id;
+ const createdLesson=await call('lessons',{level:'starters',title:'Hello Lesson',slides:'',hasFiles:true},teacher.cookie);
+ assert.equal(createdLesson.status,200);assert.ok(createdLesson.body.id);
+ const lessonId=createdLesson.body.id;
+ const pdfForm=new FormData();pdfForm.set('lessonId',lessonId);pdfForm.set('title','Slides.pdf');pdfForm.set('file',new Blob(['%PDF-1.4 test'],{type:'application/pdf'}),'Slides.pdf');
+ assert.equal((await call('files',pdfForm,teacher.cookie)).status,200);
+ const pptxForm=new FormData();pptxForm.set('lessonId',lessonId);pptxForm.set('title','Deck.pptx');pptxForm.set('file',new Blob(['PK-pptx-mock'],{type:'application/octet-stream'}),'Deck.pptx');
+ assert.equal((await call('files',pptxForm,teacher.cookie)).status,200);
+ const docxForm=new FormData();docxForm.set('lessonId',lessonId);docxForm.set('title','Worksheet.docx');docxForm.set('file',new Blob(['PK-docx-mock'],{type:''}),'Worksheet.docx');
+ assert.equal((await call('files',docxForm,teacher.cookie)).status,200);
+ const uploadedFiles=(await call('catalog')).body.files.filter(f=>f.lesson_id===lessonId);
+ assert.equal(uploadedFiles.length,3);
+ const pdfFetch=await fetch(base+'/api/files/'+uploadedFiles[0].id,{headers:{cookie:student.cookie}});
+ assert.equal(pdfFetch.status,200);assert.match(pdfFetch.headers.get('content-type'),/application\/pdf/);
+ assert.equal((await call('admin',{action:'file-delete',id:uploadedFiles[2].id},teacher.cookie)).status,200);
+ assert.equal((await call('catalog')).body.files.filter(f=>f.lesson_id===lessonId).length,2);
  a=await call('complete',{id:lessonId},student.cookie);assert.equal(a.body.user.points,15);
  assert.equal((await call('vocabulary',{level:'starters',word:'starlight',partOfSpeech:'noun',meaningVi:'ánh sao',definitionEn:'Light that comes from the stars.',exampleEn:'We walked under the starlight.',exampleVi:'Chúng mình đi dạo dưới ánh sao.'},teacher.cookie)).status,200);
  const addedVocab=(await call('catalog')).body.vocabulary.find(v=>v.word==='starlight'&&v.meaningVi==='ánh sao');

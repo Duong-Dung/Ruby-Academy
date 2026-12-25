@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS lesson_files (id TEXT PRIMARY KEY, lesson_id TEXT NOT NULL, title TEXT NOT NULL, mime TEXT NOT NULL, storage_path TEXT NOT NULL, created TEXT NOT NULL);
