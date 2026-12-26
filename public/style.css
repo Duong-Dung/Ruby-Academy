@@ -461,3 +461,50 @@ html[data-theme=dark] .quiz-feedback.try-again {color:#ffca83}
 html[data-theme=dark] :is(.gloss-source,.quiz-context) {color:#c3d6f5}
 .example-credit {display:block;margin:8px auto 12px;text-align:center;line-height:1.5;font-size:12px;color:var(--muted);overflow-wrap:anywhere}
 .example-credit a {color:inherit;text-decoration:underline;text-underline-offset:2px}
+/* Four-skill practice */
+.prep-tabs,.prep-steps,.prep-actions,.prep-links,.prep-result {display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.prep-tabs,.prep-steps {background:#e9effa;padding:5px;border-radius:14px;width:fit-content;max-width:100%}
+.prep-tabs button,.prep-steps button {border:0;background:none;color:#485f86;border-radius:11px;padding:10px 14px;font-size:14px;font-weight:750}
+.prep-tabs button[aria-pressed=true],.prep-steps button[aria-pressed=true] {background:white;color:#1a50b2;box-shadow:0 2px 6px #21365b17}
+.prep-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:16px}
+.prep-grid.papers {grid-template-columns:repeat(auto-fit,minmax(min(370px,100%),1fr))}
+.prep-card,.prep-paper {display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.prep-card h3,.prep-paper h3 {margin:15px 0 8px;font-size:19px}
+.prep-card p {color:var(--muted);font-size:14px;margin:0 0 18px}
+.prep-card .blue-button {margin-top:auto;display:flex;align-items:center;gap:12px}
+.prep-card svg {width:16px;height:16px}
+.prep-card.starters .badge:first-child {background:#cff7e9;color:#135948}
+.prep-card.movers .badge:first-child {background:#ddecff;color:#194f91}
+.prep-card.flyers .badge:first-child {background:#ebe1ff;color:#6033a2}
+.prep-card.ket .badge:first-child {background:#ffe9ce;color:#8d450e}
+.prep-card.pet .badge:first-child {background:#ffdfeb;color:#9a2853}
+.prep-links {margin-top:8px}
+.prep-links a,#prep-replay a {display:inline-block;padding:9px 12px;font-size:14px;border-radius:10px;background:#edf4ff;color:#164da6;font-weight:700;text-decoration:none}
+.prep-links a:hover,#prep-replay a:hover {text-decoration:underline}
+.prep-links audio,.prep-work audio {display:block;width:100%;height:44px;margin:6px 0 12px}
+.modal:has(.prep-work) {width:min(690px,100%);overscroll-behavior:contain}
+.prep-work {line-height:1.55;overflow-wrap:anywhere}
+.prep-work p {font-size:15px}
+.prep-question {margin:18px 0;padding:14px;min-width:0;border:1px solid var(--line);border-radius:15px}
+.prep-question legend {padding:0 6px;font-weight:800}
+.prep-question label,.prep-task label {display:flex;gap:10px;align-items:center;cursor:pointer;font-size:15px}
+.prep-question label {border:1px solid var(--line);border-radius:10px;margin-top:7px;padding:11px}
+.prep-question label:has(:checked) {background:#edf4ff;color:#18478e;border-color:#82aeff}
+.prep-question label.right,.prep-question label.right:has(input) {background:#dcfaee;color:#10543a;border-color:#98dbc0}
+.prep-question label.wrong:has(input) {background:#fff1ee;color:#9f2a24;border-color:#ffb5ad}
+.prep-work input {width:18px;height:18px;flex-shrink:0;accent-color:var(--blue)}
+.prep-work blockquote {margin:10px 0 18px;padding:12px 16px;background:#edf4ff;border-radius:4px 12px 12px 4px;border-left:4px solid #487cd5;color:#143969;font-size:17px;white-space:pre-wrap}
+.prep-task textarea {display:block;font:inherit;width:100%;margin-top:9px;background:transparent;color:inherit;border-radius:12px;border:1px solid var(--line);padding:12px;resize:vertical}
+.prep-credit {display:block;margin-top:12px;color:var(--muted);font-size:12px}
+.prep-credit a {color:inherit;text-decoration:underline}
+.prep-actions {justify-content:flex-end;margin-top:20px}
+.prep-result strong {background:#def5ed;color:#114f3e;font-size:19px;padding:10px 17px;border-radius:14px}
+html[data-theme=dark] :is(.prep-tabs,.prep-steps) {background:#273855}
+html[data-theme=dark] :is(.prep-tabs,.prep-steps) button[aria-pressed=false] {color:#e4ebfc}
+@media(max-width:580px){
+ .prep-tabs,.prep-steps {display:grid;width:100%;grid-template-columns:repeat(2,1fr);gap:5px}
+ .prep-tabs button:last-child {grid-column:1/-1}
+ .prep-tabs button,.prep-steps button {padding:10px 5px;font-size:13px}
+ .prep-question {padding:10px}
+ .prep-actions button {flex:1}
+}

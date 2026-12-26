@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import './test-learning.mjs';
+import './test-practice.mjs';
 import {testCourseApi} from './test-course-api.mjs';
 import {assets} from '../assets.mjs';
 import {spawn} from 'node:child_process';

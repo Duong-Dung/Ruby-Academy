@@ -1,5 +1,17 @@
 # Ruby Academy
 
+## Luyện đề bốn kỹ năng
+
+Trong **Luyện đề**, chọn cấp độ rồi chọn **Luyện 4 kỹ năng** để làm đề ngắn, **Đề mẫu Cambridge** để mở tài liệu chính thức hoặc **Trắc nghiệm & đề lớp** để làm bài giáo viên giao. Mỗi cấp độ có 5 đề ngắn và 2 bộ đề mẫu. Đề ngắn là bài tự luyện do Ruby Academy biên soạn từ ngữ liệu mở. Điểm nghe và đọc tính trên trình duyệt, không cộng điểm Ruby. Bản nháp, bài viết và kết quả gần nhất được lưu theo tài khoản trên trình duyệt hiện tại. Học viên có thể tải bài viết và bản thu để nhờ giáo viên nhận xét. Ghi âm là tùy chọn, cần HTTPS hoặc localhost và quyền dùng mic. Bản thu không gửi lên máy chủ và mất khi đóng đề.
+
+### Nguồn đề và âm thanh
+
+- Cambridge English cung cấp [Starters, Movers, Flyers](https://www.cambridgeenglish.org/exams-and-tests/qualifications/young-learners/paper/starters/preparation/), [A2 Key](https://www.cambridgeenglish.org/exams-and-tests/qualifications/key/preparation/) và [B1 Preliminary](https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/preparation/). Các liên kết trong `samplePapers` mở tài liệu của Cambridge và trình làm bài Inspera. Số trang tính theo trình xem PDF.
+- Mỗi câu trong `practiceSets` ở `public/practice-bank.js` có mã câu và tác giả của [Tatoeba](https://tatoeba.org/en/downloads) theo [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Dùng mã câu thay cho ID trong `https://tatoeba.org/en/sentences/show/ID`. Bản đọc gốc trong `public/audio/tatoeba-ID.mp3` được giữ nguyên. Trường `speaker`, `audioId` và `audioLicense` ghi người đọc, mã bản thu và giấy phép [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) hoặc [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tác giả và giấy phép hiển thị cùng đáp án sau khi nộp.
+- Chạy `node scripts/test-practice.mjs` để kiểm tra nội dung, tệp âm thanh và tính điểm. Giữ nguyên ID và thứ tự lựa chọn của đề đã phát hành để bản nháp cũ vẫn khớp.
+
+## Tổng quan
+
 Trước khi đăng nhập, học viên có thể chọn **Khám phá lộ trình** để thử một câu hỏi ở mỗi cấp độ từ Starters đến PET. Các câu này không tính điểm. Mục **Quên mật khẩu?** hiển thị số liên hệ của trung tâm để phụ huynh nhờ hỗ trợ.
 
 Trang đăng nhập kiểm tra phiên qua `/api/me`. Phần đăng ký và học thử chỉ tải cấp độ và năm học qua `/api/catalog?view=welcome`. Sau khi đăng nhập, ứng dụng tải danh mục đầy đủ. Danh sách tệp tĩnh dùng chung cho máy chủ Node và Worker nằm trong `assets.mjs`.

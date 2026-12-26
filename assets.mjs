@@ -4,6 +4,8 @@ export const assets = {
     '/style.css': ['style.css', 'text/css; charset=utf-8'],
     '/app.js': ['app.js', 'text/javascript; charset=utf-8'],
     '/learning.js': ['learning.js', 'text/javascript; charset=utf-8'],
+    '/practice.js': ['practice.js', 'text/javascript; charset=utf-8'],
+    '/practice-bank.js': ['practice-bank.js', 'text/javascript; charset=utf-8'],
     '/hero.svg': ['hero.svg', 'image/svg+xml'],
     '/ruby-mark.svg': ['ruby-mark.svg', 'image/svg+xml'],
     '/ruby-london.webp': ['ruby-london.webp', 'image/webp'],
