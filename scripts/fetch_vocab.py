@@ -12,7 +12,6 @@ import json
 import math
 import os
 import re
-import sqlite3
 import sys
 import time
 import urllib.error
@@ -34,7 +33,6 @@ SOURCES_URLS = {
 CAMBRIDGE_PDF_URL = "https://www.cambridgeenglish.org/images/506166-starters-movers-flyers-word-list-2025.pdf"
 LATEST_YLE_API = "https://api.github.com/repos/ozbonus/cambridge-english-test-vocabulary/git/trees/HEAD?recursive=1"
 VI_DICTIONARY_URL = "https://github.com/skypediacode/english-vietnamese-dictionary/raw/main/dictionary_en_vi.db"
-VI_DICTIONARY_PATH = SOURCES / "english-vietnamese-dictionary.db"
 
 TOPICS = {
     "Animals": ("animal", "cat", "dog", "bird", "fish", "horse", "farm", "pet", "zoo", "lion", "elephant", "rabbit", "bear", "insect"),
@@ -337,58 +335,19 @@ def pos_type(value) -> str:
     return val if val in {"n.", "v.", "adj.", "adv.", "prep.", "pron.", "conj."} else "other"
 
 
-def short_vietnamese_glosses(rows: list[dict]) -> int:
-    """Replace translated English definitions with concise Vietnamese headword glosses."""
-    path = download(VI_DICTIONARY_URL, VI_DICTIONARY_PATH)
-    if not path:
-        print("Vietnamese dictionary unavailable; leaving current glosses in place.")
-        return 0
-    pos_aliases = {
-        "n.": {"N", "noun", "n"}, "v.": {"V", "verb", "v"},
-        "adj.": {"A", "adjective", "adj"}, "adv.": {"D", "adverb", "adv"},
-        "prep.": {"E", "preposition", "prep"}, "pron.": {"P", "pronoun", "pron"},
-        "conj.": {"C", "conjunction", "conj"}, "interj.": {"O", "interjection", "interj"},
-    }
-    connection = sqlite3.connect(f"file:{path.as_posix()}?mode=ro", uri=True)
-    query = ("SELECT lower(w.word), d.pos, d.definition FROM words w "
-             "JOIN word_definitions wd ON wd.word_id=w.id "
-             "JOIN definitions d ON d.id=wd.definition_id "
-             "WHERE w.lang_code='en' ORDER BY wd.id")
-    count = 0
-    try:
-        lookup = {}
-        for source_word, source_pos, source_gloss in connection.execute(query):
-            lookup.setdefault(source_word, []).append((source_pos, source_gloss))
-        for row in rows:
-            word = text(row.get("word"))
-            custom = CURATED_GLOSSES.get(word.casefold())
-            candidates = lookup.get(word.casefold(), [])
-            wanted_pos = pos_aliases.get(row.get("type", ""), set())
-            matching = [(pos, gloss) for pos, gloss in candidates if not wanted_pos or str(pos).lower() in {x.lower() for x in wanted_pos}]
-            candidates = matching or candidates
-            clean_candidates = []
-            for _, gloss in candidates:
-                gloss = re.sub(r"\[[^\]]*\]", "", text(gloss))
-                gloss = re.sub(r"\([^)]*\)", "", gloss)
-                gloss = re.sub(r"^(?:Trong đời sống|Trong sử dụng khoa học|Trong sử dụng thông thường)\.\s*", "", gloss, flags=re.IGNORECASE)
-                gloss = re.split(r"\s*;\s*|,\s*", gloss, maxsplit=1)[0]
-                gloss = re.sub(r"[()]+", "", gloss)
-                gloss = re.sub(r"\s+", " ", gloss).strip(" .;,:\t\r\n")
-                if gloss and gloss.casefold() not in {x.casefold() for x in clean_candidates}:
-                    clean_candidates.append(gloss)
-            direct = next((gloss for gloss in clean_candidates if len(gloss) <= 70), "")
-            if not direct and clean_candidates:
-                direct = min(clean_candidates, key=len)
-            meaning = custom or direct
-            if meaning:
-                row["meaningVi"] = meaning
-                row["meaningSource"] = "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses"
-                row["meaningSourceUrl"] = "https://github.com/skypediacode/english-vietnamese-dictionary"
-                row["meaningLicense"] = "CC BY-SA 4.0"
-                count += 1
-    finally:
-        connection.close()
-    return count
+def preserve_context(rows, existing):
+    """Keep the meaning, POS, supporting examples and credits from the same card."""
+    saved = {norm_word(row["word"]): row for row in existing}
+    for row in rows:
+        previous = saved.get(norm_word(row["word"]))
+        if previous:
+            for key in ("id", "word", "type", "meaningVi", "definitionEn", "exampleEn", "exampleVi",
+                        "meaningSource", "meaningSourceUrl", "meaningLicense", "translationEntry",
+                        "omitDefinition", "omitExample", "contextSource", "source", "sourceUrl", "sourceLicense"):
+                if key in previous:
+                    row[key] = previous[key]
+                else:
+                    row.pop(key, None)
 
 
 def load_yle(path: Path, level_hint: str = "") -> list[dict]:
@@ -760,7 +719,10 @@ def main():
     parser.add_argument("--percent", type=int, default=100, help="Process this percentage of the currently pending lookup list in each enrichment stage (1-100).")
     parser.add_argument("--skip-images", action="store_true")
     parser.add_argument("--skip-dictionary", action="store_true", help="Import sources without dictionary API calls; run again later to enrich in cached batches.")
-    parser.add_argument("--no-translate", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--translate", action="store_true", help="Opt in to machine translation for new cards.")
+    mode.add_argument("--no-translate", dest="translate", action="store_false")
+    parser.set_defaults(translate=False)
     args = parser.parse_args()
     if not 1 <= args.percent <= 100: parser.error("--percent must be between 1 and 100")
     DATA.mkdir(parents=True, exist_ok=True); SOURCES.mkdir(parents=True, exist_ok=True)
@@ -803,16 +765,13 @@ def main():
                 row.update({"meaningVi": meaning, "exampleVi": example_vi, "type": source_row.get("type") or ("adj." if topic == "Colors" else "n."), "grade": grade, "grades": ["Lớp 1"], "gradeGroup": "Tiểu học", "levels": ["starters", "primary"], "topic": topic})
                 core_rows.append(row)
     rows.extend(core_rows)
-    try:
-        existing = json.loads(OUT.read_text(encoding="utf-8"))
-        if isinstance(existing, list): rows.extend(existing)
-    except (FileNotFoundError, json.JSONDecodeError): pass
+    existing = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else []
+    rows.extend(existing)
     print(f"Imported {len(rows):,} source rows before deduplication.")
     rows = dedupe([normalize_grade_row(row) for row in rows])
+    preserve_context(rows, existing)
     cache = read_cache()
-    enrich(rows, cache, limit=args.limit, dictionary_enabled=not args.skip_dictionary, images=not args.skip_images, image_limit=args.image_limit, translation_limit=args.translation_limit, translate_enabled=not args.no_translate, percentage=args.percent)
-    gloss_count = short_vietnamese_glosses(rows)
-    print(f"Replaced {gloss_count:,} definition translations with short Vietnamese word glosses.")
+    enrich(rows, cache, limit=args.limit, dictionary_enabled=not args.skip_dictionary, images=not args.skip_images, image_limit=args.image_limit, translation_limit=args.translation_limit, translate_enabled=args.translate, percentage=args.percent)
     # Keep the British Cambridge spelling in the beginner color set, avoiding gray/grey duplicates.
     rows = [row for row in rows if row.get("word") != "gray"]
     for row in rows:
@@ -822,9 +781,6 @@ def main():
             row["type"] = TYPE_OVERRIDES[row["word"].casefold()]
         row["topic"] = topic_for(row.get("word", ""), row.get("definitionEn", ""), row.get("topic", ""))
         row["emoji"] = EMOJI.get(row["topic"], row.get("emoji") or EMOJI["Other"])
-        row.setdefault("meaningSource", "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses")
-        row.setdefault("meaningSourceUrl", "https://github.com/skypediacode/english-vietnamese-dictionary")
-        row.setdefault("meaningLicense", "CC BY-SA 4.0")
     for row in rows:
         if row.get("word") in {word for group in CORE_WORDS.values() for word in group}:
             group = next(topic for topic, words in CORE_WORDS.items() if row["word"] in words)
@@ -838,6 +794,7 @@ def main():
             row["exampleEn"] = f'The ball is {row["word"]}.' if group == "Colors" else f'I know the number {row["word"]}.'
             row["exampleVi"] = f'Quả bóng {CORE_WORDS[group][row["word"]].removeprefix("màu ")}.' if group == "Colors" else f'Tôi biết {CORE_WORDS[group][row["word"]]}.'
     rows = dedupe(rows)
+    preserve_context(rows, existing)
     before_complete_filter = len(rows)
     rows = [row for row in rows if has_required_vocabulary_fields(row)]
     print(f"Removed {before_complete_filter - len(rows):,} words missing required text/audio fields. Image URLs remain optional; emoji is the fallback.")
@@ -852,6 +809,7 @@ def main():
         f"- Oxford word list JSON: {SOURCES_URLS['oxford']} (review upstream repository license before redistribution).\n"
         f"- Oxford audio/definition dataset: {SOURCES_URLS['audio_definition']} (review upstream repository license before redistribution).\n"
         f"- Concise Vietnamese word glosses: https://github.com/skypediacode/english-vietnamese-dictionary (CC BY-SA 4.0; database at {VI_DICTIONARY_URL}).\n"
+        "- Wiktionary contributors via Kaikki.org and MediaWiki. See data/vocabulary-attribution.txt for source and license links.\n"
         "- Pronunciation metadata: Free Dictionary API (dictionaryapi.dev).\n"
         "- Images: Openverse API results retain image credit, landing page, and per-image license. Openverse data is not endorsed or certified by Openverse.\n"
         "- If UNSPLASH_ACCESS_KEY is configured, Unsplash image URLs and creator credits are retained under its license.\n",

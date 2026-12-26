@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { generatedVocabulary } from '../data/vocabulary.generated.mjs';
 import { levels, publicCatalog, lessons, retiredLesson, validLessonAnswers } from '../catalog.mjs';
 import { samples, searchKey, wordQuizData } from '../public/learning.js';
 
@@ -13,6 +15,24 @@ for (const level of levels) {
 }
 
 const words = publicCatalog().vocabulary;
+assert.deepEqual(generatedVocabulary, JSON.parse(readFileSync(new URL('../data/vocabulary.json', import.meta.url),'utf8')));
+for (const [word, type, meaning] of [
+    ['disagree','v.','không đồng ý'], ['desert','n.','sa mạc'], ['park','n.','công viên'],
+    ['screen','n.','màn hình'], ['nurse','n.','y tá'], ['pet','n.','thú cưng'],
+    ['instrument','n.','nhạc cụ'], ['tent','n.','lều'], ['like','v.','thích'],
+    ['sweater','n.','áo len'], ['blow','v.','thổi'], ['van','n.','xe tải']
+]) {
+    const card = words.find(x => x.word === word);
+    assert.equal(card.type, type, word);
+    assert.equal(card.meaningVi, meaning, word);
+    const [q] = wordQuizData([card], words);
+    assert.equal(q.choices[q.correct], meaning, word);
+}
+assert.ok(words.find(x => x.word === 'disagree').exampleVi.includes('không đồng ý'));
+assert.ok(!words.find(x => x.word === 'date').exampleVi.includes('chà là'));
+assert.ok(!words.some(x => /^I learned the word .+ today\.$/.test(x.exampleEn)));
+assert.ok(!words.some(x => /^The word .+ is used in English\.$/.test(x.definitionEn)));
+console.log('PASS: contextual Vietnamese senses, word types, flashcard data and quiz answers');
 assert.equal(lessons.length, 36);
 assert.equal(new Set(lessons.map(l => l.id)).size, lessons.length);
 for (let grade = 1; grade <= 9; grade++) {

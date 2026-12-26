@@ -6,7 +6,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈaʊtfɪt/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/outfit-uk.mp3",
     "type": "n.",
-    "meaningVi": "Đồ trang bị",
+    "meaningVi": "bộ trang phục",
     "definitionEn": "a set of clothes worn together",
     "exampleEn": "What a great outfit!",
     "exampleVi": "Thật là một bộ trang phục tuyệt vời!",
@@ -24,9 +24,9 @@ export const generatedVocabulary = [
     "levels": [
       "flyers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "fantasy-flyers",
@@ -91,7 +91,9 @@ export const generatedVocabulary = [
     "imageProvider": "Openverse",
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true,
+    "omitDefinition": true
   },
   {
     "id": "biology-flyers",
@@ -99,7 +101,7 @@ export const generatedVocabulary = [
     "ipa": "/baɪˈɒlədʒi/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bio/biolo/biology__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sinh vật học",
+    "meaningVi": "sinh học",
     "definitionEn": "the scientific study of the life and structure of plants and animals",
     "exampleEn": "a degree in biology",
     "exampleVi": "bằng cấp về sinh học",
@@ -126,8 +128,8 @@ export const generatedVocabulary = [
     "imageLicense": "cc0",
     "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "imageProvider": "Openverse",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/biology",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -417,7 +419,7 @@ export const generatedVocabulary = [
     "ipa": "/ɛkˈstɪŋkt/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/extinct-uk.mp3",
     "type": "adj.",
-    "meaningVi": "Tắt",
+    "meaningVi": "tuyệt chủng",
     "definitionEn": "To make extinct; to extinguish or annihilate.",
     "exampleEn": "Poor Edward's cigarillo was already extinct.",
     "exampleVi": "Xì gà của Edward tội nghiệp đã tuyệt chủng rồi.",
@@ -439,8 +441,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/extinct",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -449,7 +451,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈfɑːmɪŋ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/far/farmi/farming__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Công việc đồng áng",
+    "meaningVi": "nông nghiệp",
     "definitionEn": "the business of managing or working on a farm",
     "exampleEn": "to take up farming",
     "exampleVi": "bắt đầu làm nông nghiệp",
@@ -471,9 +473,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "fur-flyers",
@@ -505,7 +507,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true
   },
   {
     "id": "furry-flyers",
@@ -513,7 +516,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈfɜːɹi/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/furry-uk.mp3",
     "type": "adj.",
-    "meaningVi": "Da lông thú",
+    "meaningVi": "rậm lông",
     "definitionEn": "An animal character with human-like characteristics; most commonly refers to such characters created by members of the furry subculture.",
     "exampleEn": "What percentage of furries are wolves?",
     "exampleVi": "Bao nhiêu phần trăm lông là sói?",
@@ -534,9 +537,11 @@ export const generatedVocabulary = [
       "flyers",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/furry",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true,
+    "omitDefinition": true
   },
   {
     "id": "human-flyers",
@@ -576,7 +581,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɪnsekt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/ins/insec/insect__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sâu bọ",
+    "meaningVi": "côn trùng",
     "definitionEn": "any small creature with six legs and a body divided into three parts. Insects usually also have wings. Ants, bees and flies are all insects.",
     "exampleEn": "Most birds spend most of the day eating insects.",
     "exampleVi": "Hầu hết các loài chim dành phần lớn thời gian trong ngày để ăn côn trùng.",
@@ -598,8 +603,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/insect",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -640,7 +645,7 @@ export const generatedVocabulary = [
     "ipa": "/liːd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/lea/lead_/lead__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Buộc chì",
+    "meaningVi": "dẫn đầu",
     "definitionEn": "to go with or in front of a person or an animal to show the way or to make them go in the right direction",
     "exampleEn": "If you lead, I'll follow.",
     "exampleVi": "Nếu bạn dẫn đầu, tôi sẽ theo sau.",
@@ -662,8 +667,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/d%E1%BA%ABn_%C4%91%E1%BA%A7u",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -704,7 +709,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɒk.tə.pəs/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/octopus-us.mp3",
     "type": "n.",
-    "meaningVi": "Con tuộc",
+    "meaningVi": "bạch tuộc",
     "definitionEn": "Any of several marine molluscs of the family Octopodidae, having no internal or external protective shell or bone (unlike the nautilus, squid and cuttlefish) and eight arms each covered with suckers.",
     "exampleEn": "I learned the word octopus today.",
     "exampleVi": "Hôm nay tôi đã học được từ bạch tuộc.",
@@ -726,8 +731,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/b%E1%BA%A1ch_tu%E1%BB%99c",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -736,7 +741,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈrʌnə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/run/runne/runner__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Người tuỳ phái",
+    "meaningVi": "vận động viên chạy",
     "definitionEn": "a person or an animal that runs, especially one taking part in a race",
     "exampleEn": "a long-distance/cross-country/marathon runner",
     "exampleVi": "một vận động viên chạy đường dài/chạy việt dã/marathon",
@@ -758,9 +763,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "swan-flyers",
@@ -896,7 +901,7 @@ export const generatedVocabulary = [
     "ipa": "/waɪld/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/w/wil/wild_/wild__gb_2.mp3",
     "type": "adj.",
-    "meaningVi": "Dại",
+    "meaningVi": "hoang dã",
     "definitionEn": "living or growing in natural conditions; not kept in a house or on a farm",
     "exampleEn": "wild animals/birds/flowers",
     "exampleVi": "Động vật hoang dã cần nơi an toàn để sống.",
@@ -923,8 +928,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/wild",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/hoang_d%C3%A3",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -1029,7 +1034,7 @@ export const generatedVocabulary = [
     "ipa": "/breɪn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bra/brain/brain__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "não",
+    "meaningVi": "bộ não",
     "definitionEn": "the organ inside the head that controls movement, thought, memory and feeling",
     "exampleEn": "The human brain is a complex organ.",
     "exampleVi": "Bộ não con người là một cơ quan phức tạp.",
@@ -1051,8 +1056,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -1221,7 +1226,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɪlnəs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/ill/illne/illness__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự đau yếu",
+    "meaningVi": "bệnh",
     "definitionEn": "the state of being physically or mentally ill",
     "exampleEn": "The virus can cause illness in humans.",
     "exampleVi": "Loại virus này có thể gây bệnh ở người.",
@@ -1243,8 +1248,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/illness",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -1285,7 +1290,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈmedɪsn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/med/medic/medicine__gb_5.mp3",
     "type": "n.",
-    "meaningVi": "y học",
+    "meaningVi": "thuốc",
     "definitionEn": "the study and treatment of diseases and injuries",
     "exampleEn": "advances in modern medicine",
     "exampleVi": "Dùng thuốc này hai lần một ngày.",
@@ -1308,8 +1313,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/medicine",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -1382,7 +1387,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈpeɪʃnt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pat/patie/patient__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Người bệnh",
+    "meaningVi": "bệnh nhân",
     "definitionEn": "a person who is receiving medical treatment, especially in a hospital",
     "exampleEn": "cancer/AIDS/heart patients",
     "exampleVi": "bệnh nhân ung thư/AIDS/bệnh tim",
@@ -1404,8 +1409,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/b%E1%BB%87nh_nh%C3%A2n",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -1414,7 +1419,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈfɪzɪkl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/phy/physi/physical__gb_2.mp3",
     "type": "adj.",
-    "meaningVi": "Vật chất",
+    "meaningVi": "thể chất",
     "definitionEn": "connected with a person’s body rather than their mind",
     "exampleEn": "physical activity/fitness",
     "exampleVi": "hoạt động thể chất/thể dục",
@@ -1436,9 +1441,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "skin-flyers",
@@ -1541,8 +1546,8 @@ export const generatedVocabulary = [
     "word": "touch",
     "ipa": "/tʌtʃ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tou/touch/touch__gb_1.mp3",
-    "type": "v.",
-    "meaningVi": "Chạm",
+    "type": "n.",
+    "meaningVi": "xúc giác",
     "definitionEn": "the sense that enables you to be aware of things and what they are like when you put your hands and fingers on them",
     "exampleEn": "the sense of touch",
     "exampleVi": "cảm giác chạm",
@@ -1564,8 +1569,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/touch",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -1574,7 +1579,7 @@ export const generatedVocabulary = [
     "ipa": "/belt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bel/belt_/belt__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Dây lưng",
+    "meaningVi": "thắt lưng",
     "definitionEn": "a long narrow piece of leather, cloth, etc. that you wear around the middle part of your body",
     "exampleEn": "to do up/fasten/tighten a belt",
     "exampleVi": "làm lên/buộc/thắt chặt thắt lưng",
@@ -1596,8 +1601,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/belt",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -1638,7 +1643,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkɒstjuːm/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cos/costu/costume__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Quần áo",
+    "meaningVi": "trang phục",
     "definitionEn": "the clothes worn by people from a particular place or during a particular historical period",
     "exampleEn": "an exhibition of Victorian costumes",
     "exampleVi": "Người vũ công mặc trang phục Tây Nguyên.",
@@ -1660,8 +1665,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/costume",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -1670,7 +1675,7 @@ export const generatedVocabulary = [
     "ipa": "/kɹaʊn/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/crown-1-ca.mp3",
     "type": "n.",
-    "meaningVi": "Mũ miện",
+    "meaningVi": "vương miện",
     "definitionEn": "A royal, imperial or princely headdress; a diadem.",
     "exampleEn": "the martyr's crown",
     "exampleVi": "vương miện liệt sĩ",
@@ -1691,8 +1696,8 @@ export const generatedVocabulary = [
       "flyers",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/v%C6%B0%C6%A1ng_mi%E1%BB%87n",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -1701,7 +1706,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈfæʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fas/fashi/fashion__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Kiểu cách",
+    "meaningVi": "thời trang",
     "definitionEn": "a popular style of clothes, hair, etc. at a particular time or place; the state of being popular",
     "exampleEn": "the latest fashion trends",
     "exampleVi": "xu hướng thời trang mới nhất",
@@ -1723,8 +1728,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/fashion",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -1733,7 +1738,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈdʒuːəlri/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/j/jew/jewel/jewellery__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Đồ châu báu",
+    "meaningVi": "trang sức",
     "definitionEn": "objects such as rings and necklaces that people wear as decoration",
     "exampleEn": "silver/gold jewellery",
     "exampleVi": "đồ trang sức bạc/vàng",
@@ -1755,8 +1760,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/trang_s%E1%BB%A9c",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -1765,7 +1770,7 @@ export const generatedVocabulary = [
     "ipa": "/paɪˈd͡ʒɑːməz/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/pyjamas-uk.mp3",
     "type": "n.",
-    "meaningVi": "Pijama",
+    "meaningVi": "quần áo ngủ",
     "definitionEn": "Clothes for wearing to bed and sleeping in, usually consisting of a loose-fitting shirt and pants/trousers.",
     "exampleEn": "I learned the word pyjamas today.",
     "exampleVi": "Hôm nay tôi đã học được từ pyjama.",
@@ -1786,8 +1791,8 @@ export const generatedVocabulary = [
       "flyers",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/pyjamas",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -1828,7 +1833,7 @@ export const generatedVocabulary = [
     "ipa": "/spɒt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/spo/spot_/spot__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Dấu",
+    "meaningVi": "đốm",
     "definitionEn": "a small round area that has a different colour or feels different from the surface it is on",
     "exampleEn": "Which has spots, the leopard or the tiger?",
     "exampleVi": "Con báo được chú ý nhờ những đốm màu trên lông của nó.",
@@ -1849,8 +1854,8 @@ export const generatedVocabulary = [
       "flyers",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/spot",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -1890,7 +1895,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈtreɪnə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tra/train/trainer__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Người dạy",
+    "meaningVi": "giày điền kinh",
     "definitionEn": "a shoe that you wear for sports or as informal clothing",
     "exampleEn": "a pair of trainers",
     "exampleVi": "một cặp huấn luyện viên",
@@ -1912,9 +1917,11 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=95644079",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "sneaker",
+    "omitExample": true
   },
   {
     "id": "uniform-flyers",
@@ -2018,7 +2025,7 @@ export const generatedVocabulary = [
     "ipa": "/əkˈsept/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/acc/accep/accept__gb_3.mp3",
     "type": "v.",
-    "meaningVi": "Nhận",
+    "meaningVi": "chấp nhận",
     "definitionEn": "to take willingly something that is offered; to say ‘yes’ to an offer, invitation, etc.",
     "exampleEn": "He asked me to marry him and I accepted.",
     "exampleVi": "Anh ấy ngỏ lời cầu hôn tôi và tôi đã chấp nhận.",
@@ -2045,8 +2052,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/accept",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/accept",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -2055,7 +2062,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈæktʃuəli/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/act/actua/actually__gb_5.mp3",
     "type": "adv.",
-    "meaningVi": "thực sự",
+    "meaningVi": "thực ra",
     "definitionEn": "used in speaking to emphasize a fact or a comment, or that something is really true",
     "exampleEn": "What did she actually say?",
     "exampleVi": "Thực ra cô ấy đã nói gì?",
@@ -2078,8 +2085,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/th%E1%BB%B1c_ra",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -2088,7 +2095,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɑːɡjuː/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/arg/argue/argue__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Chứng tỏ",
+    "meaningVi": "tranh cãi",
     "definitionEn": "to speak angrily to somebody because you disagree with them",
     "exampleEn": "My brothers are always arguing.",
     "exampleVi": "Anh em tôi luôn cãi nhau.",
@@ -2111,8 +2118,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/argue",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -2120,8 +2127,8 @@ export const generatedVocabulary = [
     "word": "chat",
     "ipa": "/tʃæt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cha/chat_/chat__gb_1.mp3",
-    "type": "v.",
-    "meaningVi": "Bàn chuyện",
+    "type": "n.",
+    "meaningVi": "trò chuyện thân mật",
     "definitionEn": "a friendly informal conversation",
     "exampleEn": "I just called in for a chat.",
     "exampleVi": "Tôi vừa gọi điện để nói chuyện.",
@@ -2144,8 +2151,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/chat",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -2154,7 +2161,7 @@ export const generatedVocabulary = [
     "ipa": "/kəʊd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cod/code_/code__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Bộ luật",
+    "meaningVi": "mã",
     "definitionEn": "a system of words, letters, numbers or symbols that represent a message or record information secretly or in a shorter form",
     "exampleEn": "to break/crack a code (= to understand and read the message)",
     "exampleVi": "phá/bẻ khóa mã (= để hiểu và đọc tin nhắn)",
@@ -2177,8 +2184,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/code",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -2220,7 +2227,7 @@ export const generatedVocabulary = [
     "ipa": "/kəmˈpleɪn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/com/compl/complain__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Kêu ca",
+    "meaningVi": "phàn nàn",
     "definitionEn": "to say that you are annoyed, unhappy or not satisfied about somebody/something",
     "exampleEn": "She never complains, but she's obviously exhausted.",
     "exampleVi": "Cô ấy không bao giờ phàn nàn, nhưng rõ ràng là cô ấy đang kiệt sức.",
@@ -2243,8 +2250,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/complain",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -2291,7 +2298,7 @@ export const generatedVocabulary = [
     "ipa": "/dɪˈskʌʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dis/discu/discussion__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sự thảo luận",
+    "meaningVi": "cuộc thảo luận",
     "definitionEn": "a conversation about somebody/something; the process of discussing somebody/something",
     "exampleEn": "I discovered something interesting during a family discussion.",
     "exampleVi": "Tôi phát hiện ra một điều thú vị trong một cuộc thảo luận gia đình.",
@@ -2314,8 +2321,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/discussion",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -2390,7 +2397,7 @@ export const generatedVocabulary = [
     "ipa": "/aɪˈdentɪfaɪ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/ide/ident/identify__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Đồng nhất hoá",
+    "meaningVi": "nhận diện",
     "definitionEn": "to recognize somebody/something and be able to say who or what they are",
     "exampleEn": "identify somebody/something She was able to identify her attacker.",
     "exampleVi": "xác định ai đó/cái gì đó, Cô ấy đã có thể xác định được kẻ tấn công mình.",
@@ -2413,8 +2420,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/identify",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -2522,7 +2529,7 @@ export const generatedVocabulary = [
     "ipa": "/prɪˈdɪkt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pre/predi/predict__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Nói trước",
+    "meaningVi": "dự đoán",
     "definitionEn": "to say that something will happen in the future",
     "exampleEn": "predict something a reliable method of predicting earthquakes",
     "exampleVi": "dự đoán điều gì đó, một phương pháp dự đoán động đất đáng tin cậy",
@@ -2545,8 +2552,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/predict",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -2621,7 +2628,7 @@ export const generatedVocabulary = [
     "ipa": "/rɪˈkwest/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/req/reque/request__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Lời thỉnh cầu",
+    "meaningVi": "yêu cầu",
     "definitionEn": "the action of asking for something formally and politely; a thing that you formally ask for",
     "exampleEn": "request for something a request for information",
     "exampleVi": "yêu cầu cái gì đó, yêu cầu thông tin",
@@ -2644,8 +2651,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/y%C3%AAu_c%E1%BA%A7u",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -2654,7 +2661,7 @@ export const generatedVocabulary = [
     "ipa": "/rɪˈspɒnd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/res/respo/respond__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Phản ứng lại",
+    "meaningVi": "trả lời",
     "definitionEn": "to give a spoken or written answer to somebody/something",
     "exampleEn": "I asked him his name, but he didn't respond.",
     "exampleVi": "Tôi hỏi tên anh ấy, nhưng anh ấy không trả lời.",
@@ -2677,8 +2684,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/tr%E1%BA%A3_l%E1%BB%9Di",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -2720,7 +2727,7 @@ export const generatedVocabulary = [
     "ipa": "/tɜːm/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/ter/term_/term__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Hạn",
+    "meaningVi": "thuật ngữ",
     "definitionEn": "a word or phrase used as the name of something, especially one connected with a particular type of language",
     "exampleEn": "a technical/legal/generic term",
     "exampleVi": "một thuật ngữ kỹ thuật/pháp lý/chung",
@@ -2743,8 +2750,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/term",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -2883,7 +2890,7 @@ export const generatedVocabulary = [
     "ipa": "/əˈsɪstənt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/ass/assis/assistant__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Giúp đỡ",
+    "meaningVi": "trợ lý",
     "definitionEn": "having a rank below that of a senior person and helping them in their work",
     "exampleEn": "the assistant manager/director/commissioner",
     "exampleVi": "trợ lý giám đốc/giám đốc/ủy viên",
@@ -2906,9 +2913,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "audience-flyers",
@@ -2916,7 +2923,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɔːdiəns/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/aud/audie/audience__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Những người nghe",
+    "meaningVi": "khán giả",
     "definitionEn": "the group of people who have gathered to watch or listen to something (a play, concert, somebody speaking, etc.)",
     "exampleEn": "The audience was/were clapping for 10 minutes.",
     "exampleVi": "Khán giả đã/đang vỗ tay trong 10 phút.",
@@ -2938,8 +2945,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/audience",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -3204,7 +3211,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪmˈplɔɪiː/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/emp/emplo/employee__gb_5.mp3",
     "type": "n.",
-    "meaningVi": "người làm",
+    "meaningVi": "nhân viên",
     "definitionEn": "a person who is paid to work for somebody",
     "exampleEn": "The firm has over 500 employees.",
     "exampleVi": "Công ty có hơn 500 nhân viên.",
@@ -3226,8 +3233,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/nh%C3%A2n_vi%C3%AAn",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -3502,7 +3509,7 @@ export const generatedVocabulary = [
     "ipa": "/pəˈzeʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pos/posse/possession__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Quyền sở hữu",
+    "meaningVi": "tài sản",
     "definitionEn": "something that you own or have with you at a particular time",
     "exampleEn": "Prisoners were allowed no personal possessions.",
     "exampleVi": "Tù nhân không được phép có tài sản cá nhân.",
@@ -3524,8 +3531,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/possession",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -3566,7 +3573,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈreɡjələ(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/reg/regul/regular__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Đều đều",
+    "meaningVi": "đều đặn",
     "definitionEn": "following a pattern, especially with the same time or space in between each thing and the next",
     "exampleEn": "regular breathing",
     "exampleVi": "thở đều đặn",
@@ -3588,8 +3595,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/regular",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -3598,7 +3605,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈʃedjuːl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sch/sched/schedule__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Bản danh mục",
+    "meaningVi": "lịch trình",
     "definitionEn": "a plan that lists all the work that you have to do and when you must do each thing",
     "exampleEn": "I have a hectic schedule for the next few days.",
     "exampleVi": "Tôi có một lịch trình bận rộn trong vài ngày tới.",
@@ -3620,8 +3627,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/l%E1%BB%8Bch_tr%C3%ACnh",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -3726,7 +3733,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈjuːʒəl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/u/usu/usual/usual__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Thường",
+    "meaningVi": "thông thường",
     "definitionEn": "that happens or is done most of the time or in most cases",
     "exampleEn": "This is the usual way of doing it.",
     "exampleVi": "Đây là cách thông thường để làm điều đó.",
@@ -3748,8 +3755,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/usual",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -3886,7 +3893,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkɒmədi/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/com/comed/comedy__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Kịch vui",
+    "meaningVi": "hài kịch",
     "definitionEn": "a play, film or TV show that is intended to be funny, usually with a happy ending; plays, films and TV shows of this type",
     "exampleEn": "a romantic comedy",
     "exampleVi": "một bộ phim hài lãng mạn",
@@ -3909,8 +3916,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/comedy",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -3919,7 +3926,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈendɪŋ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/end/endin/ending__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự kết thúc",
+    "meaningVi": "phần kết",
     "definitionEn": "the last part of a story, film, etc.",
     "exampleEn": "His stories usually have a happy ending.",
     "exampleVi": "Những câu chuyện của anh thường có một kết thúc có hậu.",
@@ -3942,8 +3949,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -3952,7 +3959,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈmiːdiə/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/med/media/media__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Phương tiện",
+    "meaningVi": "phương tiện truyền thông",
     "definitionEn": "the main ways that large numbers of people receive information and entertainment, that is television, radio, newspapers and the internet",
     "exampleEn": "the national/international media",
     "exampleVi": "phương tiện truyền thông quốc gia/quốc tế",
@@ -3975,8 +3982,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/media",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -3985,7 +3992,7 @@ export const generatedVocabulary = [
     "ipa": "/maɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mig/might/might__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Quá khứ của may",
+    "meaningVi": "có thể",
     "definitionEn": "used when showing that something is or was possible",
     "exampleEn": "He might get there in time, but I can't be sure.",
     "exampleVi": "Anh ấy có thể đến đó kịp lúc, nhưng tôi không thể chắc chắn.",
@@ -4008,9 +4015,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "neither-flyers",
@@ -4051,7 +4058,7 @@ export const generatedVocabulary = [
     "ipa": "/pəˈlaɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pol/polit/polite__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Lễ phép",
+    "meaningVi": "lịch sự",
     "definitionEn": "having or showing good manners and respect for the feelings of others",
     "exampleEn": "polite to somebody Please be polite to our guests.",
     "exampleVi": "lịch sự với ai đó Hãy lịch sự với khách hàng của chúng tôi.",
@@ -4074,8 +4081,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/polite",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -4117,7 +4124,7 @@ export const generatedVocabulary = [
     "ipa": "/saɪn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sig/sign_/sign__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Dấu",
+    "meaningVi": "dấu hiệu",
     "definitionEn": "an event, an action, a fact, etc. that shows that something exists, is happening or may happen in the future",
     "exampleEn": "Looking back, I should have seen the signs.",
     "exampleVi": "Nhìn lại, lẽ ra tôi phải thấy những dấu hiệu.",
@@ -4140,8 +4147,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/sign",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -4150,7 +4157,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈstjuːpɪd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/stu/stupi/stupid__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Ngu dại",
+    "meaningVi": "ngu ngốc",
     "definitionEn": "showing a lack of thought or good judgement",
     "exampleEn": "a stupid mistake/question/idea",
     "exampleVi": "một sai lầm/câu hỏi/ý tưởng ngu ngốc",
@@ -4173,9 +4180,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=96314997",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "stupid"
   },
   {
     "id": "background-flyers",
@@ -4183,7 +4191,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈbækɡraʊnd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bac/backg/background__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Phía sau",
+    "meaningVi": "lý lịch",
     "definitionEn": "the details of a person’s family, education, experience, etc.",
     "exampleEn": "somebody's ethnic/genetic/cultural background",
     "exampleVi": "nguồn gốc dân tộc/di truyền/văn hóa của ai đó",
@@ -4205,8 +4213,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/background",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -4279,7 +4287,7 @@ export const generatedVocabulary = [
     "ipa": "/bɑː(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bar/bar__/bar__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Barơ",
+    "meaningVi": "quán bar",
     "definitionEn": "a place where you can buy and drink alcoholic and other drinks",
     "exampleEn": "We arranged to meet in a bar called the Flamingo.",
     "exampleVi": "Chúng tôi hẹn gặp nhau ở một quán bar tên là Flamingo.",
@@ -4301,9 +4309,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "biscuit-flyers",
@@ -4343,7 +4351,7 @@ export const generatedVocabulary = [
     "ipa": "[ˈsɪəɹiːəɫ]",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/cereal-us.mp3",
     "type": "n.",
-    "meaningVi": "Số nhiều ngũ cốc",
+    "meaningVi": "ngũ cốc",
     "definitionEn": "A type of grass (such as wheat, rice or oats) cultivated for its edible grains.",
     "exampleEn": "Which cereal would you like for breakfast?",
     "exampleVi": "Bạn muốn ăn loại ngũ cốc nào cho bữa sáng?",
@@ -4365,8 +4373,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/ng%C5%A9_c%E1%BB%91c",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -4590,7 +4598,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true
   },
   {
     "id": "pollution-flyers",
@@ -4598,7 +4607,7 @@ export const generatedVocabulary = [
     "ipa": "/pəˈluːʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pol/pollu/pollution__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sự làm ô uế",
+    "meaningVi": "ô nhiễm",
     "definitionEn": "the process of making air, water, soil, etc. dirty; the state of being dirty",
     "exampleEn": "air/water pollution",
     "exampleVi": "Ô nhiễm không khí là một vấn đề lớn ở các thành phố.",
@@ -4620,8 +4629,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/%C3%B4_nhi%E1%BB%85m",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -4693,8 +4702,8 @@ export const generatedVocabulary = [
     "word": "smell",
     "ipa": "/smel/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sme/smell/smell__gb_1.mp3",
-    "type": "v.",
-    "meaningVi": "Ngửi",
+    "type": "n.",
+    "meaningVi": "mùi",
     "definitionEn": "the quality of something that people and animals sense through their noses",
     "exampleEn": "a sweet/pleasant smell",
     "exampleVi": "một mùi ngọt ngào/dễ chịu",
@@ -4716,8 +4725,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/smell",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -4757,8 +4766,8 @@ export const generatedVocabulary = [
     "word": "taste",
     "ipa": "/teɪst/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tas/taste/taste__gb_1.mp3",
-    "type": "v.",
-    "meaningVi": "Nếm",
+    "type": "n.",
+    "meaningVi": "vị",
     "definitionEn": "the particular quality that different foods and drinks have that allows you to recognize them when you put them in your mouth",
     "exampleEn": "a sweet/salty/bitter/sour taste",
     "exampleVi": "vị ngọt/mặn/đắng/chua",
@@ -4780,8 +4789,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/taste",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -4790,7 +4799,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈwedɪŋ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/w/wed/weddi/wedding__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Lễ cưới",
+    "meaningVi": "đám cưới",
     "definitionEn": "a marriage ceremony, and the meal or party that usually follows it",
     "exampleEn": "I dreamed of having a big wedding, with all my family and friends.",
     "exampleVi": "Tôi mơ ước có một đám cưới hoành tráng với tất cả gia đình và bạn bè.",
@@ -4812,8 +4821,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/%C4%91%C3%A1m_c%C6%B0%E1%BB%9Bi",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -4918,7 +4927,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkʊkə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/coo/cooke/cooker__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Lò",
+    "meaningVi": "bếp",
     "definitionEn": "a large piece of equipment for cooking food, containing an oven and gas or electric rings on top",
     "exampleEn": "a gas cooker",
     "exampleVi": "một bếp gas",
@@ -4940,8 +4949,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/cooker",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -5013,7 +5022,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈentrəns/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/ent/entra/entrance__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự đi vào",
+    "meaningVi": "lối vào",
     "definitionEn": "a door, gate, passage, etc. used for entering a room, building or place",
     "exampleEn": "the front/back/side entrance of the house",
     "exampleVi": "Hôm nay tôi đã học được từ lối vào.",
@@ -5040,8 +5049,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/entrance",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/entrance",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -5210,7 +5219,7 @@ export const generatedVocabulary = [
     "ipa": "/nɒk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/k/kno/knock/knock__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Đập",
+    "meaningVi": "gõ",
     "definitionEn": "the sound of somebody hitting a door, window, etc. with their hand or with something hard to attract attention",
     "exampleEn": "He knocked three times and waited.",
     "exampleVi": "Anh gõ ba lần và chờ đợi.",
@@ -5232,9 +5241,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/knock",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "lock-flyers",
@@ -5338,7 +5348,7 @@ export const generatedVocabulary = [
     "ipa": "/skriːn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/scr/scree/screen__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Bình phong",
+    "meaningVi": "màn hình",
     "definitionEn": "the flat surface at the front of a television, computer, or other electronic device, on which you see pictures or information",
     "exampleEn": "a computer screen",
     "exampleVi": "một màn hình máy tính",
@@ -5360,8 +5370,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/m%C3%A0n_h%C3%ACnh",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -5370,7 +5380,7 @@ export const generatedVocabulary = [
     "ipa": "/ʃamˈpuː/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/shampoo-us.mp3",
     "type": "n.",
-    "meaningVi": "dầu gội",
+    "meaningVi": "dầu gội đầu",
     "definitionEn": "The word shampoo is used in English.",
     "exampleEn": "I learned the word shampoo today.",
     "exampleVi": "Hôm nay tôi đã học được từ dầu gội đầu.",
@@ -5392,8 +5402,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/d%E1%BA%A7u_g%E1%BB%99i_%C4%91%E1%BA%A7u",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -5562,7 +5572,7 @@ export const generatedVocabulary = [
     "ipa": "/væn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/v/van/van__/van__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Tiền đội",
+    "meaningVi": "xe tải",
     "definitionEn": "a covered vehicle with no side windows in its back half, usually smaller than a lorry, used for carrying goods or people",
     "exampleEn": "the driver of a white van",
     "exampleVi": "người lái chiếc xe tải màu trắng",
@@ -5584,8 +5594,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/van",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -5689,7 +5699,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈdezət/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/des/deser/desert__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Công lao",
+    "meaningVi": "sa mạc",
     "definitionEn": "a large area of land that has very little water and very few plants growing on it. Many deserts are covered by sand.",
     "exampleEn": "the Sahara Desert",
     "exampleVi": "sa mạc Sahara",
@@ -5711,8 +5721,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/desert",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -5784,7 +5794,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈneɪtʃə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/n/nat/natur/nature__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Tự nhiên",
+    "meaningVi": "thiên nhiên",
     "definitionEn": "all the plants, animals and things that exist in the universe that are not made by people",
     "exampleEn": "Take time to appreciate the beauties of nature.",
     "exampleVi": "Tôi thích đi dạo trong thiên nhiên.",
@@ -5807,8 +5817,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/nature",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -5976,7 +5986,7 @@ export const generatedVocabulary = [
     "ipa": "/stɔːm/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sto/storm/storm__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Dông tố",
+    "meaningVi": "cơn bão",
     "definitionEn": "very bad weather with strong winds and rain, and often thunder and lightning",
     "exampleEn": "fierce/heavy/severe/violent storms",
     "exampleVi": "cơn bão dữ dội/nặng/nghiêm trọng/dữ dội",
@@ -5998,8 +6008,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/storm",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -6071,7 +6081,7 @@ export const generatedVocabulary = [
     "ipa": "/vjuː/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/v/vie/view_/view__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Sự nhìn",
+    "meaningVi": "quang cảnh",
     "definitionEn": "what you can see from a particular place or position, especially beautiful countryside",
     "exampleEn": "view of something There were magnificent views of the surrounding countryside.",
     "exampleVi": "quang cảnh của một cái gì đó Có những khung cảnh tuyệt đẹp của vùng nông thôn xung quanh.",
@@ -6093,8 +6103,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/view",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -6127,7 +6137,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true
   },
   {
     "id": "ability-flyers",
@@ -6232,7 +6243,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈæksɪdənt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/acc/accid/accident__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sự rủi ro",
+    "meaningVi": "tai nạn",
     "definitionEn": "an unpleasant event, especially in a vehicle, that happens unexpectedly and causes injury or damage",
     "exampleEn": "a car/road/traffic accident",
     "exampleVi": "một vụ tai nạn ô tô/đường bộ/giao thông",
@@ -6254,8 +6265,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/accident",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -6264,7 +6275,7 @@ export const generatedVocabulary = [
     "ipa": "/əˈkɔːdɪŋ tu/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/acc/accor/according_to_1_gb_1.mp3",
     "type": "prep.",
-    "meaningVi": "Xem tùy theo",
+    "meaningVi": "theo",
     "definitionEn": "as stated or reported by somebody/something",
     "exampleEn": "According to Mick, it's a great movie.",
     "exampleVi": "Theo Mick, đây là một bộ phim tuyệt vời.",
@@ -6286,8 +6297,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/theo",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -6295,8 +6306,8 @@ export const generatedVocabulary = [
     "word": "act",
     "ipa": "/ækt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/act/act__/act__gb_2.mp3",
-    "type": "v.",
-    "meaningVi": "Đóng vai",
+    "type": "n.",
+    "meaningVi": "hành vi",
     "definitionEn": "a particular thing that somebody does",
     "exampleEn": "You have committed a serious criminal act.",
     "exampleVi": "Bạn đã phạm một hành vi tội phạm nghiêm trọng.",
@@ -6319,8 +6330,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/act",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -6428,7 +6439,7 @@ export const generatedVocabulary = [
     "word": "ah",
     "ipa": "/ɑː/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/ah_/ah__g/ah__gb_2.mp3",
-    "type": "pron.",
+    "type": "other",
     "meaningVi": "A!",
     "definitionEn": "used to express surprise, pleasure or sympathy, or when you disagree with somebody",
     "exampleEn": "Ah, there you are!",
@@ -6461,7 +6472,7 @@ export const generatedVocabulary = [
     "ipa": "/əˈlaɪv/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/ali/alive/alive__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Sống",
+    "meaningVi": "còn sống",
     "definitionEn": "living; not dead",
     "exampleEn": "Is your mother still alive?",
     "exampleVi": "Mẹ bạn còn sống không?",
@@ -6483,8 +6494,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/alive",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -6525,7 +6536,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɔːlməʊst/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/alm/almos/almost__gb_1.mp3",
     "type": "adv.",
-    "meaningVi": "Hầu",
+    "meaningVi": "hầu như",
     "definitionEn": "not quite",
     "exampleEn": "I like almost all of them.",
     "exampleVi": "Tôi thích hầu hết tất cả chúng.",
@@ -6547,8 +6558,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/h%E1%BA%A7u_nh%C6%B0",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -6589,7 +6600,7 @@ export const generatedVocabulary = [
     "ipa": "/ɔːlˈðəʊ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/alt/altho/although__gb_3.mp3",
     "type": "conj.",
-    "meaningVi": "Dẫu cho",
+    "meaningVi": "mặc dù",
     "definitionEn": "used for introducing a statement that makes the main statement in a sentence seem surprising",
     "exampleEn": "Although the sun was shining, it wasn't very warm.",
     "exampleVi": "Mặc dù mặt trời đang chiếu sáng nhưng nó không ấm lắm.",
@@ -6616,8 +6627,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/although",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/although",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -6690,7 +6701,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈeɪnʃənt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/anc/ancie/ancient__gb_2.mp3",
     "type": "adj.",
-    "meaningVi": "Xưa",
+    "meaningVi": "cổ đại",
     "definitionEn": "belonging to a period of history that is thousands of years in the past",
     "exampleEn": "Archaeologists are excavating the ruined temples of this ancient civilization.",
     "exampleVi": "Các nhà khảo cổ đang khai quật những ngôi đền đổ nát của nền văn minh cổ đại này.",
@@ -6712,8 +6723,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/c%E1%BB%95_%C4%91%E1%BA%A1i",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -6786,7 +6797,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈeniweɪ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/any/anywa/anyway__gb_1.mp3",
     "type": "adv.",
-    "meaningVi": "Thế nào cũng được",
+    "meaningVi": "dù sao",
     "definitionEn": "used when adding something to support an idea or argument",
     "exampleEn": "It's too expensive and anyway the colour doesn't suit you.",
     "exampleVi": "Nó quá đắt và dù sao thì màu sắc cũng không hợp với bạn.",
@@ -6808,8 +6819,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/d%C3%B9_sao",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -6882,7 +6893,7 @@ export const generatedVocabulary = [
     "ipa": "/əˈpɪərəns/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/app/appea/appearance__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự xuất hiện",
+    "meaningVi": "diện mạo",
     "definitionEn": "the way that somebody/something looks on the outside; what somebody/something seems to be",
     "exampleEn": "the physical/outward/external appearance of something",
     "exampleVi": "hình dáng vật lý/bên ngoài/bên ngoài của cái gì đó",
@@ -6904,8 +6915,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/appearance",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -7010,7 +7021,7 @@ export const generatedVocabulary = [
     "ipa": "/əˈtend/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/att/atten/attend__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Dự",
+    "meaningVi": "tham dự",
     "definitionEn": "to be present at an event",
     "exampleEn": "We'd like as many people as possible to attend.",
     "exampleVi": "Chúng tôi muốn càng nhiều người tham dự càng tốt.",
@@ -7032,8 +7043,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/tham_d%E1%BB%B1",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -7042,7 +7053,7 @@ export const generatedVocabulary = [
     "ipa": "/əˈtræktɪv/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/att/attra/attractive__gb_2.mp3",
     "type": "adj.",
-    "meaningVi": "Hút",
+    "meaningVi": "hấp dẫn",
     "definitionEn": "pleasant to look at, especially in a sexual way",
     "exampleEn": "an attractive woman",
     "exampleVi": "một người phụ nữ hấp dẫn",
@@ -7064,8 +7075,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/attractive",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -7138,7 +7149,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɔːfl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/awf/awful/awful__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Đáng kinh sợ",
+    "meaningVi": "khủng khiếp",
     "definitionEn": "very bad or unpleasant",
     "exampleEn": "That's an awful colour.",
     "exampleVi": "Đó là một màu sắc khủng khiếp.",
@@ -7160,8 +7171,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/awful",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -7234,7 +7245,7 @@ export const generatedVocabulary = [
     "ipa": "/bɪˈheɪv/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/beh/behav/behave__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Ăn ở",
+    "meaningVi": "cư xử",
     "definitionEn": "to do things in a particular way",
     "exampleEn": "The doctor behaved very unprofessionally.",
     "exampleVi": "Bác sĩ cư xử rất thiếu chuyên nghiệp.",
@@ -7261,8 +7272,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/behave",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/behave",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -7303,7 +7314,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈbenɪfɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/ben/benef/benefit__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Lợi",
+    "meaningVi": "lợi ích",
     "definitionEn": "an advantage that something gives you; a helpful and useful effect that something has",
     "exampleEn": "Freedom of information brings great benefits.",
     "exampleVi": "Tự do thông tin mang lại lợi ích to lớn.",
@@ -7325,8 +7336,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/benefit",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -7367,7 +7378,7 @@ export const generatedVocabulary = [
     "ipa": "/bɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bit/bit__/bit__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Miếng",
+    "meaningVi": "một chút",
     "definitionEn": "rather; to some extent",
     "exampleEn": "These trousers are a bit tight.",
     "exampleVi": "Quần này hơi chật.",
@@ -7389,8 +7400,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/bit",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -7432,7 +7443,7 @@ export const generatedVocabulary = [
     "ipa": "/bləʊ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/blo/blow_/blow__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Nở hoa",
+    "meaningVi": "thổi",
     "definitionEn": "to send out air from the mouth",
     "exampleEn": "+ adv./prep. You're not blowing hard enough!",
     "exampleVi": "+ adv./prep. Bạn thổi chưa đủ mạnh!",
@@ -7454,8 +7465,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/blow",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -7560,7 +7571,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈbʌtn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/but/butto/button__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Cái khuy",
+    "meaningVi": "nút",
     "definitionEn": "a small round piece of metal, plastic, etc. that is sewn onto a piece of clothing and used for fastening two parts together",
     "exampleEn": "(British English) to do up/undo your buttons",
     "exampleVi": "(tiếng Anh Anh) để mở/mở nút của bạn",
@@ -7582,8 +7593,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/n%C3%BAt",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -7657,7 +7668,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsɜːtn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cer/certa/certain__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Chắc",
+    "meaningVi": "chắc chắn",
     "definitionEn": "strongly believing something; having no doubts",
     "exampleEn": "I think it was him, but I can't be certain.",
     "exampleVi": "Tôi nghĩ đó là anh ấy, nhưng tôi không thể chắc chắn.",
@@ -7679,8 +7690,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/certain",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -7721,7 +7732,7 @@ export const generatedVocabulary = [
     "ipa": "/tʃɑːns/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cha/chanc/chance__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự may rủi",
+    "meaningVi": "cơ hội",
     "definitionEn": "a possibility of something happening, especially something that you want",
     "exampleEn": "chance of doing something She only has a slim chance of passing the exam.",
     "exampleVi": "cơ hội làm được điều gì đó Cô ấy chỉ có một cơ hội mong manh để vượt qua kỳ thi.",
@@ -7743,8 +7754,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/chance",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -7753,7 +7764,7 @@ export const generatedVocabulary = [
     "ipa": "/tʃɪp/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/chi/chip_/chip__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Vỏ bào",
+    "meaningVi": "khoai tây chiên",
     "definitionEn": "a long thin piece of potato fried in oil or fat",
     "exampleEn": "He was eating a burger and chips.",
     "exampleVi": "Anh ấy đang ăn bánh mì kẹp thịt và khoai tây chiên.",
@@ -7775,9 +7786,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=95871718",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "French fries"
   },
   {
     "id": "choice-flyers",
@@ -7785,7 +7797,7 @@ export const generatedVocabulary = [
     "ipa": "/tʃɔɪs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cho/choic/choice__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự lựa",
+    "meaningVi": "sự lựa chọn",
     "definitionEn": "an act of choosing between two or more possibilities; something that you can choose",
     "exampleEn": "We are faced with a difficult choice.",
     "exampleVi": "Chúng ta đang phải đối mặt với một sự lựa chọn khó khăn.",
@@ -7807,8 +7819,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/choice",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -7881,7 +7893,7 @@ export const generatedVocabulary = [
     "ipa": "/klɪə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cle/clear/clear__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Trong",
+    "meaningVi": "rõ ràng",
     "definitionEn": "easy to understand and not confusing",
     "exampleEn": "She gave me clear and precise directions.",
     "exampleVi": "Cô ấy đã hướng dẫn tôi rõ ràng và chính xác.",
@@ -7904,8 +7916,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/r%C3%B5_r%C3%A0ng",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -7946,7 +7958,7 @@ export const generatedVocabulary = [
     "ipa": "/kəˈmjuːnɪkeɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/com/commu/communicate__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Truyền",
+    "meaningVi": "giao tiếp",
     "definitionEn": "to share or exchange information, news, ideas, feelings, etc.",
     "exampleEn": "We only communicate by email.",
     "exampleVi": "Chúng tôi chỉ liên lạc qua email.",
@@ -7973,8 +7985,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/communicate",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/communicate",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -8015,7 +8027,7 @@ export const generatedVocabulary = [
     "ipa": "/kənˈdɪʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/x/xco/xcond/xcondition__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Điều kiện",
+    "meaningVi": "tình trạng",
     "definitionEn": "the state that something is in",
     "exampleEn": "in… condition to be in pristine/excellent/perfect condition",
     "exampleVi": "trong… tình trạng ở trong tình trạng nguyên sơ/tuyệt vời/hoàn hảo",
@@ -8037,8 +8049,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/condition",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -8047,7 +8059,7 @@ export const generatedVocabulary = [
     "ipa": "/kəˈnekt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/x/xco/xconn/xconnect__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Nối",
+    "meaningVi": "kết nối",
     "definitionEn": "to join together two or more things; to be joined together",
     "exampleEn": "connect A and B The towns are connected by train and bus services.",
     "exampleVi": "kết nối A và B Các thị trấn được kết nối bằng dịch vụ xe lửa và xe buýt.",
@@ -8069,8 +8081,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/k%E1%BA%BFt_n%E1%BB%91i",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -8079,7 +8091,7 @@ export const generatedVocabulary = [
     "ipa": "/kənˈsɪdə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/x/xco/xcons/xconsider__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Cân nhắc",
+    "meaningVi": "xem xét",
     "definitionEn": "to think about something carefully, especially in order to make a decision",
     "exampleEn": "I'd like some time to consider.",
     "exampleVi": "Tôi muốn có thời gian để xem xét.",
@@ -8101,8 +8113,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/consider",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -8143,7 +8155,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkɒntekst/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/x/xco/xcont/xcontext__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Văn cảnh",
+    "meaningVi": "bối cảnh",
     "definitionEn": "the situation in which something happens and that helps you to understand it",
     "exampleEn": "Such databases are being used in a wide range of contexts.",
     "exampleVi": "Cơ sở dữ liệu như vậy đang được sử dụng trong nhiều bối cảnh.",
@@ -8165,8 +8177,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/context",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -8271,7 +8283,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkreɪzi/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cra/crazy/crazy__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Quá say mê",
+    "meaningVi": "điên dại",
     "definitionEn": "not sensible; stupid",
     "exampleEn": "Are you crazy? We could get killed doing that.",
     "exampleVi": "Bạn có điên không? Chúng ta có thể bị giết khi làm điều đó.",
@@ -8293,8 +8305,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/crazy",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -8335,7 +8347,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkrɪmɪnl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cri/crimi/criminal__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Kẻ phạm tội",
+    "meaningVi": "tội phạm",
     "definitionEn": "connected with or involving crime",
     "exampleEn": "a convicted criminal",
     "exampleVi": "một tên tội phạm bị kết án",
@@ -8358,8 +8370,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/criminal",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -8400,7 +8412,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈdɑːtə/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dat/data_/data__gb_5.mp3",
     "type": "n.",
-    "meaningVi": "số liệu",
+    "meaningVi": "dữ liệu",
     "definitionEn": "facts or information, especially when examined and used to find out things or to make decisions",
     "exampleEn": "We collected publicly available data over a 10-day period.",
     "exampleVi": "Chúng tôi đã thu thập dữ liệu có sẵn công khai trong khoảng thời gian 10 ngày.",
@@ -8422,8 +8434,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/d%E1%BB%AF_li%E1%BB%87u",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -8528,7 +8540,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈdefɪnətli/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/def/defin/definitely__gb_3.mp3",
     "type": "adv.",
-    "meaningVi": "Rạch ròi",
+    "meaningVi": "chắc chắn",
     "definitionEn": "a way of emphasizing that something is true and that there is no doubt about it",
     "exampleEn": "I definitely remember sending the letter.",
     "exampleVi": "Tôi chắc chắn nhớ đã gửi thư.",
@@ -8550,9 +8562,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "degree-flyers",
@@ -8616,7 +8628,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "develop-flyers",
@@ -8624,7 +8637,7 @@ export const generatedVocabulary = [
     "ipa": "/dɪˈveləp/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dev/devel/develop__gb_3.mp3",
     "type": "v.",
-    "meaningVi": "Trình bày",
+    "meaningVi": "phát triển",
     "definitionEn": "to gradually grow or become bigger, more advanced, stronger, etc.; to make something do this",
     "exampleEn": "From birth to age 5, a child's brain develops rapidly.",
     "exampleVi": "Từ sơ sinh đến 5 tuổi, trí não của trẻ phát triển nhanh chóng.",
@@ -8651,8 +8664,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/develop",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/develop",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -8661,7 +8674,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈdɪfrəntli/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dif/diffe/differently__gb_4.mp3",
     "type": "adv.",
-    "meaningVi": "In a different way",
+    "meaningVi": "khác nhau",
     "definitionEn": "in a different way from somebody/something",
     "exampleEn": "Boys and girls may behave differently.",
     "exampleVi": "Con trai và con gái có thể cư xử khác nhau.",
@@ -8683,8 +8696,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/differently",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -8693,7 +8706,7 @@ export const generatedVocabulary = [
     "ipa": "/daɪˈrekt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dir/direc/direct__gb_7.mp3",
     "type": "adj.",
-    "meaningVi": "Thẳng",
+    "meaningVi": "trực tiếp",
     "definitionEn": "going in the straightest line between two places without stopping or changing direction",
     "exampleEn": "the most direct route",
     "exampleVi": "con đường trực tiếp nhất",
@@ -8715,8 +8728,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/direct",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -8725,7 +8738,7 @@ export const generatedVocabulary = [
     "ipa": "/ˌdɪsəˈpɪə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dis/disap/disappear__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Biến đi",
+    "meaningVi": "biến mất",
     "definitionEn": "to become impossible to see",
     "exampleEn": "With that, Matt promptly disappeared.",
     "exampleVi": "Nói xong Matt nhanh chóng biến mất.",
@@ -8747,8 +8760,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/disappear",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -8853,7 +8866,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪˈfekt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/eff/effec/effect__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Kết quả",
+    "meaningVi": "tác dụng",
     "definitionEn": "a change that somebody/something causes in somebody/something else; a result",
     "exampleEn": "the beneficial effects of exercise",
     "exampleVi": "tác dụng có lợi của việc tập thể dục",
@@ -8875,8 +8888,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/effect",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -9013,7 +9026,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈendʒɪn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/eng/engin/engine__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Máy động cơ",
+    "meaningVi": "động cơ",
     "definitionEn": "the part of a vehicle that produces power to make the vehicle move",
     "exampleEn": "a diesel/petrol engine",
     "exampleVi": "động cơ diesel/xăng",
@@ -9036,8 +9049,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/%C4%91%E1%BB%99ng_c%C6%A1",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -9046,7 +9059,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪˈnɔːməs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/eno/enorm/enormous__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "To lớn",
+    "meaningVi": "khổng lồ",
     "definitionEn": "extremely large",
     "exampleEn": "an enormous house/dog",
     "exampleVi": "một ngôi nhà/con chó khổng lồ",
@@ -9068,8 +9081,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/enormous",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -9110,7 +9123,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪˈkwɪpmənt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/equ/equip/equipment__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sự trang bị",
+    "meaningVi": "thiết bị",
     "definitionEn": "the things that are needed for a particular purpose or activity",
     "exampleEn": "a useful piece of equipment for the kitchen",
     "exampleVi": "một thiết bị hữu ích cho nhà bếp",
@@ -9132,8 +9145,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/equipment",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -9174,7 +9187,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈevriweə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/eve/every/everywhere__gb_1.mp3",
     "type": "adv.",
-    "meaningVi": "Ở mọi nơi",
+    "meaningVi": "khắp nơi",
     "definitionEn": "in, to or at every place; all places",
     "exampleEn": "I've looked everywhere.",
     "exampleVi": "Tôi đã tìm khắp nơi.",
@@ -9196,8 +9209,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/everywhere",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -9206,7 +9219,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈevɪdəns/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/evi/evide/evidence__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Tính hiển nhiên",
+    "meaningVi": "bằng chứng",
     "definitionEn": "the facts, signs or objects that make you believe that something is true",
     "exampleEn": "evidence (of something) Researchers have found clear scientific evidence of a link between exposure to sun and skin cancer.",
     "exampleVi": "bằng chứng (về điều gì đó) Các nhà nghiên cứu đã tìm thấy bằng chứng khoa học rõ ràng về mối liên hệ giữa việc tiếp xúc với ánh nắng mặt trời và ung thư da.",
@@ -9228,8 +9241,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/evidence",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -9302,7 +9315,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈeksələnt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/exc/excel/excellent__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Hơn hẳn",
+    "meaningVi": "xuất sắc",
     "definitionEn": "extremely good",
     "exampleEn": "an excellent book/article",
     "exampleVi": "một cuốn sách/bài viết xuất sắc",
@@ -9325,8 +9338,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/excellent",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -9400,7 +9413,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪkˈspekt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/exp/expec/expect__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Mong chờ",
+    "meaningVi": "mong đợi",
     "definitionEn": "to think or believe that something will happen or that somebody will do something",
     "exampleEn": "expect something The company is expecting record sales this year.",
     "exampleVi": "mong đợi điều gì đó Công ty đang mong đợi doanh thu kỷ lục trong năm nay.",
@@ -9422,8 +9435,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/mong_%C4%91%E1%BB%A3i",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -9432,7 +9445,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈekspɜːt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/exp/exper/expert__gb_2.mp3",
     "type": "adj.",
-    "meaningVi": "Chuyên môn",
+    "meaningVi": "thành thạo",
     "definitionEn": "done with, having or involving great knowledge or skill",
     "exampleEn": "to seek expert advice",
     "exampleVi": "để tìm lời khuyên của chuyên gia",
@@ -9455,8 +9468,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/expert",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -9465,7 +9478,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪkˈspreʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/exp/expre/expression__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự vắt",
+    "meaningVi": "từ ngữ",
     "definitionEn": "a word or phrase",
     "exampleEn": "What's the meaning of the expression ‘on cloud nine’?",
     "exampleVi": "Ý nghĩa của cụm từ 'trên chín tầng mây' là gì?",
@@ -9487,8 +9500,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/expression",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -9497,7 +9510,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪkˈstriːm/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/ext/extre/extreme__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Ở tít đằng đầu",
+    "meaningVi": "cực độ",
     "definitionEn": "very great in degree",
     "exampleEn": "We are working under extreme pressure at the moment.",
     "exampleVi": "Hiện tại chúng tôi đang làm việc dưới áp lực rất lớn.",
@@ -9519,8 +9532,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/extreme",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -9561,7 +9574,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈfæktə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fac/facto/factor__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Nhân tố",
+    "meaningVi": "yếu tố",
     "definitionEn": "one of several things that cause or influence something",
     "exampleEn": "Obesity is a major risk factor for heart disease.",
     "exampleVi": "Béo phì là một yếu tố nguy cơ chính gây ra bệnh tim.",
@@ -9583,8 +9596,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/y%E1%BA%BFu_t%E1%BB%91",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -9593,7 +9606,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈfiːtʃə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fea/featu/feature__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Nét đặc biệt",
+    "meaningVi": "đặc điểm",
     "definitionEn": "something important, interesting or typical of a place or thing",
     "exampleEn": "An interesting feature of the city is the old market.",
     "exampleVi": "Một đặc điểm thú vị của thành phố là khu chợ cũ.",
@@ -9615,8 +9628,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/feature",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -9625,7 +9638,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈfiːmeɪl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fem/femal/female__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Cái",
+    "meaningVi": "nữ",
     "definitionEn": "being a woman or a girl",
     "exampleEn": "a female student/employee/artist/athlete",
     "exampleVi": "một nữ sinh viên/nhân viên/nghệ sĩ/vận động viên",
@@ -9647,8 +9660,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/female",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -9688,7 +9701,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈfɪɡə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fig/figur/figure__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Hình dáng",
+    "meaningVi": "con số",
     "definitionEn": "a number representing a particular amount, especially one given in official information",
     "exampleEn": "the latest sales/crime/unemployment figures",
     "exampleVi": "số liệu về doanh số bán hàng/tội phạm/thất nghiệp mới nhất",
@@ -9710,8 +9723,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/figure",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -9720,7 +9733,7 @@ export const generatedVocabulary = [
     "ipa": "/faɪl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fil/file_/file__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Cái giũa",
+    "meaningVi": "hồ sơ",
     "definitionEn": "a box or folded piece of card for keeping loose papers together and in order",
     "exampleEn": "a box file",
     "exampleVi": "một tập tin hộp",
@@ -9742,9 +9755,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/file",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true
   },
   {
     "id": "firstly-flyers",
@@ -9880,7 +9894,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈfɔːml/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/for/forma/formal__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Hình thức",
+    "meaningVi": "trang trọng",
     "definitionEn": "very correct and suitable for official or important occasions",
     "exampleEn": "ladies in formal evening wear",
     "exampleVi": "phụ nữ mặc trang phục buổi tối trang trọng",
@@ -9902,8 +9916,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/formal",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -9944,7 +9958,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈfɔːwəd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/for/forwa/forward__gb_1.mp3",
     "type": "adv.",
-    "meaningVi": "Về tương lai",
+    "meaningVi": "về phía trước",
     "definitionEn": "towards a place or position that is in front",
     "exampleEn": "She leaned forward and kissed him on the cheek.",
     "exampleVi": "Cô nghiêng người về phía trước và hôn lên má anh.",
@@ -9966,8 +9980,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/forward",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -10168,7 +10182,7 @@ export const generatedVocabulary = [
     "ipa": "/ɡaɪ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/g/guy/guy__/guy__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Dây",
+    "meaningVi": "anh chàng",
     "definitionEn": "a man",
     "exampleEn": "a big/little guy",
     "exampleVi": "một anh chàng to lớn/nhỏ",
@@ -10190,8 +10204,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/guy",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -10232,7 +10246,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈhæpɪli/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/h/hap/happi/happily__gb_1.mp3",
     "type": "adv.",
-    "meaningVi": "By a good chance",
+    "meaningVi": "hạnh phúc",
     "definitionEn": "in a cheerful way; with feelings of pleasure",
     "exampleEn": "children playing happily on the beach",
     "exampleVi": "trẻ em vui chơi trên bãi biển",
@@ -10254,8 +10268,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/happily",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -10264,7 +10278,7 @@ export const generatedVocabulary = [
     "ipa": "/hiːt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/h/hea/heat_/heat__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Hơi nóng",
+    "meaningVi": "nhiệt",
     "definitionEn": "the quality of being hot",
     "exampleEn": "Heat rises.",
     "exampleVi": "Nhiệt tăng lên.",
@@ -10286,8 +10300,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/heat",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -10329,7 +10343,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈhelpfl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/h/hel/helpf/helpful__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Giúp đỡ",
+    "meaningVi": "có ích",
     "definitionEn": "able to improve a particular situation",
     "exampleEn": "helpful advice/information",
     "exampleVi": "lời khuyên/thông tin hữu ích",
@@ -10351,8 +10365,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/helpful",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -10488,8 +10502,8 @@ export const generatedVocabulary = [
     "word": "hurry",
     "ipa": "/ˈhʌri/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/h/hur/hurry/hurry__gb_1.mp3",
-    "type": "v.",
-    "meaningVi": "Thúc giục",
+    "type": "n.",
+    "meaningVi": "sự vội vàng",
     "definitionEn": "the need or wish to get something done quickly",
     "exampleEn": "Take your time—there's no hurry.",
     "exampleVi": "Hãy dành thời gian - không cần phải vội.",
@@ -10511,8 +10525,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/hurry",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -10521,7 +10535,7 @@ export const generatedVocabulary = [
     "ipa": "/aɪˈdiːəl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/ide/ideal/ideal__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Quan niệm",
+    "meaningVi": "lý tưởng",
     "definitionEn": "perfect; most suitable",
     "exampleEn": "an ideal location/place",
     "exampleVi": "một địa điểm/địa điểm lý tưởng",
@@ -10543,8 +10557,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/ideal",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -10553,7 +10567,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɪmɪdʒ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/ima/image/image__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Hình",
+    "meaningVi": "hình ảnh",
     "definitionEn": "a picture, photograph or statue that represents somebody/something",
     "exampleEn": "Most simple leaflets will include text and images.",
     "exampleVi": "Hầu hết các tờ rơi đơn giản sẽ bao gồm văn bản và hình ảnh.",
@@ -10575,8 +10589,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/image",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -10617,7 +10631,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪmˈpɒsəbl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/imp/impos/impossible__gb_3.mp3",
     "type": "adj.",
-    "meaningVi": "Không thể làm được",
+    "meaningVi": "không thể",
     "definitionEn": "that cannot exist or be done; not possible",
     "exampleEn": "almost/virtually/nearly impossible",
     "exampleVi": "gần như/gần như/gần như không thể",
@@ -10639,8 +10653,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/kh%C3%B4ng_th%E1%BB%83",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -10810,7 +10824,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɪndəstri/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/ind/indus/industry__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Công nghiệp",
+    "meaningVi": "ngành công nghiệp",
     "definitionEn": "the production of goods from raw materials, especially in factories",
     "exampleEn": "the needs of British industry",
     "exampleVi": "nhu cầu của ngành công nghiệp Anh",
@@ -10832,8 +10846,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -10874,7 +10888,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪnˈsted/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/ins/inste/instead__gb_1.mp3",
     "type": "adv.",
-    "meaningVi": "Để thay vào",
+    "meaningVi": "thay vào đó",
     "definitionEn": "in the place of somebody/something",
     "exampleEn": "Lee was ill so I went instead.",
     "exampleVi": "Lee bị ốm nên tôi đi thay.",
@@ -10896,8 +10910,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/thay_v%C3%A0o_%C4%91%C3%B3",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -10906,7 +10920,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪnˈstrʌkʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/ins/instr/instruction__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sự dạy",
+    "meaningVi": "hướng dẫn",
     "definitionEn": "detailed information on how to do or use something",
     "exampleEn": "Follow the instructions on the packet carefully.",
     "exampleVi": "Thực hiện theo các hướng dẫn trên gói cẩn thận.",
@@ -10928,8 +10942,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/h%C6%B0%E1%BB%9Bng_d%E1%BA%ABn",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -11098,7 +11112,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈnɒlɪdʒ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/k/kno/knowl/knowledge__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Sự biết",
+    "meaningVi": "kiến thức",
     "definitionEn": "the information, understanding and skills that you gain through education or experience",
     "exampleEn": "scientific/technical knowledge and skills",
     "exampleVi": "kiến thức và kỹ năng khoa học/kỹ thuật",
@@ -11120,8 +11134,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/knowledge",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -11162,7 +11176,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈlɑːftə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/lau/laugh/laughter__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự cười",
+    "meaningVi": "tiếng cười",
     "definitionEn": "the act or sound of laughing",
     "exampleEn": "to roar/howl with laughter",
     "exampleVi": "gầm lên/hú lên vì cười",
@@ -11184,8 +11198,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/laughter",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -11258,7 +11272,7 @@ export const generatedVocabulary = [
     "ipa": "/lend/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/len/lend_/lend__gb_3.mp3",
     "type": "v.",
-    "meaningVi": "Cho vay",
+    "meaningVi": "cho mượn",
     "definitionEn": "to give something to somebody or allow them to use something that belongs to you, which they have to return to you later",
     "exampleEn": "lend something They will lend equipment free of charge.",
     "exampleVi": "cho mượn thứ gì đó Họ sẽ cho mượn thiết bị miễn phí.",
@@ -11280,8 +11294,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/lend",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -11322,7 +11336,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈlevl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/lev/level/level__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Ống bọt nước",
+    "meaningVi": "mức độ",
     "definitionEn": "having a flat surface that does not slope",
     "exampleEn": "The cables are buried one metre below ground level.",
     "exampleVi": "Các dây cáp được chôn sâu 1m dưới mặt đất.",
@@ -11344,9 +11358,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/m%E1%BB%A9c_%C4%91%E1%BB%99",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "likely-flyers",
@@ -11483,7 +11498,7 @@ export const generatedVocabulary = [
     "ipa": "/lʌk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/luc/luck_/luck__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Vận",
+    "meaningVi": "vận may",
     "definitionEn": "good things that happen to you by chance, not because of your own efforts or abilities",
     "exampleEn": "with (any) luck With any luck, we'll be home before dark.",
     "exampleVi": "với (bất kỳ) may mắn nào. Nếu may mắn, chúng ta sẽ về nhà trước khi trời tối.",
@@ -11505,8 +11520,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/luck",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -11548,7 +11563,7 @@ export const generatedVocabulary = [
     "ipa": "/meɪl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mai/mail_/mail__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Áo giáp",
+    "meaningVi": "thư tín",
     "definitionEn": "the official system used for sending and delivering letters, packages, etc.",
     "exampleEn": "a mail service/train/van",
     "exampleVi": "dịch vụ thư tín/xe lửa/xe tải",
@@ -11570,8 +11585,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/th%C6%B0_t%C3%ADn",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -11612,7 +11627,7 @@ export const generatedVocabulary = [
     "ipa": "/meɪl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mal/male_/male__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Trai",
+    "meaningVi": "nam",
     "definitionEn": "being a man or boy",
     "exampleEn": "a male friend/colleague/partner",
     "exampleVi": "một người bạn/đồng nghiệp/đối tác nam",
@@ -11634,8 +11649,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/nam",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -11644,7 +11659,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈmæri/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mar/marry/marry__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Cưới",
+    "meaningVi": "kết hôn",
     "definitionEn": "to become the husband or wife of somebody; to get married to somebody",
     "exampleEn": "marry (somebody) She married a German.",
     "exampleVi": "kết hôn (ai đó) Cô ấy kết hôn với một người Đức.",
@@ -11666,8 +11681,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/marry",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -11676,7 +11691,7 @@ export const generatedVocabulary = [
     "ipa": "/məˈtɪəriəl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mat/mater/material__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Chất",
+    "meaningVi": "vật liệu",
     "definitionEn": "a substance that things can be made from",
     "exampleEn": "building materials (= bricks, sand, glass, etc.)",
     "exampleVi": "vật liệu xây dựng (= gạch, cát, thủy tinh, v.v.)",
@@ -11698,8 +11713,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/material",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -11740,7 +11755,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈmedɪkl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/med/medic/medical__gb_2.mp3",
     "type": "adj.",
-    "meaningVi": "Y",
+    "meaningVi": "y tế",
     "definitionEn": "connected with illness and injury and their treatment",
     "exampleEn": "medical care/treatment",
     "exampleVi": "chăm sóc/điều trị y tế",
@@ -11762,9 +11777,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "memory-flyers",
@@ -11772,7 +11787,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈmeməri/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mem/memor/memory__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự nhớ",
+    "meaningVi": "trí nhớ",
     "definitionEn": "your ability to remember things",
     "exampleEn": "memory for something I have a bad memory for names.",
     "exampleVi": "trí nhớ về cái gì đó Tôi có trí nhớ kém về tên.",
@@ -11794,8 +11809,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/memory",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -11804,7 +11819,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈmenʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/men/menti/mention__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Kể ra",
+    "meaningVi": "đề cập",
     "definitionEn": "an act of referring to somebody/something in speech or writing",
     "exampleEn": "mention something/somebody Sorry, I won't mention it again.",
     "exampleVi": "đề cập đến cái gì/ai đó, Xin lỗi, tôi sẽ không đề cập đến nó nữa.",
@@ -11832,9 +11847,10 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/mention",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/mention",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "method-flyers",
@@ -11874,7 +11890,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈmɪsɪŋ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mis/missi/missing__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Vắng",
+    "meaningVi": "thiếu",
     "definitionEn": "that cannot be found or that is not in its usual place; that has been removed, lost or destroyed",
     "exampleEn": "I never found the missing piece.",
     "exampleVi": "Tôi chưa bao giờ tìm thấy mảnh còn thiếu.",
@@ -11896,8 +11912,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/missing",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -11970,7 +11986,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈnæʃnəl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/n/nat/natio/national__gb_2.mp3",
     "type": "adj.",
-    "meaningVi": "Dân tộc",
+    "meaningVi": "quốc gia",
     "definitionEn": "connected with a particular nation; shared by a whole nation",
     "exampleEn": "Decide whether it would be better to advertise in a national or a local newspaper.",
     "exampleVi": "Quyết định xem nên quảng cáo trên báo quốc gia hay báo địa phương sẽ tốt hơn.",
@@ -11992,8 +12008,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/national",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -12034,7 +12050,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈnesəsəri/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/n/nec/neces/necessary__gb_2.mp3",
     "type": "adj.",
-    "meaningVi": "Cần",
+    "meaningVi": "cần thiết",
     "definitionEn": "that is needed for a purpose or a reason",
     "exampleEn": "necessary to do something It may be necessary to buy a new one.",
     "exampleVi": "cần thiết để làm điều gì đó Có thể cần phải mua một cái mới.",
@@ -12061,8 +12077,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/necessary",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/necessary",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -12071,7 +12087,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈnɔːml/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/n/nor/norma/normal__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Thường",
+    "meaningVi": "bình thường",
     "definitionEn": "typical, usual or ordinary; what you would expect",
     "exampleEn": "quite/perfectly (= completely) normal",
     "exampleVi": "khá/hoàn toàn (= hoàn toàn) bình thường",
@@ -12093,8 +12109,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/normal",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -12135,7 +12151,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈnəʊtɪs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/n/not/notic/notice__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Thông tri",
+    "meaningVi": "thông báo",
     "definitionEn": "a sheet of paper giving written or printed information, usually put in a public place",
     "exampleEn": "There was a notice on the board saying the class had been cancelled.",
     "exampleVi": "Có một thông báo trên bảng nói rằng lớp học đã bị hủy.",
@@ -12157,8 +12173,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/th%C3%B4ng_b%C3%A1o",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -12327,7 +12343,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɔːdnri/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/o/ord/ordin/ordinary__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Thường",
+    "meaningVi": "bình thường",
     "definitionEn": "not unusual or different in any way",
     "exampleEn": "an ordinary sort of day",
     "exampleVi": "một ngày bình thường",
@@ -12349,8 +12365,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/ordinary",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -12423,7 +12439,7 @@ export const generatedVocabulary = [
     "ipa": "/pæk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pac/pack_/pack__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Gói",
+    "meaningVi": "đóng gói",
     "definitionEn": "a container, usually made of paper, that holds a number of the same thing or an amount of something, ready to be sold",
     "exampleEn": "I haven't packed yet.",
     "exampleVi": "Tôi vẫn chưa đóng gói.",
@@ -12445,9 +12461,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/pack",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "pattern-flyers",
@@ -12455,7 +12472,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈpætn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pat/patte/pattern__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Kiểu mẫu",
+    "meaningVi": "mô hình",
     "definitionEn": "the regular way in which something happens or is done",
     "exampleEn": "changing patterns of urban life",
     "exampleVi": "thay đổi mô hình cuộc sống đô thị",
@@ -12477,8 +12494,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/pattern",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -12583,7 +12600,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈpetrəl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pet/petro/petrol__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Dầu xăng",
+    "meaningVi": "xăng",
     "definitionEn": "a liquid obtained from petroleum, used as fuel in car engines, etc.",
     "exampleEn": "to fill a car up with petrol",
     "exampleVi": "đổ đầy xăng vào xe",
@@ -12606,8 +12623,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/x%C4%83ng",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -12616,7 +12633,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈplæstɪk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pla/plast/plastic__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "chất dẻo",
+    "meaningVi": "nhựa",
     "definitionEn": "made of plastic",
     "exampleEn": "a plastic bag/bottle/cup",
     "exampleVi": "Chúng ta nên dùng ít đồ nhựa hơn ở nhà.",
@@ -12643,8 +12660,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/plastic",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -12782,7 +12799,7 @@ export const generatedVocabulary = [
     "ipa": "/prɪˈvent/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pre/preve/prevent__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Ngăn ngừa",
+    "meaningVi": "ngăn chặn",
     "definitionEn": "to stop somebody from doing something; to stop something from happening",
     "exampleEn": "prevent something/somebody The accident could have been prevented.",
     "exampleVi": "ngăn chặn cái gì/ai đó Tai nạn có thể đã được ngăn chặn.",
@@ -12804,8 +12821,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/ng%C4%83n_ch%E1%BA%B7n",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -12814,7 +12831,7 @@ export const generatedVocabulary = [
     "ipa": "/prɪnt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pri/print/print__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "In xuất bản",
+    "meaningVi": "in",
     "definitionEn": "to produce letters, pictures, etc. on paper using a machine that puts ink (= coloured liquid) on the surface",
     "exampleEn": "print (something) I'm printing a copy of the document for you.",
     "exampleVi": "in (cái gì đó), tôi đang in một bản sao của tài liệu cho bạn.",
@@ -12836,8 +12853,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/print",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -12878,7 +12895,7 @@ export const generatedVocabulary = [
     "ipa": "/prəˈdjuːs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pro/produ/produce__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Trình ra",
+    "meaningVi": "sản xuất",
     "definitionEn": "to make things to be sold, especially in large quantities",
     "exampleEn": "Our company mainly produces goods for export.",
     "exampleVi": "Công ty chúng tôi chủ yếu sản xuất hàng xuất khẩu.",
@@ -12900,8 +12917,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/produce",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -12910,7 +12927,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈprəʊfaɪl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pro/profi/profile__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Nét mặt nhìn nghiêng",
+    "meaningVi": "hồ sơ",
     "definitionEn": "a description of somebody/something that gives useful information",
     "exampleEn": "We first build up a detailed profile of our customers and their requirements.",
     "exampleVi": "Đầu tiên chúng tôi xây dựng hồ sơ chi tiết về khách hàng và yêu cầu của họ.",
@@ -12932,8 +12949,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/profile",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -12942,7 +12959,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈprəʊɡres/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pro/progr/progress__gb_4.mp3",
     "type": "n.",
-    "meaningVi": "Sự tiến tới",
+    "meaningVi": "sự tiến bộ",
     "definitionEn": "the process of improving or developing, or of getting nearer to achieving or completing something",
     "exampleEn": "I think we're making progress.",
     "exampleVi": "Tôi nghĩ chúng tôi đang tiến bộ.",
@@ -12964,8 +12981,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/progress",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -12974,7 +12991,7 @@ export const generatedVocabulary = [
     "ipa": "/prəˈnaʊns/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pro/prono/pronounce__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Tuyên bố",
+    "meaningVi": "phát âm",
     "definitionEn": "to make the sound of a word or letter in a particular way",
     "exampleEn": "to pronounce a word/syllable/vowel/consonant",
     "exampleVi": "phát âm một từ/âm tiết/nguyên âm/phụ âm",
@@ -12996,8 +13013,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/pronounce",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -13006,7 +13023,7 @@ export const generatedVocabulary = [
     "ipa": "/prəˈvaɪd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pro/provi/provide__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Chuẩn bị đầy đủ",
+    "meaningVi": "cung cấp",
     "definitionEn": "to give something to somebody or make it available for them to use",
     "exampleEn": "provide something Please provide the following information.",
     "exampleVi": "cung cấp một cái gì đó Vui lòng cung cấp các thông tin sau.",
@@ -13028,8 +13045,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/provide",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -13038,7 +13055,7 @@ export const generatedVocabulary = [
     "ipa": "/pʊl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pul/pull_/pull__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Lôi",
+    "meaningVi": "kéo",
     "definitionEn": "an act of trying to make something move by taking hold of it and using force to bring it towards you",
     "exampleEn": "I gave the door a sharp pull and it opened.",
     "exampleVi": "Tôi kéo mạnh cánh cửa và nó mở ra.",
@@ -13060,9 +13077,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/pull",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "purpose-flyers",
@@ -13107,7 +13125,7 @@ export const generatedVocabulary = [
     "ipa": "/pʊʃ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pus/push_/push__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Xô",
+    "meaningVi": "đẩy",
     "definitionEn": "an act of pushing something/somebody",
     "exampleEn": "She gave him a gentle push.",
     "exampleVi": "Cô đẩy nhẹ anh một cái.",
@@ -13129,9 +13147,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/push",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "pyramid-flyers",
@@ -13330,7 +13349,7 @@ export const generatedVocabulary = [
     "ipa": "/riːtʃ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rea/reach/reach__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Chìa ra",
+    "meaningVi": "đến",
     "definitionEn": "to arrive at the place that you have been travelling to",
     "exampleEn": "They didn't reach the border until after dark.",
     "exampleVi": "Họ không đến được biên giới cho đến khi trời tối.",
@@ -13352,8 +13371,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/reach",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -13362,7 +13381,7 @@ export const generatedVocabulary = [
     "ipa": "/riˈækt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rea/react/react__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Tác động trở lại",
+    "meaningVi": "phản ứng",
     "definitionEn": "to change or behave in a particular way as a result of or in response to something",
     "exampleEn": "I nudged her but she didn't react.",
     "exampleVi": "Tôi huých cô ấy nhưng cô ấy không phản ứng.",
@@ -13384,8 +13403,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/react",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -13394,7 +13413,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈrɪəlaɪz/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rea/reali/realize__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Thực hiện",
+    "meaningVi": "nhận ra",
     "definitionEn": "to understand or become aware of a particular fact or situation",
     "exampleEn": "realize (that)… I didn’t realize (that) you were so unhappy.",
     "exampleVi": "nhận ra (điều đó)… Tôi đã không nhận ra (rằng) bạn đã quá bất hạnh.",
@@ -13416,8 +13435,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/nh%E1%BA%ADn_ra",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -13490,7 +13509,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈrekəɡnaɪz/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rec/recog/recognize__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Công nhận",
+    "meaningVi": "nhận ra",
     "definitionEn": "to know who somebody is or what something is when you see or hear them or it, because you have seen or heard them or it before",
     "exampleEn": "recognize somebody/something I recognized him as soon as he came in the room.",
     "exampleVi": "nhận ra ai/cái gì tôi nhận ra anh ấy ngay khi anh ấy bước vào phòng.",
@@ -13512,8 +13531,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/recognize",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -13555,7 +13574,7 @@ export const generatedVocabulary = [
     "ipa": "/rɪˈfɜː(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/ref/refer/refer__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Quy",
+    "meaningVi": "chuyển đến để xem xét",
     "definitionEn": "to send somebody/something to somebody/something for help, advice or a decision",
     "exampleEn": "refer somebody/something to somebody/something My doctor referred me to a specialist.",
     "exampleVi": "giới thiệu ai/cái gì cho ai/cái gì Bác sĩ của tôi đã giới thiệu tôi đến một bác sĩ chuyên khoa.",
@@ -13577,8 +13596,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/refer",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -13619,7 +13638,7 @@ export const generatedVocabulary = [
     "ipa": "/rɪˈmuːv/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rem/remov/remove__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Dời đi",
+    "meaningVi": "loại bỏ",
     "definitionEn": "to take somebody/something away from a place",
     "exampleEn": "remove somebody/something Illegally parked vehicles will be removed.",
     "exampleVi": "loại bỏ ai đó/thứ gì đó Xe đỗ trái phép sẽ bị loại bỏ.",
@@ -13641,8 +13660,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/remove",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -13681,7 +13700,8 @@ export const generatedVocabulary = [
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "replace-flyers",
@@ -13778,7 +13798,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "route-flyers",
@@ -13818,7 +13839,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈrʌbɪʃ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rub/rubbi/rubbish__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Vật bỏ đi",
+    "meaningVi": "rác",
     "definitionEn": "things that you throw away because you no longer want or need them",
     "exampleEn": "a rubbish bag/bin",
     "exampleVi": "một túi/thùng rác",
@@ -13840,8 +13861,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/r%C3%A1c",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -13882,7 +13903,7 @@ export const generatedVocabulary = [
     "ipa": "/sɜːtʃ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sea/searc/search__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự nhìn để tìm",
+    "meaningVi": "cuộc tìm kiếm",
     "definitionEn": "an attempt to find somebody/something, especially by looking carefully for them/it",
     "exampleEn": "search for somebody/something a long search for the murder weapon",
     "exampleVi": "tìm kiếm ai/cái gì một cuộc tìm kiếm lâu dài về vũ khí giết người",
@@ -13904,9 +13925,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "secondly-flyers",
@@ -13946,7 +13967,7 @@ export const generatedVocabulary = [
     "ipa": "/siːm/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/see/seem_/seem__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Có vẻ như",
+    "meaningVi": "có vẻ",
     "definitionEn": "to give the impression of being or doing something",
     "exampleEn": "+ adj. You seem happy.",
     "exampleVi": "+ tính từ Bạn có vẻ hạnh phúc.",
@@ -13968,8 +13989,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/c%C3%B3_v%E1%BA%BB",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -14010,7 +14031,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈseprət/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sep/separ/separate__gb_3.mp3",
     "type": "adj.",
-    "meaningVi": "Riêng rẽ",
+    "meaningVi": "riêng",
     "definitionEn": "forming a unit by itself; not joined to something else",
     "exampleEn": "They have begun to sleep in separate rooms.",
     "exampleVi": "Họ đã bắt đầu ngủ ở phòng riêng.",
@@ -14032,8 +14053,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/ri%C3%AAng",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -14042,7 +14063,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsɪəriəs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/ser/serio/serious__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Đứng đắn",
+    "meaningVi": "nghiêm trọng",
     "definitionEn": "bad or dangerous",
     "exampleEn": "a serious illness/offence/crime",
     "exampleVi": "một căn bệnh/tội ác/tội ác nghiêm trọng",
@@ -14064,8 +14085,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/serious",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -14074,7 +14095,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsevrəl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sev/sever/several__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Vài",
+    "meaningVi": "một số",
     "definitionEn": "more than two but not very many",
     "exampleEn": "Several letters arrived this morning.",
     "exampleVi": "Một số lá thư đã đến vào sáng nay.",
@@ -14096,8 +14117,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/m%E1%BB%99t_s%E1%BB%91",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -14130,7 +14151,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "sheet-flyers",
@@ -14234,7 +14256,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsɪmpl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sim/simpl/simple__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Đơn",
+    "meaningVi": "đơn giản",
     "definitionEn": "not complicated; easy to understand or do",
     "exampleEn": "a simple solution/explanation/question/task/example",
     "exampleVi": "một giải pháp/giải thích/câu hỏi/nhiệm vụ/ví dụ đơn giản",
@@ -14256,8 +14278,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/simple",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -14299,7 +14321,7 @@ export const generatedVocabulary = [
     "ipa": "/saɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cit/cite_/cite__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Nơi",
+    "meaningVi": "địa điểm",
     "definitionEn": "a place where a building, town, etc. was, is or will be located",
     "exampleEn": "the site of a sixteenth-century abbey",
     "exampleVi": "địa điểm của tu viện thế kỷ XVI",
@@ -14321,8 +14343,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -14428,7 +14450,7 @@ export const generatedVocabulary = [
     "ipa": "/səˈluːʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sol/solut/solution__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sự hoà tan",
+    "meaningVi": "giải pháp",
     "definitionEn": "a way of solving a problem or dealing with a difficult situation",
     "exampleEn": "Attempts to find a solution have failed.",
     "exampleVi": "Những nỗ lực tìm kiếm giải pháp đều thất bại.",
@@ -14455,8 +14477,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/solution",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/solution",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -14497,7 +14519,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsʌmweə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/som/somew/somewhere__gb_1.mp3",
     "type": "adv.",
-    "meaningVi": "Ở một nơi nào đó",
+    "meaningVi": "đâu đó",
     "definitionEn": "in, at or to a place that you do not know or do not mention by name",
     "exampleEn": "I read somewhere that she refuses to do interviews.",
     "exampleVi": "Tôi đọc ở đâu đó rằng cô ấy từ chối phỏng vấn.",
@@ -14519,8 +14541,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/%C4%91%C3%A2u_%C4%91%C3%B3",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -14560,7 +14582,7 @@ export const generatedVocabulary = [
     "ipa": "/spəˈsɪfɪk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/spe/speci/specific__gb_3.mp3",
     "type": "adj.",
-    "meaningVi": "Dứt khoát",
+    "meaningVi": "cụ thể",
     "definitionEn": "connected with one particular thing only",
     "exampleEn": "specific needs/requirements",
     "exampleVi": "nhu cầu/yêu cầu cụ thể",
@@ -14582,8 +14604,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/specific",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -14592,7 +14614,7 @@ export const generatedVocabulary = [
     "ipa": "/streɪndʒ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/str/stran/strange__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Lạ",
+    "meaningVi": "kỳ lạ",
     "definitionEn": "unusual or surprising, especially in a way that is difficult to understand",
     "exampleEn": "A strange thing happened this morning.",
     "exampleVi": "Một điều kỳ lạ đã xảy ra sáng nay.",
@@ -14615,8 +14637,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/strange",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -14657,7 +14679,7 @@ export const generatedVocabulary = [
     "ipa": "/stres/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/str/stres/stress__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sự căng thẳng",
+    "meaningVi": "căng thẳng",
     "definitionEn": "pressure or worry caused by problems in somebody’s life or by having too much to do",
     "exampleEn": "emotional/mental stress",
     "exampleVi": "căng thẳng về cảm xúc/tinh thần",
@@ -14680,9 +14702,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=96371599",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "stress"
   },
   {
     "id": "structure-flyers",
@@ -14690,7 +14713,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈstrʌktʃə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/str/struc/structure__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Kết cấu",
+    "meaningVi": "cấu trúc",
     "definitionEn": "the way in which the parts of something are connected together, arranged or organized; a particular arrangement of parts",
     "exampleEn": "the structure of the building",
     "exampleVi": "cấu trúc của tòa nhà",
@@ -14712,8 +14735,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/structure",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -14722,7 +14745,7 @@ export const generatedVocabulary = [
     "ipa": "/səkˈsiːd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/suc/succe/succeed__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Kế tiếp",
+    "meaningVi": "thành công",
     "definitionEn": "to achieve something that you have been trying to do or get; to have the result or effect that was intended",
     "exampleEn": "Our plan succeeded.",
     "exampleVi": "Kế hoạch của chúng tôi đã thành công.",
@@ -14744,8 +14767,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/succeed",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -14754,7 +14777,7 @@ export const generatedVocabulary = [
     "ipa": "/səkˈsesfl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/suc/succe/successful__gb_3.mp3",
     "type": "adj.",
-    "meaningVi": "Có kết quả",
+    "meaningVi": "thành công",
     "definitionEn": "achieving your aims or what was intended",
     "exampleEn": "The experiment was entirely successful.",
     "exampleVi": "Cuộc thử nghiệm đã hoàn toàn thành công.",
@@ -14776,8 +14799,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/successful",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -14818,7 +14841,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsʌdənli/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sud/sudde/suddenly__gb_1.mp3",
     "type": "adv.",
-    "meaningVi": "Xem sudden",
+    "meaningVi": "đột nhiên",
     "definitionEn": "quickly and unexpectedly",
     "exampleEn": "I suddenly realized what I had to do.",
     "exampleVi": "Tôi chợt nhận ra mình phải làm gì.",
@@ -14840,8 +14863,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/suddenly",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -14947,7 +14970,7 @@ export const generatedVocabulary = [
     "ipa": "/səˈpraɪz/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sur/surpr/surprise__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự ngạc nhiên",
+    "meaningVi": "bất ngờ",
     "definitionEn": "an event, a piece of news, etc. that is unexpected or that happens suddenly",
     "exampleEn": "What a nice surprise!",
     "exampleVi": "Thật là một bất ngờ thú vị!",
@@ -14970,8 +14993,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/surprise",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -15044,7 +15067,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈtɑːɡɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tar/targe/target__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Bia",
+    "meaningVi": "mục tiêu",
     "definitionEn": "a result that you try to achieve",
     "exampleEn": "to meet/hit a target",
     "exampleVi": "để đáp ứng / đạt được mục tiêu",
@@ -15066,8 +15089,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/target",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -15172,7 +15195,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈtaɪdi/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tid/tidy_/tidy__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Sạch sẽ",
+    "meaningVi": "gọn gàng",
     "definitionEn": "arranged neatly and with everything in order",
     "exampleEn": "a tidy desk",
     "exampleVi": "bàn làm việc gọn gàng",
@@ -15194,8 +15217,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/tidy",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -15204,7 +15227,7 @@ export const generatedVocabulary = [
     "ipa": "/taɪ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tie/tie__/tie__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Dây buộc",
+    "meaningVi": "ca vát",
     "definitionEn": "a long, narrow piece of cloth worn around the neck, especially by men, with a knot in front",
     "exampleEn": "He was dressed impeccably in a suit and tie.",
     "exampleVi": "Anh ta ăn mặc hoàn hảo trong bộ vest và cà vạt.",
@@ -15226,8 +15249,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/tie",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -15236,7 +15259,7 @@ export const generatedVocabulary = [
     "ipa": "/tɪp/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tip/tip__/tip__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Tiền boa",
+    "meaningVi": "lời khuyên",
     "definitionEn": "a small piece of advice about something practical",
     "exampleEn": "tip on/for doing something handy tips for buying a computer",
     "exampleVi": "lời khuyên về/làm điều gì đó lời khuyên hữu ích khi mua máy tính",
@@ -15258,8 +15281,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/tip",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -15332,7 +15355,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈtrʌbl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tro/troub/trouble__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Điều lo lắng",
+    "meaningVi": "rắc rối",
     "definitionEn": "a problem, worry, difficulty, etc. or a situation causing this",
     "exampleEn": "We have trouble getting staff.",
     "exampleVi": "Chúng tôi gặp khó khăn trong việc tuyển dụng nhân viên.",
@@ -15354,8 +15377,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/r%E1%BA%AFc_r%E1%BB%91i",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -15461,7 +15484,7 @@ export const generatedVocabulary = [
     "ipa": "/juˈnaɪtɪd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/u/uni/unite/united__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Hợp",
+    "meaningVi": "thống nhất",
     "definitionEn": "joined together as a political unit or by shared aims",
     "exampleEn": "the United States of America",
     "exampleVi": "Hợp chủng quốc Hoa Kỳ",
@@ -15483,8 +15506,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/th%E1%BB%91ng_nh%E1%BA%A5t",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -15651,7 +15674,7 @@ export const generatedVocabulary = [
     "ipa": "/həʊl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/w/who/whole/whole__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Bình an vô sự",
+    "meaningVi": "cả",
     "definitionEn": "full; complete",
     "exampleEn": "Let's forget the whole thing.",
     "exampleVi": "Hãy quên đi tất cả.",
@@ -15673,8 +15696,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/c%E1%BA%A3",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -15747,7 +15770,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈwʌri/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/w/wor/worry/worry__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Quấy rầy",
+    "meaningVi": "lo lắng",
     "definitionEn": "the state of worrying about something",
     "exampleEn": "Don't worry. We have plenty of time.",
     "exampleVi": "Đừng lo lắng. Chúng ta có nhiều thời gian.",
@@ -15769,9 +15792,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/lo_l%E1%BA%AFng",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "advantage-flyers",
@@ -15779,7 +15803,7 @@ export const generatedVocabulary = [
     "ipa": "/ədˈvɑːntɪdʒ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/adv/advan/advantage__gb_4.mp3",
     "type": "n.",
-    "meaningVi": "Sự thuận lợi",
+    "meaningVi": "lợi thế",
     "definitionEn": "a thing that helps you to be better or more successful than other people",
     "exampleEn": "a distinct/significant/huge advantage",
     "exampleVi": "một lợi thế khác biệt/đáng kể/rất lớn",
@@ -15807,8 +15831,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/advantage",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/advantage",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -15817,7 +15841,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈædvətaɪz/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/adv/adver/advertise__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Báo cho biết",
+    "meaningVi": "quảng cáo",
     "definitionEn": "to tell the public about a product or a service in order to encourage people to buy or to use it",
     "exampleEn": "If you want to attract customers you need to advertise.",
     "exampleVi": "Muốn thu hút khách hàng thì phải quảng cáo.",
@@ -15840,8 +15864,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/advertise",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -15850,7 +15874,7 @@ export const generatedVocabulary = [
     "ipa": "/ədˈvɜːtɪsmənt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/adv/adver/advertisement__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự quảng cáo",
+    "meaningVi": "quảng cáo",
     "definitionEn": "a notice, picture or film telling people about a product, job or service",
     "exampleEn": "a newspaper/television advertisement",
     "exampleVi": "một quảng cáo trên báo/truyền hình",
@@ -15873,8 +15897,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/qu%E1%BA%A3ng_c%C3%A1o",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -15982,7 +16006,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɑːɡjumənt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/arg/argum/argument__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Lý lẽ",
+    "meaningVi": "sự tranh cãi",
     "definitionEn": "a conversation or discussion in which two or more people disagree, often angrily",
     "exampleEn": "to win/lose an argument",
     "exampleVi": "thắng/thua một cuộc tranh luận",
@@ -16005,8 +16029,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/argument",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -16081,7 +16105,7 @@ export const generatedVocabulary = [
     "ipa": "/bɒs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bos/boss_/boss__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Ông chủ",
+    "meaningVi": "sếp",
     "definitionEn": "a person who is in charge of other people at work and tells them what to do",
     "exampleEn": "I'll ask my boss if I can have the day off.",
     "exampleVi": "Tôi sẽ hỏi sếp xem liệu tôi có thể xin nghỉ ngày này không.",
@@ -16104,8 +16128,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/s%E1%BA%BFp",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -16147,7 +16171,7 @@ export const generatedVocabulary = [
     "ipa": "/səˈlebrəti/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cel/celeb/celebrity__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự nổi danh",
+    "meaningVi": "người nổi danh",
     "definitionEn": "a famous person",
     "exampleEn": "a celebrity chef",
     "exampleVi": "đầu bếp nổi tiếng",
@@ -16170,8 +16194,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/celebrity",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -16180,7 +16204,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈtʃærəti/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cha/chari/charity__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "từ thiện",
+    "meaningVi": "tổ chức từ thiện",
     "definitionEn": "an organization for helping people in need",
     "exampleEn": "a registered charity",
     "exampleVi": "một tổ chức từ thiện đã đăng ký",
@@ -16203,8 +16227,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -16213,7 +16237,7 @@ export const generatedVocabulary = [
     "ipa": "/kəˈnektɪd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/x/xco/xconn/xconnected__gb_2.mp3",
     "type": "adj.",
-    "meaningVi": "Mạch lạc",
+    "meaningVi": "có liên quan",
     "definitionEn": "(of two or more things or people) having a link between them",
     "exampleEn": "We do not believe that the incidents are connected.",
     "exampleVi": "Chúng tôi không tin rằng các sự cố có liên quan với nhau.",
@@ -16236,9 +16260,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "couple-flyers",
@@ -16312,7 +16336,7 @@ export const generatedVocabulary = [
     "ipa": "/dɪˈtektɪv/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/det/detec/detective__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Thám tử trinh thám",
+    "meaningVi": "thám tử",
     "definitionEn": "a person, especially a police officer, whose job is to investigate crimes and catch criminals",
     "exampleEn": "a police/homicide/undercover detective",
     "exampleVi": "một cảnh sát/kẻ giết người/thám tử chìm",
@@ -16335,8 +16359,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/th%C3%A1m_t%E1%BB%AD",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -16345,7 +16369,7 @@ export const generatedVocabulary = [
     "ipa": "/daɪˈrekʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dir/direc/direction__gb_5.mp3",
     "type": "n.",
-    "meaningVi": "Sự điều khiển",
+    "meaningVi": "hướng",
     "definitionEn": "the general position a person or thing moves or points towards",
     "exampleEn": "in the direction of something They headed in the direction of the village.",
     "exampleVi": "theo hướng của một cái gì đó Họ đi về phía ngôi làng.",
@@ -16368,8 +16392,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/h%C6%B0%E1%BB%9Bng",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -16378,7 +16402,7 @@ export const generatedVocabulary = [
     "ipa": "/ˌdɪsəˈɡriː/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dis/disag/disagree__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Khác",
+    "meaningVi": "không đồng ý",
     "definitionEn": "if two people disagree or one person disagrees with another about something, they have a different opinion about it",
     "exampleEn": "Even friends disagree sometimes.",
     "exampleVi": "Ngay cả bạn bè đôi khi cũng không đồng ý.",
@@ -16401,8 +16425,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/disagree",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -16411,7 +16435,7 @@ export const generatedVocabulary = [
     "ipa": "/dɪˈzɑːstə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dis/disas/disaster__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Tai hoạ",
+    "meaningVi": "thảm họa",
     "definitionEn": "an unexpected event, such as a very bad accident, a flood or a fire, that kills a lot of people or causes a lot of damage",
     "exampleEn": "the world's worst humanitarian disaster",
     "exampleVi": "thảm họa nhân đạo tồi tệ nhất thế giới",
@@ -16434,8 +16458,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -16444,7 +16468,7 @@ export const generatedVocabulary = [
     "ipa": "/dɪˈskʌvə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dis/disco/discover__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Khám phá ra",
+    "meaningVi": "khám phá",
     "definitionEn": "to be the first person to become aware that a particular place or thing exists",
     "exampleEn": "Cook is credited with discovering Hawaii.",
     "exampleVi": "Chúng mình khám phá một con đường yên tĩnh gần sông.",
@@ -16472,8 +16496,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/discover",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/kh%C3%A1m_ph%C3%A1",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -16515,7 +16539,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈiːðə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/eit/eithe/either__gb_1.mp3",
     "type": "adv.",
-    "meaningVi": "Cũng phải thế",
+    "meaningVi": "cũng không",
     "definitionEn": "used after negative phrases to state that a feeling or situation is similar to one already mentioned",
     "exampleEn": "Pete can't go and I can't either.",
     "exampleVi": "Pete không thể đi và tôi cũng không thể.",
@@ -16538,9 +16562,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "employer-flyers",
@@ -16647,7 +16671,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪkˈspres/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/exp/expre/express__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Vắt",
+    "meaningVi": "bày tỏ",
     "definitionEn": "to show or make known a feeling, an opinion, etc. by words, looks or actions",
     "exampleEn": "express something Teachers have expressed concern about the changes.",
     "exampleVi": "bày tỏ điều gì đó Giáo viên đã bày tỏ mối quan ngại về những thay đổi.",
@@ -16670,8 +16694,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/express",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -16811,7 +16835,7 @@ export const generatedVocabulary = [
     "ipa": "/ɡaɪd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/g/gui/guide/guide__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Người chỉ dẫn",
+    "meaningVi": "hướng dẫn viên",
     "definitionEn": "a person who shows other people the way to a place, especially somebody employed to show tourists around interesting places",
     "exampleEn": "Our tour guide showed us around the old town.",
     "exampleVi": "Hướng dẫn viên của chúng tôi chỉ cho chúng tôi đi quanh khu phố cổ.",
@@ -16834,8 +16858,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/h%C6%B0%E1%BB%9Bng_d%E1%BA%ABn_vi%C3%AAn",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -17009,7 +17033,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈlektʃə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/lec/lectu/lecture__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Bài diễn thuyết",
+    "meaningVi": "bài giảng",
     "definitionEn": "a talk that is given to a group of people to teach them about a particular subject, often as part of a university or college course",
     "exampleEn": "to go to/attend a lecture",
     "exampleVi": "đi đến/tham dự một bài giảng",
@@ -17032,8 +17056,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -17140,8 +17164,8 @@ export const generatedVocabulary = [
     "word": "mind",
     "ipa": "/maɪnd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/min/mind_/mind__gb_1.mp3",
-    "type": "v.",
-    "meaningVi": "Chú ý",
+    "type": "n.",
+    "meaningVi": "tâm trí",
     "definitionEn": "the part of a person that makes them able to be aware of things, to think and to feel",
     "exampleEn": "the conscious/subconscious mind",
     "exampleVi": "tâm trí có ý thức/tiềm thức",
@@ -17164,8 +17188,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/mind",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -17173,8 +17197,8 @@ export const generatedVocabulary = [
     "word": "mix",
     "ipa": "/mɪks/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mix/mix__/mix__gb_1.mp3",
-    "type": "v.",
-    "meaningVi": "Trộn",
+    "type": "n.",
+    "meaningVi": "sự kết hợp",
     "definitionEn": "a combination of different people or things",
     "exampleEn": "It's a school with a good social and ethnic mix of children.",
     "exampleVi": "Đó là một ngôi trường có sự kết hợp tốt về mặt xã hội và sắc tộc giữa trẻ em.",
@@ -17197,9 +17221,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "myself-flyers",
@@ -17240,7 +17264,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈnɜːvəs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/n/ner/nervo/nervous__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Thần kinh",
+    "meaningVi": "lo lắng",
     "definitionEn": "anxious about something or afraid of something",
     "exampleEn": "I felt really nervous before the interview.",
     "exampleVi": "Tôi cảm thấy thực sự lo lắng trước cuộc phỏng vấn.",
@@ -17263,8 +17287,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/nervous",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -17339,7 +17363,7 @@ export const generatedVocabulary = [
     "ipa": "/ˌɔːɡənaɪˈzeɪʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/o/org/organ/organization__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Sự tổ chức",
+    "meaningVi": "tổ chức",
     "definitionEn": "a group of people who form a business, club, etc. together in order to achieve a particular aim",
     "exampleEn": "He's the president of a large international organization.",
     "exampleVi": "Anh ấy là chủ tịch của một tổ chức quốc tế lớn.",
@@ -17362,8 +17386,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/organization",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -17438,7 +17462,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈpeɪntə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pai/paint/painter__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Thợ sơn",
+    "meaningVi": "hoạ sĩ",
     "definitionEn": "a person whose job is painting buildings, walls, etc.",
     "exampleEn": "He works as a painter and decorator.",
     "exampleVi": "Anh ấy làm việc như một họa sĩ và người trang trí.",
@@ -17461,8 +17485,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/painter",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -17570,7 +17594,7 @@ export const generatedVocabulary = [
     "ipa": "/pɪk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pic/pick_/pick__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Cuốc",
+    "meaningVi": "chọn",
     "definitionEn": "to choose somebody/something from a group of people or things",
     "exampleEn": "pick somebody/something Pick a number from one to twenty.",
     "exampleVi": "chọn ai đó/cái gì đó Chọn một số từ một đến hai mươi.",
@@ -17593,8 +17617,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/pick",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -17636,7 +17660,7 @@ export const generatedVocabulary = [
     "ipa": "/ˌpɒpjuˈleɪʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pop/popul/population__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Số dân",
+    "meaningVi": "dân số",
     "definitionEn": "all the people who live in a particular area, city or country; the total number of people who live there",
     "exampleEn": "One third of the world’s population consumes/consume two thirds of the world’s resources.",
     "exampleVi": "Một phần ba dân số thế giới tiêu thụ/tiêu thụ hai phần ba tài nguyên của thế giới.",
@@ -17659,8 +17683,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/population",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -17735,7 +17759,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈpʌblɪk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pub/publi/public__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Chung",
+    "meaningVi": "công cộng",
     "definitionEn": "connected with ordinary people in society in general",
     "exampleEn": "The campaign is designed to increase public awareness of the issues.",
     "exampleVi": "Chiến dịch này được thiết kế nhằm nâng cao nhận thức của công chúng về các vấn đề này.",
@@ -17758,8 +17782,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/public",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -17801,7 +17825,7 @@ export const generatedVocabulary = [
     "ipa": "/rɪˈpɔːtə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rep/repor/reporter__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Người báo cáo",
+    "meaningVi": "ký giả",
     "definitionEn": "a person who collects and reports news for newspapers, radio or television",
     "exampleEn": "He leaked the story to a news reporter.",
     "exampleVi": "Anh ta đã tiết lộ câu chuyện cho một phóng viên tin tức.",
@@ -17824,8 +17848,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/reporter",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -17867,7 +17891,7 @@ export const generatedVocabulary = [
     "ipa": "/ruːd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rud/rude_/rude__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Khiếm nhã",
+    "meaningVi": "thô lỗ",
     "definitionEn": "having or showing a lack of respect for other people and their feelings",
     "exampleEn": "a rude comment/remark",
     "exampleVi": "một nhận xét/nhận xét thô lỗ",
@@ -17890,8 +17914,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/rude",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -17933,7 +17957,7 @@ export const generatedVocabulary = [
     "ipa": "/skeəd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sca/scare/scared__gb_2.mp3",
     "type": "adj.",
-    "meaningVi": "Bị hoảng sợ",
+    "meaningVi": "sợ hãi",
     "definitionEn": "frightened of something or afraid that something bad might happen",
     "exampleEn": "The thieves got scared and ran away.",
     "exampleVi": "Bọn cướp sợ hãi và bỏ chạy.",
@@ -17956,8 +17980,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/s%E1%BB%A3_h%C3%A3i",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -17966,7 +17990,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsiːkrət/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sec/secre/secret__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Kín đáo",
+    "meaningVi": "bí mật",
     "definitionEn": "known about by only a few people; kept hidden from others",
     "exampleEn": "secret information/meetings/talks",
     "exampleVi": "thông tin/cuộc họp/cuộc nói chuyện bí mật",
@@ -17989,8 +18013,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/secret",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -18131,7 +18155,7 @@ export const generatedVocabulary = [
     "ipa": "/sɔːt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sou/sough/sought__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Thứ",
+    "meaningVi": "loại",
     "definitionEn": "a group or type of people or things that are similar in a particular way",
     "exampleEn": "sort of somebody/something ‘What sort of music do you like?’ ‘Oh, all sorts.’",
     "exampleVi": "kiểu ai đó/thứ gì đó ‘Bạn thích thể loại nhạc gì?’ ‘Ồ, đủ thể loại.’",
@@ -18154,8 +18178,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/sort",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -18164,7 +18188,7 @@ export const generatedVocabulary = [
     "ipa": "/sɔːs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sou/sourc/source__gb_4.mp3",
     "type": "n.",
-    "meaningVi": "Nguồn sông",
+    "meaningVi": "nguồn",
     "definitionEn": "a place, person or thing that you get something from",
     "exampleEn": "renewable energy sources",
     "exampleVi": "nguồn năng lượng tái tạo",
@@ -18187,8 +18211,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/source",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -18197,7 +18221,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈspiːkə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/spe/speak/speaker__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Người nói",
+    "meaningVi": "diễn giả",
     "definitionEn": "a person who gives a talk or makes a speech",
     "exampleEn": "He was a guest speaker at the conference.",
     "exampleVi": "Ông là diễn giả khách mời tại hội nghị.",
@@ -18220,8 +18244,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/di%E1%BB%85n_gi%E1%BA%A3",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -18230,7 +18254,7 @@ export const generatedVocabulary = [
     "ipa": "/spiːtʃ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/spe/speec/speech__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Khả năng nói",
+    "meaningVi": "bài phát biểu",
     "definitionEn": "a formal talk that a person gives to an audience",
     "exampleEn": "Several people made speeches at the wedding.",
     "exampleVi": "Một số người đã phát biểu tại đám cưới.",
@@ -18253,8 +18277,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -18263,7 +18287,7 @@ export const generatedVocabulary = [
     "ipa": "/səˈdʒest/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sug/sugge/suggest__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Gợi",
+    "meaningVi": "đề xuất",
     "definitionEn": "to put forward an idea or a plan for other people to think about",
     "exampleEn": "suggest something I'd like to suggest a different explanation for the company's decline.",
     "exampleVi": "đề xuất điều gì đó Tôi muốn đề xuất một lời giải thích khác cho sự suy thoái của công ty.",
@@ -18286,8 +18310,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/%C4%91%E1%BB%81_xu%E1%BA%A5t",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -18296,7 +18320,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsɜːveɪ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sur/surve/survey__gb_4.mp3",
     "type": "n.",
-    "meaningVi": "Sự nhìn chung",
+    "meaningVi": "cuộc khảo sát",
     "definitionEn": "an investigation of the opinions, behaviour, etc. of a particular group of people, which is usually done by asking them questions",
     "exampleEn": "A recent survey showed 75 per cent of those questioned were in favour of the plan.",
     "exampleVi": "Một cuộc khảo sát gần đây cho thấy 75% số người được hỏi ủng hộ kế hoạch này.",
@@ -18319,8 +18343,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -18329,7 +18353,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsɪmbl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sym/symbo/symbol__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Vật tượng trưng",
+    "meaningVi": "biểu tượng",
     "definitionEn": "a person, an object, an event, etc. that represents a more general quality or situation",
     "exampleEn": "The vase is decorated with religious symbols.",
     "exampleVi": "Chiếc bình được trang trí bằng các biểu tượng tôn giáo.",
@@ -18352,8 +18376,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -18428,7 +18452,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈtɪpɪkl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/typ/typic/typical__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Tiêu biểu",
+    "meaningVi": "điển hình",
     "definitionEn": "having the usual qualities or features of a particular type of person, thing or group",
     "exampleEn": "a typical Italian cafe",
     "exampleVi": "một quán cà phê Ý điển hình",
@@ -18451,8 +18475,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/%C4%91i%E1%BB%83n_h%C3%ACnh",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -18461,7 +18485,7 @@ export const generatedVocabulary = [
     "ipa": "/ʌnˈfɔːtʃənətli/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/u/unf/unfor/unfortunately__gb_2.mp3",
     "type": "adv.",
-    "meaningVi": "Một cách đáng tiếc",
+    "meaningVi": "không may",
     "definitionEn": "used to say that a particular situation or fact makes you sad or disappointed, or gets you into a difficult position",
     "exampleEn": "Unfortunately, I won't be able to attend the meeting.",
     "exampleVi": "Thật không may, tôi sẽ không thể tham dự cuộc họp.",
@@ -18484,8 +18508,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/unfortunately",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -18527,7 +18551,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈjuːnɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/u/uni/unit_/unit__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Một",
+    "meaningVi": "đơn vị",
     "definitionEn": "a single thing, person or group that is complete by itself but can also form part of something larger",
     "exampleEn": "After 1946 the British Government treated the four territorial divisions as a single unit.",
     "exampleVi": "Sau năm 1946, Chính phủ Anh coi bốn khu vực lãnh thổ là một đơn vị duy nhất.",
@@ -18550,8 +18574,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/unit",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -18692,7 +18716,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɑːkɪtektʃə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/arc/archi/architecture__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Thuật kiến trúc",
+    "meaningVi": "kiến trúc",
     "definitionEn": "the art and study of designing buildings",
     "exampleEn": "to study architecture",
     "exampleVi": "học kiến trúc",
@@ -18714,8 +18738,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/ki%E1%BA%BFn_tr%C3%BAc",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -18820,7 +18844,7 @@ export const generatedVocabulary = [
     "ipa": "/ˌkɒmpəˈtɪʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/com/compe/competition__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Sự cạnh tranh",
+    "meaningVi": "cuộc thi",
     "definitionEn": "an event in which people compete with each other to find out who is the best at something",
     "exampleEn": "a design/an art/a talent competition",
     "exampleVi": "một thiết kế/một nghệ thuật/một cuộc thi tài năng",
@@ -18843,8 +18867,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/competition",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -18885,7 +18909,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈdɒkjumənt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/doc/docum/document__gb_4.mp3",
     "type": "n.",
-    "meaningVi": "Văn kiện",
+    "meaningVi": "tài liệu",
     "definitionEn": "an official paper, book or electronic file that gives information about something, or that can be used as evidence or proof of something",
     "exampleEn": "Please read and sign the attached document.",
     "exampleVi": "Vui lòng đọc và ký vào tài liệu đính kèm.",
@@ -18907,8 +18931,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/document",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -18917,7 +18941,7 @@ export const generatedVocabulary = [
     "ipa": "/ˌedʒuˈkeɪʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/edu/educa/education__gb_4.mp3",
     "type": "n.",
-    "meaningVi": "Sự giáo dục",
+    "meaningVi": "giáo dục",
     "definitionEn": "a process of teaching, training and learning, especially in schools, colleges or universities, to improve knowledge and develop skills",
     "exampleEn": "primary/elementary education",
     "exampleVi": "giáo dục tiểu học/tiểu học",
@@ -18944,8 +18968,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/education",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/gi%C3%A1o_d%E1%BB%A5c",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -18954,7 +18978,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈeseɪ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/ess/essay/essay__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Sự làm thử",
+    "meaningVi": "bài tiểu luận",
     "definitionEn": "a short piece of writing by a student as part of a course of study",
     "exampleEn": "I have to write an essay this weekend.",
     "exampleVi": "Cuối tuần này tôi phải viết một bài luận.",
@@ -18976,8 +19000,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/essay",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -18986,7 +19010,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪkˈsperɪmənt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/exp/exper/experiment__gb_6.mp3",
     "type": "n.",
-    "meaningVi": "Cuộc thí nghiệm",
+    "meaningVi": "thí nghiệm",
     "definitionEn": "a scientific test that is done in order to study what happens and to gain new knowledge",
     "exampleEn": "to do/perform/conduct an experiment",
     "exampleVi": "làm/thực hiện/tiến hành một thí nghiệm",
@@ -19008,8 +19032,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/th%C3%AD_nghi%E1%BB%87m",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -19018,7 +19042,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪkˈsplɔː(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/exp/explo/explore__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Thăm dò",
+    "meaningVi": "khám phá",
     "definitionEn": "to travel to or around an area or a country in order to learn about it",
     "exampleEn": "As soon as we arrived on the island we were eager to explore.",
     "exampleVi": "Ngay khi đặt chân đến đảo, chúng tôi háo hức khám phá.",
@@ -19040,8 +19064,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/kh%C3%A1m_ph%C3%A1",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -19050,7 +19074,7 @@ export const generatedVocabulary = [
     "ipa": "/flæɡ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fla/flag_/flag__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Cây irit",
+    "meaningVi": "cờ",
     "definitionEn": "a piece of cloth with a special coloured design on it that may be the symbol of a particular country or organization, may be used to give a signal or may have a particular meaning. A flag can be attached to a pole (= a long thin straight piece of wood or metal) or held in the hand.",
     "exampleEn": "the Italian flag",
     "exampleVi": "lá cờ Ý",
@@ -19071,8 +19095,8 @@ export const generatedVocabulary = [
       "flyers",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/flag",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -19113,7 +19137,7 @@ export const generatedVocabulary = [
     "ipa": "/ˌɪntrəˈdʌkʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/int/intro/introduction__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sự giới thiệu",
+    "meaningVi": "lời giới thiệu",
     "definitionEn": "the first part of a book or speech that gives a general idea of what is to follow",
     "exampleEn": "a book with an excellent introduction and notes",
     "exampleVi": "một cuốn sách có lời giới thiệu và ghi chú tuyệt vời",
@@ -19135,8 +19159,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/introduction",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -19305,7 +19329,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈpʌblɪʃ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pub/publi/publish__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Công bố",
+    "meaningVi": "xuất bản",
     "definitionEn": "to produce a book, magazine, CD-ROM, etc. and sell it to the public",
     "exampleEn": "to publish a book/novel/magazine/paper",
     "exampleVi": "xuất bản một cuốn sách/tiểu thuyết/tạp chí/tờ báo",
@@ -19327,8 +19351,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/publish",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -19499,7 +19523,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkredɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cre/credi/credit__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự cho vay",
+    "meaningVi": "tín dụng",
     "definitionEn": "an arrangement that you make, with a shop for example, to pay later for something you buy",
     "exampleEn": "to get credit",
     "exampleVi": "để có được tín dụng",
@@ -19522,8 +19546,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/t%C3%ADn_d%E1%BB%A5ng",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -19734,7 +19758,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɡʌvənmənt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/g/gov/gover/government__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Sự cai trị",
+    "meaningVi": "chính phủ",
     "definitionEn": "the group of people who are responsible for controlling a country or a state",
     "exampleEn": "to lead/form a government",
     "exampleVi": "lãnh đạo/thành lập chính phủ",
@@ -19756,8 +19780,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/government",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -19803,7 +19827,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈmænə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/man/manne/manner__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Cách",
+    "meaningVi": "cách cư xử",
     "definitionEn": "behaviour that is considered to be polite in a particular society or culture",
     "exampleEn": "to have good/bad manners",
     "exampleVi": "có cách cư xử tốt/xấu",
@@ -19825,8 +19849,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/manner",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -19867,7 +19891,7 @@ export const generatedVocabulary = [
     "ipa": "/steɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sta/state/state__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Trạng thái",
+    "meaningVi": "quốc gia",
     "definitionEn": "provided or controlled by the government of a country",
     "exampleEn": "the Baltic States",
     "exampleVi": "các nước vùng Baltic",
@@ -19889,9 +19913,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/state",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "athlete-flyers",
@@ -19931,7 +19956,7 @@ export const generatedVocabulary = [
     "ipa": "/biːt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bea/beat_/beat__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Đánh đập",
+    "meaningVi": "đánh bại",
     "definitionEn": "to defeat somebody in a game or competition",
     "exampleEn": "beat somebody at something He beat me at chess.",
     "exampleVi": "đánh bại ai đó ở việc gì đó Anh ấy đánh bại tôi ở môn cờ vua.",
@@ -19953,8 +19978,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/beat",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -19962,8 +19987,8 @@ export const generatedVocabulary = [
     "word": "camp",
     "ipa": "/kæmp/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cam/camp_/camp__gb_2.mp3",
-    "type": "v.",
-    "meaningVi": "Đóng trại",
+    "type": "n.",
+    "meaningVi": "trại",
     "definitionEn": "a place where people live temporarily in tents or temporary buildings",
     "exampleEn": "Let's return to camp.",
     "exampleVi": "Chúng ta hãy quay trở lại trại.",
@@ -19986,8 +20011,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/camp",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -19995,8 +20020,8 @@ export const generatedVocabulary = [
     "word": "cartoon",
     "ipa": "/kɑːˈtuːn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/car/carto/cartoon__gb_1.mp3",
-    "type": "v.",
-    "meaningVi": "Vẽ tranh đả kích",
+    "type": "n.",
+    "meaningVi": "tranh biếm hoạ",
     "definitionEn": "a humorous drawing in a newspaper or magazine, especially one about politics or events in the news",
     "exampleEn": "a political/satirical cartoon",
     "exampleVi": "một phim hoạt hình chính trị/châm biếm",
@@ -20019,17 +20044,19 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=96345198",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "cartoon",
+    "omitExample": true
   },
   {
     "id": "channel-flyers",
     "word": "channel",
     "ipa": "/ˈtʃænl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cha/chann/channel__gb_2.mp3",
-    "type": "v.",
-    "meaningVi": "Đào rãnh",
+    "type": "n.",
+    "meaningVi": "kênh",
     "definitionEn": "a television station",
     "exampleEn": "a television/TV channel",
     "exampleVi": "một kênh truyền hình/truyền hình",
@@ -20051,8 +20078,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/channel",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -20060,7 +20087,7 @@ export const generatedVocabulary = [
     "word": "chess",
     "ipa": "/t͡ʃɛs/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/chess-us.mp3",
-    "type": "v.",
+    "type": "n.",
     "meaningVi": "cờ vua",
     "definitionEn": "The word chess is used in English.",
     "exampleEn": "I learned the word chess today.",
@@ -20094,7 +20121,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈklæsɪkl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cla/class/classical__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Kinh điển",
+    "meaningVi": "cổ điển",
     "definitionEn": "relating to classical music",
     "exampleEn": "a classical composer/musician/pianist",
     "exampleVi": "một nhà soạn nhạc/nhạc sĩ/nghệ sĩ dương cầm cổ điển",
@@ -20117,8 +20144,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/classical",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -20126,8 +20153,8 @@ export const generatedVocabulary = [
     "word": "collect",
     "ipa": "/kəˈlekt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/col/colle/collect__gb_2.mp3",
-    "type": "adj.",
-    "meaningVi": "Tập hợp lại",
+    "type": "v.",
+    "meaningVi": "thu thập",
     "definitionEn": "to bring things together from different people or places",
     "exampleEn": "collect something to collect data/evidence/information",
     "exampleVi": "thu thập cái gì đó để thu thập dữ liệu/bằng chứng/thông tin",
@@ -20150,8 +20177,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/collect",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -20160,7 +20187,7 @@ export const generatedVocabulary = [
     "ipa": "/kəmˈpiːt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/com/compe/compete__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "đua tranh",
+    "meaningVi": "tranh tài",
     "definitionEn": "to take part in a contest or game",
     "exampleEn": "The games were an outstanding success, with almost 2 400 athletes competing.",
     "exampleVi": "Thế vận hội đã thành công rực rỡ với gần 2 400 vận động viên tranh tài.",
@@ -20182,8 +20209,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/compete",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -20192,7 +20219,7 @@ export const generatedVocabulary = [
     "ipa": "/kənˈtrəʊl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/x/xco/xcont/xcontrol__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Quyền hành",
+    "meaningVi": "kiểm soát",
     "definitionEn": "the power to make decisions about how a country, an area, an organization, etc. is run",
     "exampleEn": "control of somebody/something The party expects to gain control of the council in the next election.",
     "exampleVi": "kiểm soát ai/thứ gì đó Đảng hy vọng sẽ giành được quyền kiểm soát hội đồng trong cuộc bầu cử tiếp theo.",
@@ -20214,16 +20241,16 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "drum-flyers",
     "word": "drum",
     "ipa": "/drʌm/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dru/drum_/drum__gb_2.mp3",
-    "type": "adj.",
+    "type": "n.",
     "meaningVi": "Cái trống",
     "definitionEn": "a musical instrument made of a hollow round frame with plastic or skin stretched tightly across one or both ends. You play it by hitting it with sticks or with your hands.",
     "exampleEn": "to play the drum",
@@ -20256,8 +20283,8 @@ export const generatedVocabulary = [
     "word": "golf",
     "ipa": "/ɡɒlf/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/g/gol/golf_/golf__gb_2.mp3",
-    "type": "v.",
-    "meaningVi": "Chơi gôn",
+    "type": "n.",
+    "meaningVi": "môn đánh gôn",
     "definitionEn": "a game played over a large area of ground using sticks with a special shape to hit a small hard ball (a golf ball) into a series of 9 or 18 holes, using as few shots as possible",
     "exampleEn": "I play golf every weekend.",
     "exampleVi": "Tôi chơi gôn vào mỗi cuối tuần.",
@@ -20279,8 +20306,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/golf",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -20320,8 +20347,8 @@ export const generatedVocabulary = [
     "word": "instrument",
     "ipa": "/ˈɪnstrəmənt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/ins/instr/instrument__gb_3.mp3",
-    "type": "v.",
-    "meaningVi": "Cung cấp dụng cụ máy móc cho",
+    "type": "n.",
+    "meaningVi": "nhạc cụ",
     "definitionEn": "an object used for producing musical sounds, for example a piano or a drum",
     "exampleEn": "to play an instrument",
     "exampleVi": "chơi một nhạc cụ",
@@ -20344,16 +20371,17 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=96591664",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "instrument"
   },
   {
     "id": "invitation-flyers",
     "word": "invitation",
     "ipa": "/ˌɪnvɪˈteɪʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/inv/invit/invitation__gb_1.mp3",
-    "type": "v.",
+    "type": "n.",
     "meaningVi": "lời mời",
     "definitionEn": "a spoken or written request to somebody to do something or to go somewhere",
     "exampleEn": "to issue/extend an invitation",
@@ -20386,7 +20414,7 @@ export const generatedVocabulary = [
     "ipa": "/dʒæz/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/j/jaz/jazz_/jazz__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Nhạc ja",
+    "meaningVi": "nhạc jazz",
     "definitionEn": "a type of music with strong rhythms, in which the players often improvise (= make up the music as they are playing), originally created by African American musicians at the beginning of the 20th century",
     "exampleEn": "traditional/modern jazz",
     "exampleVi": "nhạc jazz truyền thống/hiện đại",
@@ -20408,9 +20436,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "musical-flyers",
@@ -20418,7 +20446,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈmjuːzɪkl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mus/music/musical__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Nhạc",
+    "meaningVi": "âm nhạc",
     "definitionEn": "connected with music; containing music",
     "exampleEn": "musical styles/tastes",
     "exampleVi": "phong cách/khẩu vị âm nhạc",
@@ -20440,8 +20468,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/musical",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -20483,7 +20511,7 @@ export const generatedVocabulary = [
     "ipa": "/pəˈfɔːm/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/per/perfo/perform__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Làm",
+    "meaningVi": "biểu diễn",
     "definitionEn": "to entertain an audience by playing a piece of music, acting in a play, etc.",
     "exampleEn": "to perform a song/dance/play",
     "exampleVi": "biểu diễn một bài hát/điệu nhảy/vở kịch",
@@ -20505,8 +20533,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/perform",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -20515,7 +20543,7 @@ export const generatedVocabulary = [
     "ipa": "/pɒp/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pop/pop__/pop__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Buổi hoà nhạc bình dân",
+    "meaningVi": "nhạc pop",
     "definitionEn": "connected with modern popular music",
     "exampleEn": "a pop song",
     "exampleVi": "một bài hát nhạc pop",
@@ -20538,9 +20566,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "professional-flyers",
@@ -20548,7 +20576,7 @@ export const generatedVocabulary = [
     "ipa": "/prəˈfeʃənl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pro/profe/professional__gb_3.mp3",
     "type": "adj.",
-    "meaningVi": "nghề",
+    "meaningVi": "chuyên nghiệp",
     "definitionEn": "doing something as a paid job rather than as a hobby",
     "exampleEn": "professional athletes/players",
     "exampleVi": "vận động viên/cầu thủ chuyên nghiệp",
@@ -20570,8 +20598,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/professional",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -20579,7 +20607,7 @@ export const generatedVocabulary = [
     "word": "puzzle",
     "ipa": "/ˈpʌzəl/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/puzzle-ca.mp3",
-    "type": "v.",
+    "type": "n.",
     "meaningVi": "câu đố; trò ghép hình",
     "definitionEn": "The word puzzle is used in English.",
     "exampleEn": "I learned the word puzzle today.",
@@ -20611,7 +20639,7 @@ export const generatedVocabulary = [
     "word": "quiz",
     "ipa": "/kwɪz/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/quiz-us.mp3",
-    "type": "v.",
+    "type": "n.",
     "meaningVi": "bài kiểm tra nhanh",
     "definitionEn": "The word quiz is used in English.",
     "exampleEn": "I learned the word quiz today.",
@@ -20740,7 +20768,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsɪŋɪŋ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sin/singi/singing__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Nghệ thuật của ca sĩ",
+    "meaningVi": "tiếng hát",
     "definitionEn": "the activity of making musical sounds with your voice",
     "exampleEn": "the beautiful singing of birds",
     "exampleVi": "tiếng hót tuyệt vời của loài chim",
@@ -20762,8 +20790,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/singing",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -20771,8 +20799,8 @@ export const generatedVocabulary = [
     "word": "ski",
     "ipa": "/skiː/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/ski/ski__/ski__gb_1.mp3",
-    "type": "adj.",
-    "meaningVi": "Xki",
+    "type": "v.",
+    "meaningVi": "trượt tuyết",
     "definitionEn": "connected with the sport of skiing",
     "exampleEn": "a ski resort",
     "exampleVi": "một khu nghỉ mát trượt tuyết",
@@ -20794,9 +20822,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/ski",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "skiing-flyers",
@@ -20804,7 +20833,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈskiːɪŋ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/ski/skiin/skiing__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Môn xki",
+    "meaningVi": "trượt tuyết",
     "definitionEn": "the sport or activity of moving over snow on skis",
     "exampleEn": "He also enjoys skiing and mountain biking.",
     "exampleVi": "Anh ấy cũng thích trượt tuyết và đi xe đạp leo núi.",
@@ -20826,9 +20855,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "soccer-flyers",
@@ -20868,8 +20897,8 @@ export const generatedVocabulary = [
     "word": "stage",
     "ipa": "/steɪdʒ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sta/stage/stage__gb_2.mp3",
-    "type": "v.",
-    "meaningVi": "Đưa lên sân khấu",
+    "type": "n.",
+    "meaningVi": "giai đoạn",
     "definitionEn": "a period or state that something/somebody passes through while developing or making progress",
     "exampleEn": "at… stage I can't make a decision at this stage.",
     "exampleVi": "ở… giai đoạn này tôi không thể đưa ra quyết định ở giai đoạn này.",
@@ -20891,8 +20920,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/stage",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -20900,8 +20929,8 @@ export const generatedVocabulary = [
     "word": "tent",
     "ipa": "/tent/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/ten/tent_/tent__gb_2.mp3",
-    "type": "v.",
-    "meaningVi": "Che lều",
+    "type": "n.",
+    "meaningVi": "lều",
     "definitionEn": "a shelter made of a large sheet of canvas, nylon, etc. that is supported by poles and ropes fixed to the ground, and is used especially for camping",
     "exampleEn": "to put up/take down a tent",
     "exampleVi": "dựng/hạ lều",
@@ -20923,8 +20952,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/tent",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -20932,7 +20961,7 @@ export const generatedVocabulary = [
     "word": "torch",
     "ipa": "/tɔːtʃ/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/torch-au.mp3",
-    "type": "v.",
+    "type": "n.",
     "meaningVi": "đèn pin",
     "definitionEn": "The word torch is used in English.",
     "exampleEn": "I learned the word torch today.",
@@ -20963,7 +20992,7 @@ export const generatedVocabulary = [
     "word": "tune",
     "ipa": "/tjuːn/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/tune-uk.mp3",
-    "type": "v.",
+    "type": "n.",
     "meaningVi": "giai điệu",
     "definitionEn": "The word tune is used in English.",
     "exampleEn": "I learned the word tune today.",
@@ -20995,8 +21024,8 @@ export const generatedVocabulary = [
     "word": "tyre",
     "ipa": "/ˈtaɪə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tyr/tyre_/tyre__gb_1.mp3",
-    "type": "v.",
-    "meaningVi": "Lắp cạp vành",
+    "type": "n.",
+    "meaningVi": "lốp xe",
     "definitionEn": "a thick rubber ring that fits around the edge of a wheel of a car, bicycle, etc.",
     "exampleEn": "a front/rear tyre",
     "exampleVi": "lốp trước/sau",
@@ -21019,8 +21048,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/tyre",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -21028,8 +21057,8 @@ export const generatedVocabulary = [
     "word": "violin",
     "ipa": "/ˌvɑe.ɘˈlɘn/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/violin-us.mp3",
-    "type": "v.",
-    "meaningVi": "đàn vi-ô-lông",
+    "type": "n.",
+    "meaningVi": "vĩ cầm",
     "definitionEn": "The word violin is used in English.",
     "exampleEn": "I learned the word violin today.",
     "exampleVi": "Hôm nay tôi đã học được từ violin.",
@@ -21051,8 +21080,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/v%C4%A9_c%E1%BA%A7m",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -21061,7 +21090,7 @@ export const generatedVocabulary = [
     "ipa": "/vɔɪs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/v/voi/voice/voice__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Tiếng",
+    "meaningVi": "giọng nói",
     "definitionEn": "the sound or sounds produced through the mouth by a person speaking or singing",
     "exampleEn": "I could hear voices in the next room.",
     "exampleVi": "Tôi có thể nghe thấy giọng nói ở phòng bên cạnh.",
@@ -21083,8 +21112,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/gi%E1%BB%8Dng_n%C3%B3i",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -21092,7 +21121,7 @@ export const generatedVocabulary = [
     "word": "volleyball",
     "ipa": "/ˈvɒlibɔ(ː)l/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/volleyball-us.mp3",
-    "type": "v.",
+    "type": "n.",
     "meaningVi": "bóng chuyền",
     "definitionEn": "The word volleyball is used in English.",
     "exampleEn": "I learned the word volleyball today.",
@@ -21124,7 +21153,7 @@ export const generatedVocabulary = [
     "word": "winner",
     "ipa": "/ˈwɪnə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/w/win/winne/winner__gb_1.mp3",
-    "type": "v.",
+    "type": "n.",
     "meaningVi": "người chiến thắng",
     "definitionEn": "a person, a team, an animal, etc. that wins something",
     "exampleEn": "The lucky winner gets an all-expenses-paid trip to Sydney.",
@@ -21220,8 +21249,8 @@ export const generatedVocabulary = [
     "word": "download",
     "ipa": "/ˈdaʊnləʊd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dow/downl/download__gb_2.mp3",
-    "type": "n.",
-    "meaningVi": "Nạp xuống",
+    "type": "v.",
+    "meaningVi": "tải xuống",
     "definitionEn": "data that is downloaded from another computer system",
     "exampleEn": "A staggering 99.8 % of digital music downloads are to mobile handsets.",
     "exampleVi": "Đáng kinh ngạc là 99,8% lượt tải nhạc kỹ thuật số đến từ thiết bị di động.",
@@ -21243,9 +21272,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/t%E1%BA%A3i_xu%E1%BB%91ng",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "mobile-flyers",
@@ -21253,7 +21283,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈməʊbaɪl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mob/mobil/mobile__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "chuyển động",
+    "meaningVi": "di động",
     "definitionEn": "connected with mobile phones, tablets, etc.",
     "exampleEn": "What's your mobile number?",
     "exampleVi": "Số điện thoại di động của bạn là gì?",
@@ -21275,8 +21305,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/mobile",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -21285,7 +21315,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈprɪntə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pri/print/printer__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Thợ in",
+    "meaningVi": "máy in",
     "definitionEn": "a machine for printing text on paper, especially one connected to a computer",
     "exampleEn": "a colour printer",
     "exampleVi": "một máy in màu",
@@ -21307,8 +21337,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/printer",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -21445,7 +21475,7 @@ export const generatedVocabulary = [
     "ipa": "/web/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/w/web/web__/web__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Vi dệt",
+    "meaningVi": "mạng",
     "definitionEn": "a system for finding information on the internet, in which documents are connected to other documents",
     "exampleEn": "to surf/browse/search the web",
     "exampleVi": "lướt/duyệt/tìm kiếm trên web",
@@ -21467,8 +21497,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/web",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -21477,7 +21507,7 @@ export const generatedVocabulary = [
     "ipa": "/ədˈventʃə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/adv/adven/adventure__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự phiêu lưu",
+    "meaningVi": "phiêu lưu",
     "definitionEn": "an unusual, exciting or dangerous experience, journey or series of events",
     "exampleEn": "her adventures travelling in Africa",
     "exampleVi": "cuộc phiêu lưu của cô ấy đi du lịch ở Châu Phi",
@@ -21500,8 +21530,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/phi%C3%AAu_l%C6%B0u",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -21576,7 +21606,7 @@ export const generatedVocabulary = [
     "ipa": "/brɪdʒ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bri/bridg/bridge__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Brit",
+    "meaningVi": "cầu",
     "definitionEn": "a structure that is built over a road, railway, river, etc. so that people, vehicles, etc. can cross from one side to the other",
     "exampleEn": "We crossed the bridge over the River Windrush.",
     "exampleVi": "Chúng tôi băng qua cây cầu bắc qua sông Windrush.",
@@ -21599,8 +21629,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/bridge",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -21609,7 +21639,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkɑːsl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cas/castl/castle__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Thành trì",
+    "meaningVi": "lâu đài",
     "definitionEn": "a large strong building with thick, high walls and towers, built in the past by kings or queens, or other important people, to defend themselves against attack",
     "exampleEn": "a medieval castle",
     "exampleVi": "một lâu đài thời trung cổ",
@@ -21632,8 +21662,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/castle",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -21642,7 +21672,7 @@ export const generatedVocabulary = [
     "ipa": "/kəʊtʃ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/coa/coach/coach__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Xe ngựa bốn bánh bốn ngựa",
+    "meaningVi": "huấn luyện viên",
     "definitionEn": "a person who trains a person or team in sport",
     "exampleEn": "the head/assistant coach",
     "exampleVi": "trưởng/trợ lý huấn luyện viên",
@@ -21665,8 +21695,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/coach",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -21708,7 +21738,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsaɪkl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cyc/cycle/cycle__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Quay vòng tròn theo chu kỳ",
+    "meaningVi": "đạp xe",
     "definitionEn": "a bicycle or motorcycle",
     "exampleEn": "He was riding his cycle home when he was hit by a lorry.",
     "exampleVi": "Anh ấy đang đạp xe về nhà thì bị một chiếc xe tải đâm.",
@@ -21731,9 +21761,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": "",
+    "omitDefinition": true
   },
   {
     "id": "factory-flyers",
@@ -21773,7 +21804,7 @@ export const generatedVocabulary = [
     "word": "metal",
     "ipa": "/ˈmetl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/met/metal/metal__gb_1.mp3",
-    "type": "adj.",
+    "type": "n.",
     "meaningVi": "Kim loại",
     "definitionEn": "a type of solid mineral substance that is usually hard and shiny and that heat and electricity can travel through, for example tin, iron and gold",
     "exampleEn": "a piece/sheet of metal",
@@ -21840,7 +21871,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈməʊtəsaɪkl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mot/motor/motorcycle__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Đi xe mô tô",
+    "meaningVi": "xe mô tô",
     "definitionEn": "a road vehicle with two wheels, driven by an engine, with one seat for the driver and often a seat for a passenger behind the driver",
     "exampleEn": "He never learned to ride a motorcycle or to drive a car.",
     "exampleVi": "Anh ấy chưa bao giờ học lái xe máy hay lái ô tô.",
@@ -21863,8 +21894,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/xe_m%C3%B4_t%C3%B4",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -21873,7 +21904,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈnetwɜːk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/n/net/netwo/network__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Lưới",
+    "meaningVi": "mạng lưới",
     "definitionEn": "a complicated system of roads, lines, tubes, nerves, etc. that are connected to each other and operate together",
     "exampleEn": "a rail/road/canal network",
     "exampleVi": "mạng lưới đường sắt/đường bộ/kênh",
@@ -21896,8 +21927,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/network",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -21972,7 +22003,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈplætfɔːm/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pla/platf/platform__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Nền",
+    "meaningVi": "sân ga",
     "definitionEn": "the raised flat area next to the track at a train station where you get on or off the train",
     "exampleEn": "(British English) What platform does it go from?",
     "exampleVi": "(Tiếng Anh Anh) Nó đến từ nền tảng nào?",
@@ -21995,9 +22026,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/platform",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true
   },
   {
     "id": "railway-flyers",
@@ -22038,7 +22070,7 @@ export const generatedVocabulary = [
     "ipa": "/rɪˈsepʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rec/recep/reception__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự nhận",
+    "meaningVi": "quầy lễ tân",
     "definitionEn": "the area inside the entrance of a hotel, an office building, etc. where guests or visitors go first when they arrive",
     "exampleEn": "Please report to reception on arrival.",
     "exampleVi": "Vui lòng báo cáo cho lễ tân khi đến nơi.",
@@ -22061,9 +22093,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=95981434",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "reception"
   },
   {
     "id": "speed-flyers",
@@ -22071,7 +22104,7 @@ export const generatedVocabulary = [
     "ipa": "/spiːd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/spe/speed/speed__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự mau lẹ",
+    "meaningVi": "tốc độ",
     "definitionEn": "the rate at which somebody/something moves or travels",
     "exampleEn": "at … speed at high/low/full/top speed",
     "exampleVi": "ở … tốc độ ở tốc độ cao/thấp/đầy đủ/tốc độ tối đa",
@@ -22094,8 +22127,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/speed",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -22137,7 +22170,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈtɔːrɪzəm/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tou/touri/tourism__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự du lịch",
+    "meaningVi": "du lịch",
     "definitionEn": "the business activity connected with providing accommodation, services and entertainment for people who are visiting a place for pleasure",
     "exampleEn": "The area is heavily dependent on tourism.",
     "exampleVi": "Khu vực này phụ thuộc rất nhiều vào du lịch.",
@@ -22160,8 +22193,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -22269,7 +22302,7 @@ export const generatedVocabulary = [
     "ipa": "/trʌk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tru/truck/truck__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự trao đổi",
+    "meaningVi": "xe tải",
     "definitionEn": "a large vehicle for carrying heavy loads by road",
     "exampleEn": "a truck driver",
     "exampleVi": "một tài xế xe tải",
@@ -22292,8 +22325,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/truck",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -22302,7 +22335,7 @@ export const generatedVocabulary = [
     "ipa": "/wiːl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/w/whe/wheel/wheel__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Bánh &",
+    "meaningVi": "bánh xe",
     "definitionEn": "one of the round objects under a car, bicycle, bus, etc. that turns when it moves",
     "exampleEn": "He braked suddenly, causing the front wheels to skid.",
     "exampleVi": "Anh ta phanh gấp khiến bánh trước bị trượt.",
@@ -22325,8 +22358,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/b%C3%A1nh_xe",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -22367,7 +22400,7 @@ export const generatedVocabulary = [
     "ipa": "/əˈplaɪ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/app/apply/apply__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "áp dụng",
+    "meaningVi": "nộp đơn",
     "definitionEn": "to make a formal request, usually in writing, for something such as a job, a loan, permission for something, a place at a university, etc.",
     "exampleEn": "You should apply in person/by letter.",
     "exampleVi": "Bạn nên nộp đơn trực tiếp/bằng thư.",
@@ -22389,8 +22422,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -22431,7 +22464,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkɒliːɡ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/col/colle/colleague__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Bạn đồng nghiệp",
+    "meaningVi": "đồng nghiệp",
     "definitionEn": "a person that you work with, especially in a profession or a business",
     "exampleEn": "work/senior/male colleagues",
     "exampleVi": "công việc/cấp cao/đồng nghiệp nam",
@@ -22453,8 +22486,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/%C4%91%E1%BB%93ng_nghi%E1%BB%87p",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -22462,8 +22495,8 @@ export const generatedVocabulary = [
     "word": "deal",
     "ipa": "/diːl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dea/deal_/deal__gb_1.mp3",
-    "type": "v.",
-    "meaningVi": "phân phát",
+    "type": "n.",
+    "meaningVi": "sự thoả thuận mua bán",
     "definitionEn": "an agreement, especially in business, on particular conditions for buying or doing something",
     "exampleEn": "Whose turn is it to deal?",
     "exampleVi": "Đến lượt ai giải quyết?",
@@ -22485,9 +22518,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/deal",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true
   },
   {
     "id": "department-flyers",
@@ -22495,7 +22529,7 @@ export const generatedVocabulary = [
     "ipa": "/dɪˈpɑːtmənt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dep/depar/department__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Cục",
+    "meaningVi": "bộ phận",
     "definitionEn": "a section of a large organization such as a government, business, university, etc.",
     "exampleEn": "department of something the Department of Health",
     "exampleVi": "bộ phận của cái gì đó Bộ Y tế",
@@ -22517,8 +22551,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/department",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -22527,7 +22561,7 @@ export const generatedVocabulary = [
     "ipa": "/dɪˈzaɪnə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/des/desig/designer__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Người phác hoạ",
+    "meaningVi": "người thiết kế",
     "definitionEn": "a person whose job is to decide how things such as clothes, furniture, tools, etc. will look or work by making drawings, plans or patterns",
     "exampleEn": "one of the country's top fashion designers",
     "exampleVi": "một trong những nhà thiết kế thời trang hàng đầu của đất nước",
@@ -22549,8 +22583,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/designer",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -22559,7 +22593,7 @@ export const generatedVocabulary = [
     "ipa": "/dɪˈvaɪs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dev/devic/device__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Phương sách",
+    "meaningVi": "thiết bị",
     "definitionEn": "an object or a piece of equipment that has been designed to do a particular job",
     "exampleEn": "a tracking/recording/listening device",
     "exampleVi": "một thiết bị theo dõi/ghi âm/nghe",
@@ -22581,8 +22615,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/device",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -22655,7 +22689,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪmˈplɔɪ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/emp/emplo/employ__gb_3.mp3",
     "type": "v.",
-    "meaningVi": "Dùng",
+    "meaningVi": "thuê",
     "definitionEn": "to give somebody a job to do for payment",
     "exampleEn": "employ somebody How many people does the company employ?",
     "exampleVi": "tuyển dụng ai đó Công ty tuyển dụng bao nhiêu người?",
@@ -22677,8 +22711,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/employ",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -22850,7 +22884,7 @@ export const generatedVocabulary = [
     "ipa": "/fəˈtɒɡrəfə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pho/photo/photographer__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Nhà nhiếp ảnh",
+    "meaningVi": "nhiếp ảnh gia",
     "definitionEn": "a person who takes photographs, especially as a job",
     "exampleEn": "a wedding/wildlife/fashion photographer",
     "exampleVi": "một nhiếp ảnh gia đám cưới/động vật hoang dã/thời trang",
@@ -22873,8 +22907,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/nhi%E1%BA%BFp_%E1%BA%A3nh_gia",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -22883,7 +22917,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈpaɪlət/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pil/pilot/pilot__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Hoa tiêu",
+    "meaningVi": "phi công",
     "definitionEn": "a person who operates the controls of an aircraft, especially as a job",
     "exampleEn": "an airline pilot",
     "exampleVi": "một phi công hàng không",
@@ -22906,8 +22940,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/pilot",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -23017,7 +23051,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsɜːvɪs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/ser/servi/service__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sự phục vụ",
+    "meaningVi": "dịch vụ",
     "definitionEn": "a system that provides something that the public needs, organized by the government or a private company",
     "exampleEn": "the ambulance/bus/postal service",
     "exampleVi": "xe cứu thương/xe buýt/dịch vụ bưu chính",
@@ -23039,9 +23073,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "frank-flyers",
@@ -23176,7 +23210,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈtreɪnɪŋ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tra/train/training__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự dạy dỗ",
+    "meaningVi": "sự đào tạo",
     "definitionEn": "the process of learning the skills that you need to do a job",
     "exampleEn": "staff training",
     "exampleVi": "đào tạo nhân viên",
@@ -23198,8 +23232,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/training",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -23652,7 +23686,7 @@ export const generatedVocabulary = [
     "ipa": "/peɪl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pal/pale_/pale__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "nhạt màu",
+    "meaningVi": "nhợt nhạt",
     "definitionEn": "having skin that is very light in colour; having skin that has less colour than usual because of illness, a strong emotion, etc.",
     "exampleEn": "a pale complexion",
     "exampleVi": "nước da nhợt nhạt",
@@ -23674,8 +23708,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/pale",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -23684,7 +23718,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈpɒsəbli/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pos/possi/possibly__gb_3.mp3",
     "type": "adv.",
-    "meaningVi": "Có lẽ",
+    "meaningVi": "có thể",
     "definitionEn": "used to say that something might exist, happen or be true, but you are not certain",
     "exampleEn": "It was possibly their worst performance ever.",
     "exampleVi": "Đó có thể là màn trình diễn tệ nhất từ trước đến nay của họ.",
@@ -23707,8 +23741,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/possibly",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -23750,7 +23784,7 @@ export const generatedVocabulary = [
     "ipa": "/əˌkɒməˈdeɪʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/acc/accom/accommodation__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sự điều tiết",
+    "meaningVi": "chỗ ở",
     "definitionEn": "a place to live, work or stay in",
     "exampleEn": "rented/temporary accommodation",
     "exampleVi": "thuê/chỗ ở tạm thời",
@@ -23772,8 +23806,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/ch%E1%BB%97_%E1%BB%9F",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -23782,7 +23816,7 @@ export const generatedVocabulary = [
     "ipa": "/əˈpɔɪntmənt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/app/appoi/appointment__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Được bổ nhiệm",
+    "meaningVi": "cuộc hẹn",
     "definitionEn": "a formal arrangement to meet or visit somebody at a particular time, especially for a reason connected with their work",
     "exampleEn": "I've got a dental appointment at 3 o'clock.",
     "exampleVi": "Chiều nay mình có cuộc hẹn với nha sĩ.",
@@ -23809,9 +23843,9 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/appointment",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "battery-ket",
@@ -24075,7 +24109,7 @@ export const generatedVocabulary = [
     "ipa": "/pəˈfɔːməns/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/per/perfo/performance__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sự làm",
+    "meaningVi": "buổi biểu diễn",
     "definitionEn": "the act of performing a play, concert or some other form of entertainment",
     "exampleEn": "The performance starts at seven.",
     "exampleVi": "Buổi biểu diễn bắt đầu lúc bảy giờ.",
@@ -24098,8 +24132,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -24204,7 +24238,7 @@ export const generatedVocabulary = [
     "ipa": "/beɪk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bak/bake_/bake__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Bỏ lò",
+    "meaningVi": "nướng",
     "definitionEn": "to cook food in an oven without extra fat or liquid; to be cooked in this way",
     "exampleEn": "bake (something) to bake bread/biscuits/cookies",
     "exampleVi": "nướng (thứ gì đó) để nướng bánh mì/bánh quy/bánh quy",
@@ -24226,8 +24260,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/n%C6%B0%E1%BB%9Bng",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -24300,7 +24334,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪnˈɡriːdiənt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/ing/ingre/ingredient__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Phần hợp thành",
+    "meaningVi": "thành phần",
     "definitionEn": "one of the things from which something is made, especially one of the foods that are used together to make a particular dish",
     "exampleEn": "Mix all the ingredients in a bowl.",
     "exampleVi": "Trộn tất cả các thành phần trong một cái bát.",
@@ -24322,8 +24356,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/ingredient",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -24460,7 +24494,7 @@ export const generatedVocabulary = [
     "ipa": "/slaɪs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sli/slice/slice__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Miếng mỏng",
+    "meaningVi": "lát mỏng",
     "definitionEn": "a thin flat piece of bread, meat, cheese, etc. that has been cut off a larger piece; a piece of cake that has been cut from a larger cake",
     "exampleEn": "Cut the meat into thin slices.",
     "exampleVi": "Cắt thịt thành lát mỏng.",
@@ -24482,8 +24516,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/slice",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -24556,7 +24590,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkɜːtn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cur/curta/curtain__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Màn cửa",
+    "meaningVi": "rèm",
     "definitionEn": "a piece of cloth that is hung to cover a window",
     "exampleEn": "to draw/pull/close the curtains (= to pull them across the window so they cover it)",
     "exampleVi": "kéo/kéo/đóng rèm (= kéo chúng qua cửa sổ để chúng che nó)",
@@ -24578,8 +24612,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/r%C3%A8m",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -24620,7 +24654,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɡærɪdʒ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/g/gar/garag/garage__gb_6.mp3",
     "type": "n.",
-    "meaningVi": "Ga ra",
+    "meaningVi": "nhà để xe",
     "definitionEn": "a building for keeping one or more cars or other vehicles in",
     "exampleEn": "a double garage (= one for two cars)",
     "exampleVi": "một nhà để xe đôi (= một cho hai chiếc xe)",
@@ -24642,8 +24676,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/nh%C3%A0_%C4%91%E1%BB%83_xe",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -24683,8 +24717,8 @@ export const generatedVocabulary = [
     "word": "sink",
     "ipa": "/sɪŋk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sin/sink_/sink__gb_2.mp3",
-    "type": "n.",
-    "meaningVi": "Thùng rửa bát",
+    "type": "v.",
+    "meaningVi": "chìm",
     "definitionEn": "to go down below the surface or towards the bottom of a liquid or soft substance",
     "exampleEn": "The ship sank to the bottom of the sea.",
     "exampleVi": "Con tàu chìm xuống đáy biển.",
@@ -24706,8 +24740,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/sink",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -24748,7 +24782,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈwaɪldlaɪf/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/wildlife-au.mp3",
     "type": "n.",
-    "meaningVi": "Những thú vật",
+    "meaningVi": "động vật hoang dã",
     "definitionEn": "animals and plants that live in nature",
     "exampleEn": "The park is full of wildlife.",
     "exampleVi": "Công viên đầy động vật hoang dã.",
@@ -24770,8 +24804,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -24812,7 +24846,7 @@ export const generatedVocabulary = [
     "ipa": "/eɪdʒd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/age/aged_/aged__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Làm cho già đi",
+    "meaningVi": "tuổi",
     "definitionEn": "of the age of",
     "exampleEn": "They have two children aged six and nine.",
     "exampleVi": "Họ có hai đứa con sáu và chín tuổi.",
@@ -24834,9 +24868,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "alright-ket",
@@ -25068,7 +25102,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkɒntækt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/x/xco/xcont/xcontact__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự chạm",
+    "meaningVi": "liên lạc",
     "definitionEn": "the act of communicating with somebody, especially regularly",
     "exampleEn": "contact with somebody I don't have much contact with my uncle.",
     "exampleVi": "liên lạc với ai đó Tôi không có nhiều liên lạc với chú tôi.",
@@ -25090,9 +25124,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "court-ket",
@@ -25100,7 +25134,7 @@ export const generatedVocabulary = [
     "ipa": "/kɔːt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cou/court/court__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sân nhà",
+    "meaningVi": "toà án",
     "definitionEn": "the place where legal trials take place and where crimes, etc. are judged",
     "exampleEn": "the civil/criminal courts",
     "exampleVi": "tòa án dân sự/hình sự",
@@ -25122,8 +25156,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/court",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -25580,7 +25614,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈleɪtɪst/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/lat/lates/latest__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Muộn nhất",
+    "meaningVi": "mới nhất",
     "definitionEn": "the most recent or newest",
     "exampleEn": "the latest craze/fashion/trend",
     "exampleVi": "Bạn đã nghe tin tức mới nhất chưa?",
@@ -25602,8 +25636,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -25612,7 +25646,7 @@ export const generatedVocabulary = [
     "ipa": "/leŋkθ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/len/lengt/length__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Bề dài",
+    "meaningVi": "độ dài",
     "definitionEn": "the size or measurement of something from one end to the other",
     "exampleEn": "Measure the length of the line from A to B.",
     "exampleVi": "Đo độ dài đoạn thẳng từ A đến B.",
@@ -25634,8 +25668,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/length",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -26092,7 +26126,7 @@ export const generatedVocabulary = [
     "ipa": "/rɪˈlæksɪŋ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rel/relax/relaxing__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Làm chùng",
+    "meaningVi": "thư giãn",
     "definitionEn": "helping you to rest and become less anxious",
     "exampleEn": "a relaxing evening with friends",
     "exampleVi": "Tôi nghe nhạc thư giãn trước khi đi ngủ.",
@@ -26114,9 +26148,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "scooter-ket",
@@ -26380,7 +26414,7 @@ export const generatedVocabulary = [
     "ipa": "/ˌʌpˈset/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/u/ups/upset/upset__gb_2.mp3",
     "type": "adj.",
-    "meaningVi": "Làm đổ",
+    "meaningVi": "khó chịu",
     "definitionEn": "unhappy or disappointed because of something unpleasant that has happened",
     "exampleEn": "I understand how upset you must be feeling.",
     "exampleVi": "Tôi hiểu bạn đang cảm thấy khó chịu như thế nào.",
@@ -26402,9 +26436,9 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "various-ket",
@@ -26540,8 +26574,8 @@ export const generatedVocabulary = [
     "word": "horror",
     "ipa": "/ˈhɒrə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/h/hor/horro/horror__gb_2.mp3",
-    "type": "adj.",
-    "meaningVi": "Sự khiếp",
+    "type": "n.",
+    "meaningVi": "sự ghê rợn",
     "definitionEn": "a feeling of great shock or fear",
     "exampleEn": "The thought of being left alone filled her with horror.",
     "exampleVi": "Ý nghĩ bị bỏ lại một mình khiến cô kinh hãi.",
@@ -26564,8 +26598,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/horror",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -26894,7 +26928,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈrʌɡbi/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rug/rugby/rugby__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Môn bóng bầu dục rugby fooball",
+    "meaningVi": "bóng bầu dục",
     "definitionEn": "a game played by two teams of 13 or 15 players, using an oval ball which may be kicked or carried. Teams try to put the ball over the other team’s line.",
     "exampleEn": "to play a game of rugby",
     "exampleVi": "chơi một trận bóng bầu dục",
@@ -26916,8 +26950,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/b%C3%B3ng_b%E1%BA%A7u_d%E1%BB%A5c",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -27118,7 +27152,7 @@ export const generatedVocabulary = [
     "ipa": "/stɑːf/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sta/staff/staff__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Gậy",
+    "meaningVi": "nhân viên",
     "definitionEn": "all the workers employed in an organization considered as a group",
     "exampleEn": "medical/nursing/teaching/coaching staff",
     "exampleVi": "nhân viên y tế/điều dưỡng/giảng dạy/huấn luyện",
@@ -27140,9 +27174,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=96597379",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "staff"
   },
   {
     "id": "ad-ket",
@@ -27150,7 +27185,7 @@ export const generatedVocabulary = [
     "ipa": "/æd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/ad_/ad__g/ad__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "(viết tắt của advertisement)",
+    "meaningVi": "quảng cáo",
     "definitionEn": "a notice, picture or film telling people about a product, job or service",
     "exampleEn": "The TV ads were first run last year.",
     "exampleVi": "Quảng cáo truyền hình được chạy lần đầu tiên vào năm ngoái.",
@@ -27172,9 +27207,10 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=96366512",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "advertisement"
   },
   {
     "id": "diploma-ket",
@@ -27310,7 +27346,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈpleznt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/ple/pleas/pleasant__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Vui vẻ",
+    "meaningVi": "dễ chịu",
     "definitionEn": "fun, attractive, or giving pleasure",
     "exampleEn": "a pleasant evening/atmosphere/walk",
     "exampleVi": "một buổi tối/không khí/đi dạo dễ chịu",
@@ -27332,8 +27368,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/pleasant",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -27373,8 +27409,8 @@ export const generatedVocabulary = [
     "word": "rent",
     "ipa": "/rent/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/ren/rent_/rent__gb_2.mp3",
-    "type": "v.",
-    "meaningVi": "Tô",
+    "type": "n.",
+    "meaningVi": "tiền thuê",
     "definitionEn": "an amount of money that you regularly pay so that you can use a house, room, etc.",
     "exampleEn": "I earn just about enough to pay the rent.",
     "exampleVi": "Tôi kiếm được chỉ vừa đủ để trả tiền thuê nhà.",
@@ -27396,8 +27432,8 @@ export const generatedVocabulary = [
       "ket",
       "secondary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/rent",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -27996,7 +28032,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈspeɪʃəs/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/spacious-us.mp3",
     "type": "adj.",
-    "meaningVi": "Rộng lớn",
+    "meaningVi": "rộng rãi",
     "definitionEn": "with a lot of space",
     "exampleEn": "The apartment is bright and spacious.",
     "exampleVi": "Căn hộ sáng sủa và rộng rãi.",
@@ -28014,8 +28050,8 @@ export const generatedVocabulary = [
     "levels": [
       "pet"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/spacious",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -28080,7 +28116,7 @@ export const generatedVocabulary = [
     "ipa": "/ʌnˈwaɪnd/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/unwind-au.mp3",
     "type": "v.",
-    "meaningVi": "Tháo ra",
+    "meaningVi": "thư giãn",
     "definitionEn": "to relax after work or stress",
     "exampleEn": "I unwind with a long walk.",
     "exampleVi": "Tôi thư giãn bằng một chuyến đi bộ dài.",
@@ -28098,9 +28134,9 @@ export const generatedVocabulary = [
     "levels": [
       "pet"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "workshop-pet",
@@ -28164,7 +28200,7 @@ export const generatedVocabulary = [
     "ipa": "/kjuːt/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/cute-us.mp3",
     "type": "adj.",
-    "meaningVi": "Lanh lợi",
+    "meaningVi": "dễ thương",
     "definitionEn": "small and pretty",
     "exampleEn": "What a cute puppy!",
     "exampleVi": "Thật là một chú chó con dễ thương!",
@@ -28185,8 +28221,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 1"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/d%E1%BB%85_th%C6%B0%C6%A1ng",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -28195,7 +28231,7 @@ export const generatedVocabulary = [
     "ipa": "/fɑːɹm/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/farm-us.mp3",
     "type": "n.",
-    "meaningVi": "Trại",
+    "meaningVi": "trang trại",
     "definitionEn": "land where people grow food and keep animals",
     "exampleEn": "My uncle lives on a farm.",
     "exampleVi": "Chú tôi sống ở một trang trại.",
@@ -28216,8 +28252,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/farm",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -28288,7 +28324,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈbɒrəʊ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bor/borro/borrow__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Vay",
+    "meaningVi": "mượn",
     "definitionEn": "to take something and give it back later",
     "exampleEn": "Can I borrow your book?",
     "exampleVi": "Tôi có thể mượn cuốn sách của bạn được không?",
@@ -28309,8 +28345,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 1"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/borrow",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -28319,7 +28355,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkɒmɪk/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/comic-us.mp3",
     "type": "n.",
-    "meaningVi": "Diễn viên kịch vui",
+    "meaningVi": "truyện tranh",
     "definitionEn": "a magazine that tells a story in pictures",
     "exampleEn": "My son loves comics.",
     "exampleVi": "Con trai tôi thích truyện tranh.",
@@ -28340,9 +28376,10 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 1"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=93744324",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "comic"
   },
   {
     "id": "cover-primary",
@@ -28350,7 +28387,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkʌvə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cov/cover/cover__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Vỏ",
+    "meaningVi": "bìa sách",
     "definitionEn": "the outside of a book",
     "exampleEn": "I love the cover of this book.",
     "exampleVi": "Tôi thích bìa của cuốn sách này.",
@@ -28371,8 +28408,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 1"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/cover",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -28474,7 +28511,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈhɪstri/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/h/his/histo/history__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Sử",
+    "meaningVi": "lịch sử",
     "definitionEn": "the study of the past",
     "exampleEn": "I love history.",
     "exampleVi": "Tôi yêu lịch sử.",
@@ -28495,8 +28532,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 1"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/history",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -28505,7 +28542,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈhəʊmwɜːk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/h/hom/homew/homework__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Bài làm ở nhà",
+    "meaningVi": "bài tập về nhà",
     "definitionEn": "school work you do at home",
     "exampleEn": "I do my homework after dinner.",
     "exampleVi": "Tôi làm bài tập về nhà sau bữa tối.",
@@ -28526,8 +28563,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/homework",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -28536,7 +28573,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɪntrestɪŋ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/int/inter/interesting__gb_6.mp3",
     "type": "adj.",
-    "meaningVi": "Làm quan tâm",
+    "meaningVi": "thú vị",
     "definitionEn": "making you want to know more",
     "exampleEn": "It's a really interesting book.",
     "exampleVi": "Đó là một cuốn sách thực sự thú vị.",
@@ -28557,8 +28594,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/interesting",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -28696,7 +28733,7 @@ export const generatedVocabulary = [
     "ipa": "/kəʊld/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/col/cold_/cold__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Sự lạnh nhạt",
+    "meaningVi": "cảm lạnh",
     "definitionEn": "a common illness with a runny nose and sore throat",
     "exampleEn": "I have a cold.",
     "exampleVi": "Tôi bị cảm lạnh.",
@@ -28717,9 +28754,9 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 2"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "doctor-primary",
@@ -28851,7 +28888,7 @@ export const generatedVocabulary = [
     "ipa": "/hɜːt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/h/hur/hurt_/hurt__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Làm bị thương",
+    "meaningVi": "đau",
     "definitionEn": "to feel pain",
     "exampleEn": "My knee hurts.",
     "exampleVi": "Đầu gối của tôi đau.",
@@ -28872,8 +28909,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/hurt",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -28882,7 +28919,7 @@ export const generatedVocabulary = [
     "ipa": "/kəʊt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/coa/coat_/coat__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Áo choàng ngoài",
+    "meaningVi": "áo khoác",
     "definitionEn": "a long piece of clothing you wear outside when it's cold",
     "exampleEn": "Put your coat on.",
     "exampleVi": "Mặc áo khoác vào.",
@@ -28903,8 +28940,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 2"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/%C3%A1o_kho%C3%A1c",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -28913,7 +28950,7 @@ export const generatedVocabulary = [
     "ipa": "/pænts/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pan/pants/pants__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Quần lót dài",
+    "meaningVi": "quần",
     "definitionEn": "clothing that covers each leg separately (American English)",
     "exampleEn": "I need new pants for work.",
     "exampleVi": "Tôi cần quần mới để đi làm.",
@@ -28934,8 +28971,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/qu%E1%BA%A7n",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -29285,7 +29322,7 @@ export const generatedVocabulary = [
     "ipa": "/tʃiːz/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/che/chees/cheese__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Phó mát",
+    "meaningVi": "phô mai",
     "definitionEn": "a food made from milk, often yellow or white",
     "exampleEn": "I love cheese sandwiches.",
     "exampleVi": "Tôi yêu bánh sandwich phô mai.",
@@ -29306,8 +29343,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 2"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/ph%C3%B4_mai",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -29347,7 +29384,7 @@ export const generatedVocabulary = [
     "ipa": "/kuːk/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/cook-uk.mp3",
     "type": "v.",
-    "meaningVi": "Nấu",
+    "meaningVi": "nấu ăn",
     "definitionEn": "to make food hot and ready to eat",
     "exampleEn": "My dad cooks on Sundays.",
     "exampleVi": "Bố tôi nấu ăn vào ngày chủ nhật.",
@@ -29368,8 +29405,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/cook",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -29378,7 +29415,7 @@ export const generatedVocabulary = [
     "ipa": "/dɪˈlɪʃəs/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/delicious-us.mp3",
     "type": "adj.",
-    "meaningVi": "Thơm tho",
+    "meaningVi": "ngon",
     "definitionEn": "very good to eat or drink",
     "exampleEn": "This cake is delicious!",
     "exampleVi": "Bánh này ngon quá!",
@@ -29399,8 +29436,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/ngon",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -29409,7 +29446,7 @@ export const generatedVocabulary = [
     "ipa": "/frɪdʒ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fri/fridg/fridge__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Tủ ướp lạnh của refrigerator",
+    "meaningVi": "tủ lạnh",
     "definitionEn": "a cold box where you keep food fresh",
     "exampleEn": "The milk is in the fridge.",
     "exampleVi": "Sữa ở trong tủ lạnh.",
@@ -29430,9 +29467,10 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=96221036",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "refrigerator"
   },
   {
     "id": "cycling-primary",
@@ -29471,7 +29509,7 @@ export const generatedVocabulary = [
     "ipa": "/fɑːst/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fas/fast_/fast__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Chắc chắn",
+    "meaningVi": "nhanh",
     "definitionEn": "moving quickly",
     "exampleEn": "She's a very fast runner.",
     "exampleVi": "Cô ấy là người chạy rất nhanh.",
@@ -29492,8 +29530,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 2"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/fast",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -29936,7 +29974,7 @@ export const generatedVocabulary = [
     "ipa": "/ɜːθ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/ear/earth/earth__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Đất",
+    "meaningVi": "trái đất",
     "definitionEn": "the planet we live on",
     "exampleEn": "The Earth goes around the sun.",
     "exampleVi": "Trái đất quay quanh mặt trời.",
@@ -29957,8 +29995,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 3"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/earth",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -29967,7 +30005,7 @@ export const generatedVocabulary = [
     "ipa": "/fiːld/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/field-au.mp3",
     "type": "n.",
-    "meaningVi": "Đồng ruộng",
+    "meaningVi": "cánh đồng",
     "definitionEn": "an area of land with grass or crops",
     "exampleEn": "The cows are in the field.",
     "exampleVi": "Những con bò đang ở trên cánh đồng.",
@@ -29988,8 +30026,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/field",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -30122,7 +30160,7 @@ export const generatedVocabulary = [
     "ipa": "/kɑːd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/car/card_/card__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Cạc",
+    "meaningVi": "thẻ",
     "definitionEn": "a plastic card you use to pay",
     "exampleEn": "I'll pay by card.",
     "exampleVi": "Tôi sẽ thanh toán bằng thẻ.",
@@ -30143,8 +30181,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 3"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/card",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -30153,7 +30191,7 @@ export const generatedVocabulary = [
     "ipa": "/kæʃ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cas/cash_/cash__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Tiền",
+    "meaningVi": "tiền mặt",
     "definitionEn": "money in coins and notes",
     "exampleEn": "Do you have any cash?",
     "exampleVi": "Bạn có tiền mặt không?",
@@ -30174,8 +30212,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 3"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/cash",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -30463,7 +30501,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈmembə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mem/membe/member__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Chân",
+    "meaningVi": "thành viên",
     "definitionEn": "a person, an animal or a plant that belongs to a particular group",
     "exampleEn": "member of something a member of the family/community",
     "exampleVi": "Cô ấy là thành viên của câu lạc bộ quần vợt.",
@@ -30484,8 +30522,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/member",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -30680,7 +30718,7 @@ export const generatedVocabulary = [
     "ipa": "/ʃɑːk/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/shark-us.mp3",
     "type": "n.",
-    "meaningVi": "Cá nhám",
+    "meaningVi": "cá mập",
     "definitionEn": "a large, dangerous sea fish with sharp teeth",
     "exampleEn": "Are there sharks here?",
     "exampleVi": "Ở đây có cá mập không?",
@@ -30701,8 +30739,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/shark",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -30773,7 +30811,7 @@ export const generatedVocabulary = [
     "ipa": "/blɒnd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/blo/blond/blonde__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Blond",
+    "meaningVi": "tóc vàng hoe",
     "definitionEn": "pale gold in colour",
     "exampleEn": "She had long blonde hair.",
     "exampleVi": "Cô ấy có mái tóc dài màu vàng.",
@@ -30795,9 +30833,10 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=95814469",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "blond"
   },
   {
     "id": "boot-primary",
@@ -30869,7 +30908,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈeksəsaɪz/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/exe/exerc/exercise__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự thi hành",
+    "meaningVi": "bài tập",
     "definitionEn": "physical or mental activity that you do to stay healthy or become stronger",
     "exampleEn": "Swimming is good exercise.",
     "exampleVi": "Bơi lội là bài tập tốt.",
@@ -30891,8 +30930,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/exercise",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -30925,7 +30964,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "fat-primary",
@@ -30933,7 +30973,7 @@ export const generatedVocabulary = [
     "ipa": "/fæt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fat/fat__/fat__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Được vỗ béo",
+    "meaningVi": "béo",
     "definitionEn": "having too much flesh on it and weighing too much",
     "exampleEn": "a big fat man/woman",
     "exampleVi": "mỡ cơ thể dư thừa",
@@ -30955,9 +30995,10 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/fat",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true
   },
   {
     "id": "fine-primary",
@@ -30965,7 +31006,7 @@ export const generatedVocabulary = [
     "ipa": "/faɪn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fin/fine_/fine__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Tốt",
+    "meaningVi": "ổn",
     "definitionEn": "in good health",
     "exampleEn": "‘How are you?’ ‘Fine, thanks.’",
     "exampleVi": "‘Bạn khỏe không?’ ‘Ổn, cảm ơn.’",
@@ -30987,8 +31028,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/%E1%BB%95n",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -31029,7 +31070,7 @@ export const generatedVocabulary = [
     "ipa": "/nɜːs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/n/nur/nurse/nurse__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Cá nhám",
+    "meaningVi": "y tá",
     "definitionEn": "a person whose job is to take care of sick or injured people, usually in a hospital",
     "exampleEn": "a registered nurse",
     "exampleVi": "một y tá đã đăng ký",
@@ -31051,8 +31092,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/nurse",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -31093,7 +31134,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈtaɪəd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tir/tired/tired__gb_3.mp3",
     "type": "adj.",
-    "meaningVi": "Mệt",
+    "meaningVi": "mệt mỏi",
     "definitionEn": "feeling that you would like to sleep or rest; needing rest",
     "exampleEn": "to be/look/feel tired",
     "exampleVi": "được/trông/cảm thấy mệt mỏi",
@@ -31115,8 +31156,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/tired",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -31188,7 +31229,7 @@ export const generatedVocabulary = [
     "ipa": "/fɪt/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/fit-us.mp3",
     "type": "v.",
-    "meaningVi": "Hợp",
+    "meaningVi": "vừa",
     "definitionEn": "to be the right size",
     "exampleEn": "These shoes don't fit.",
     "exampleVi": "Đôi giày này không vừa.",
@@ -31209,8 +31250,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 4"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/fit",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -31312,7 +31353,7 @@ export const generatedVocabulary = [
     "ipa": "/smɑːt/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/smart-us.mp3",
     "type": "adj.",
-    "meaningVi": "Mạnh",
+    "meaningVi": "thông minh",
     "definitionEn": "clean, neat and formal",
     "exampleEn": "You look very smart today.",
     "exampleVi": "Hôm nay trông bạn rất thông minh.",
@@ -31333,8 +31374,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 4"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/smart",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -31374,7 +31415,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈswetə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/swe/sweat/sweater__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Người ra nhiều mồ hôi",
+    "meaningVi": "áo len",
     "definitionEn": "a piece of clothing for the upper part of the body, made of wool or cotton, with long sleeves",
     "exampleEn": "She wore jeans and a sweater.",
     "exampleVi": "Cô mặc quần jean và áo len.",
@@ -31396,9 +31437,9 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "autumn-primary",
@@ -31472,7 +31513,7 @@ export const generatedVocabulary = [
     "ipa": "/laɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/lig/light/light__gb_2.mp3",
     "type": "adj.",
-    "meaningVi": "ánh sáng; nhẹ",
+    "meaningVi": "nhạt",
     "definitionEn": "pale in colour",
     "exampleEn": "He's got light blue eyes.",
     "exampleVi": "Anh ấy có đôi mắt xanh nhạt.",
@@ -31493,8 +31534,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/light",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -31565,7 +31606,7 @@ export const generatedVocabulary = [
     "ipa": "/dɪˈskraɪb/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/des/descr/describe__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Tả",
+    "meaningVi": "mô tả",
     "definitionEn": "to say what somebody/something is like",
     "exampleEn": "describe somebody/something The next section describes our findings in detail.",
     "exampleVi": "mô tả ai đó/cái gì đó Phần tiếp theo mô tả chi tiết những phát hiện của chúng tôi.",
@@ -31586,8 +31627,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/describe",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -31689,7 +31730,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪkˈspleɪn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/exp/expla/explain__gb_3.mp3",
     "type": "v.",
-    "meaningVi": "Giảng",
+    "meaningVi": "giải thích",
     "definitionEn": "to tell somebody about something in a way that makes it easy to understand",
     "exampleEn": "explain (something) He was trying to explain the difference between hip hop and rap.",
     "exampleVi": "Bạn có thể giải thích đáp án theo cách khác không?",
@@ -31715,8 +31756,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/explain",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/explain",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -31725,7 +31766,7 @@ export const generatedVocabulary = [
     "ipa": "/ɡes/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/g/gue/guess/guess__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự đoán",
+    "meaningVi": "phỏng đoán",
     "definitionEn": "an attempt to give an answer or an opinion when you cannot be certain if you are right",
     "exampleEn": "(British English) to have/make a guess",
     "exampleVi": "(tiếng Anh Anh) để có/đoán",
@@ -31746,8 +31787,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/guess",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -31849,7 +31890,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈlæŋɡwɪdʒ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/lan/langu/language__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Tiếng",
+    "meaningVi": "ngôn ngữ",
     "definitionEn": "the system of communication in speech and writing that is used by people of a particular country or area",
     "exampleEn": "the English language",
     "exampleVi": "ngôn ngữ tiếng Anh",
@@ -31870,8 +31911,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/language",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -31916,7 +31957,7 @@ export const generatedVocabulary = [
     "ipa": "/miːn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mea/mean_/mean__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Nghĩa là",
+    "meaningVi": "có nghĩa là",
     "definitionEn": "to have something as a meaning in the same or another language",
     "exampleEn": "mean something What does this sentence mean?",
     "exampleVi": "có ý gì đó Câu này có nghĩa là gì?",
@@ -31937,8 +31978,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/mean",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -32381,7 +32422,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈtʃaɪldhʊd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/chi/child/childhood__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Tuổi thơ ấu",
+    "meaningVi": "tuổi thơ",
     "definitionEn": "the time when you are a child",
     "exampleEn": "I had a happy childhood.",
     "exampleVi": "Tôi đã có một tuổi thơ hạnh phúc.",
@@ -32402,8 +32443,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 4"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/tu%E1%BB%95i_th%C6%A1",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -32435,7 +32476,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "date-primary",
@@ -32466,7 +32508,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true
   },
   {
     "id": "during-primary",
@@ -32474,7 +32517,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈdjʊərɪŋ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dur/durin/during__gb_2.mp3",
     "type": "prep.",
-    "meaningVi": "Trải qua",
+    "meaningVi": "trong thời gian",
     "definitionEn": "all through a period of time",
     "exampleEn": "during the 1990s",
     "exampleVi": "trong những năm 1990",
@@ -32495,8 +32538,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/during",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -32630,7 +32673,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈfraɪdi/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fri/frida/friday_1_gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Ngày thứ sáu",
+    "meaningVi": "thứ sáu",
     "definitionEn": "the day of the week after Thursday and before Saturday",
     "exampleEn": "It's Friday today, isn't it?",
     "exampleVi": "Hôm nay là thứ Sáu phải không?",
@@ -32651,8 +32694,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/th%E1%BB%A9_s%C3%A1u",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -32878,7 +32921,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈmʌndi/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mon/monda/monday__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Ngày thứ hai",
+    "meaningVi": "thứ hai",
     "definitionEn": "the day of the week after Sunday and before Tuesday, the first day of the working week",
     "exampleEn": "It's Monday today, isn't it?",
     "exampleVi": "Hôm nay là thứ Hai phải không?",
@@ -32899,8 +32942,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/th%E1%BB%A9_hai",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -33095,7 +33138,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈpɪəriəd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/per/perio/period__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Kỷ",
+    "meaningVi": "khoảng thời gian",
     "definitionEn": "a particular length of time",
     "exampleEn": "a long/an extended period",
     "exampleVi": "một khoảng thời gian dài/dài hạn",
@@ -33116,8 +33159,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -33157,7 +33200,7 @@ export const generatedVocabulary = [
     "ipa": "/rɪˈlæks/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rel/relax/relax__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Nới lỏng",
+    "meaningVi": "thư giãn",
     "definitionEn": "to rest while you are doing something that you enjoy, especially after work or effort",
     "exampleEn": "Just relax and enjoy the movie.",
     "exampleVi": "Tôi thư giãn với một cuốn sách.",
@@ -33178,8 +33221,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/th%C6%B0_gi%C3%A3n",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -33250,7 +33293,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsætədi/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sat/satur/saturday_1_gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Ngày thứ bảy",
+    "meaningVi": "thứ bảy",
     "definitionEn": "the day of the week after Friday and before Sunday",
     "exampleEn": "It's Saturday today, isn't it?",
     "exampleVi": "Hôm nay là thứ bảy phải không?",
@@ -33271,8 +33314,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/th%E1%BB%A9_b%E1%BA%A3y",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -33374,7 +33417,7 @@ export const generatedVocabulary = [
     "ipa": "/stɹɪkt/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/strict-us.mp3",
     "type": "adj.",
-    "meaningVi": "Chính xác",
+    "meaningVi": "nghiêm khắc",
     "definitionEn": "expecting people to obey rules",
     "exampleEn": "My parents were very strict.",
     "exampleVi": "Bố mẹ tôi rất nghiêm khắc.",
@@ -33395,8 +33438,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 4"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/strict",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -33405,7 +33448,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsʌndi/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sun/sunda/sunday_1_gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Ngày chủ nhật",
+    "meaningVi": "chủ nhật",
     "definitionEn": "the day of the week after Saturday and before Monday, thought of as either the first or the last day of the week",
     "exampleEn": "It's Sunday today, isn't it?",
     "exampleVi": "Hôm nay là chủ nhật phải không?",
@@ -33426,8 +33469,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/sunday",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -33436,7 +33479,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈθɜːzdi/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/thu/thurs/thursday_1_gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Ngày thứ năm",
+    "meaningVi": "thứ năm",
     "definitionEn": "the day of the week after Wednesday and before Friday",
     "exampleEn": "It's Thursday today, isn't it?",
     "exampleVi": "Hôm nay là thứ năm phải không?",
@@ -33457,8 +33500,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/th%E1%BB%A9_n%C4%83m",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -33498,7 +33541,7 @@ export const generatedVocabulary = [
     "ipa": "/təˈmɒrəʊ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tom/tomor/tomorrow__gb_1.mp3",
     "type": "adv.",
-    "meaningVi": "Mai",
+    "meaningVi": "ngày mai",
     "definitionEn": "on or during the day after today",
     "exampleEn": "I'm off now. See you tomorrow.",
     "exampleVi": "Nếu hôm nay bạn không điều chỉnh cuộc sống của mình đi đúng hướng, ngày mai bạn sẽ rất hối tiếc.",
@@ -33524,8 +33567,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/tomorrow",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/tomorrow",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -33565,7 +33608,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈtjuːzdi/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tue/tuesd/tuesday__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Ngày thứ ba",
+    "meaningVi": "thứ ba",
     "definitionEn": "the day of the week after Monday and before Wednesday",
     "exampleEn": "It's Tuesday today, isn't it?",
     "exampleVi": "Hôm nay là thứ Ba phải không?",
@@ -33586,8 +33629,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/th%E1%BB%A9_ba",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -33650,7 +33693,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "wednesday-primary",
@@ -33658,7 +33702,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈwenzdi/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/w/wed/wedne/wednesday_1_gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Ngày thứ tư",
+    "meaningVi": "thứ tư",
     "definitionEn": "the day of the week after Tuesday and before Thursday",
     "exampleEn": "It's Wednesday today, isn't it?",
     "exampleVi": "Hôm nay là thứ Tư phải không?",
@@ -33679,8 +33723,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/th%E1%BB%A9_t%C6%B0",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -33880,7 +33924,7 @@ export const generatedVocabulary = [
     "ipa": "/tʃɑːt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cha/chart/chart__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Bản đồ đi biển",
+    "meaningVi": "biểu đồ",
     "definitionEn": "a diagram, lists of figures, etc. that shows information",
     "exampleEn": "Some shares have lost two-thirds of their value since being issued (see chart).",
     "exampleVi": "Một số cổ phiếu đã mất 2/3 giá trị kể từ khi phát hành (xem biểu đồ).",
@@ -33901,8 +33945,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/chart",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -33973,7 +34017,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈdekəreɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dec/decor/decorate__gb_3.mp3",
     "type": "v.",
-    "meaningVi": "Trang hoàng",
+    "meaningVi": "trang trí",
     "definitionEn": "to make something look nice for a special event",
     "exampleEn": "Let's decorate the tree.",
     "exampleVi": "Hãy trang trí cây.",
@@ -33994,8 +34038,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 4"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/decorate",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -34376,7 +34420,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈfrendʃɪp/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fri/frien/friendship__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Số nhiều của friendship",
+    "meaningVi": "tình bạn",
     "definitionEn": "the relationship between friends",
     "exampleEn": "Our friendship is very important to me.",
     "exampleVi": "Tình bạn của chúng tôi rất quan trọng đối với tôi.",
@@ -34397,8 +34441,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 4"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/friendship",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -34593,7 +34637,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈrelətɪv/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rel/relat/relative__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Bà con thân thuộc",
+    "meaningVi": "người thân",
     "definitionEn": "a member of your family",
     "exampleEn": "All our relatives came to the wedding.",
     "exampleVi": "Tất cả người thân của chúng tôi đều đến dự đám cưới.",
@@ -34614,8 +34658,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 4"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/ng%C6%B0%E1%BB%9Di_th%C3%A2n",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -34811,7 +34855,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkæfeɪ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/caf/cafe_/cafe__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Xem café",
+    "meaningVi": "quán cà phê",
     "definitionEn": "a place where you can buy drinks and simple meals. Alcohol is not usually served in British or American cafes.",
     "exampleEn": "There are small shops and pavement cafes around every corner.",
     "exampleVi": "Có những cửa hàng nhỏ và quán cà phê vỉa hè ở khắp mọi nơi.",
@@ -34832,9 +34876,10 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=96597018",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "café"
   },
   {
     "id": "cooking-primary",
@@ -34935,7 +34980,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈdaɪət/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/die/diet_/diet__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Nghị viên",
+    "meaningVi": "chế độ ăn uống",
     "definitionEn": "the food and drink that you eat and drink regularly",
     "exampleEn": "to eat a healthy, balanced diet",
     "exampleVi": "ăn một chế độ ăn uống cân bằng, lành mạnh",
@@ -34956,8 +35001,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/diet",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -34989,7 +35034,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true
   },
   {
     "id": "dry-primary",
@@ -35028,7 +35074,7 @@ export const generatedVocabulary = [
     "ipa": "/ɡlɑːs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/g/gla/glass/glass__gb_5.mp3",
     "type": "n.",
-    "meaningVi": "Kính thuỷ tinh",
+    "meaningVi": "thuỷ tinh",
     "definitionEn": "a hard, usually clear, substance used, for example, for making windows and bottles",
     "exampleEn": "a sheet/pane of glass",
     "exampleVi": "một tấm/tấm kính",
@@ -35049,9 +35095,10 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=96393474",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "glass"
   },
   {
     "id": "hungry-primary",
@@ -35090,7 +35137,7 @@ export const generatedVocabulary = [
     "ipa": "/miːl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mea/meal_/meal__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Bột xay chưa mịn",
+    "meaningVi": "bữa ăn",
     "definitionEn": "an occasion when people eat food, especially breakfast, lunch or dinner",
     "exampleEn": "Try not to eat between meals.",
     "exampleVi": "Bữa sáng là bữa sáng, bữa trưa là bữa trưa và bữa tối hay bữa tối là bữa tối.",
@@ -35111,8 +35158,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/meal",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -35276,7 +35323,7 @@ export const generatedVocabulary = [
     "ipa": "/pleɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pla/plate/plate__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Bản",
+    "meaningVi": "đĩa",
     "definitionEn": "a flat, usually round, dish that you put food on",
     "exampleEn": "sandwiches on a plate",
     "exampleVi": "Đặt những chiếc đĩa lên bàn.",
@@ -35297,8 +35344,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/plate",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -35493,7 +35540,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈspaɪsi/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/spi/spicy/spicy__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Có bỏ gia vị",
+    "meaningVi": "cay",
     "definitionEn": "with a hot, strong taste",
     "exampleEn": "I love spicy Mexican food.",
     "exampleVi": "Tôi thích đồ ăn cay của Mexico.",
@@ -35514,8 +35561,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 4"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/cay",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -35586,7 +35633,7 @@ export const generatedVocabulary = [
     "ipa": "/tiː/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tea/tea__/tea__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Cây chè",
+    "meaningVi": "trà",
     "definitionEn": "the dried leaves (called tea leaves) of the tea bush",
     "exampleEn": "a packet of tea",
     "exampleVi": "một gói trà",
@@ -35607,8 +35654,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/tea",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -35865,7 +35912,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkʌm.fə.tə.bəl/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/comfortable-us.mp3",
     "type": "adj.",
-    "meaningVi": "Tiện lợi",
+    "meaningVi": "thoải mái",
     "definitionEn": "making you feel relaxed",
     "exampleEn": "Our sofa is very comfortable.",
     "exampleVi": "Ghế sofa của chúng tôi rất thoải mái.",
@@ -35886,8 +35933,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 4"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/comfortable",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -36020,7 +36067,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈlæptɒp/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/lap/lapto/laptop__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Máy tính laptop",
+    "meaningVi": "máy tính xách tay",
     "definitionEn": "a small computer that can work with a battery and be easily carried",
     "exampleEn": "I opened my laptop and started typing.",
     "exampleVi": "Tôi mở máy tính xách tay của mình và bắt đầu gõ.",
@@ -36041,8 +36088,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/laptop",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -36051,7 +36098,7 @@ export const generatedVocabulary = [
     "ipa": "/lɪft/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/lif/lift_/lift__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sự nâng lên",
+    "meaningVi": "thang máy",
     "definitionEn": "a machine that carries people or goods up and down to different levels in a building or a mine",
     "exampleEn": "It's on the sixth floor—let's take the lift.",
     "exampleVi": "Nó ở trên tầng sáu—hãy đi thang máy.",
@@ -36072,8 +36119,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/lift",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -36185,7 +36232,7 @@ export const generatedVocabulary = [
     "ipa": "/siːt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sea/seat_/seat__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Ghế",
+    "meaningVi": "chỗ ngồi",
     "definitionEn": "a place where you can sit, for example a chair",
     "exampleEn": "She sat back in her seat.",
     "exampleVi": "Cô ngồi lại vào chỗ ngồi của mình.",
@@ -36206,8 +36253,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/seat",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -36216,7 +36263,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈʃaʊə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sho/showe/shower__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Người chỉ",
+    "meaningVi": "vòi hoa sen",
     "definitionEn": "a piece of equipment producing a flow of water that you stand under to wash yourself; the small room or part of a room that contains a shower",
     "exampleEn": "in the shower He's in the shower.",
     "exampleVi": "đang tắm Anh ấy đang tắm.",
@@ -36237,9 +36284,11 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=96336766",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "shower",
+    "omitExample": true
   },
   {
     "id": "stair-primary",
@@ -36394,7 +36443,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "city-primary",
@@ -36759,7 +36809,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsʌmə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sum/summe/summer__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Cái rầm summer-tree",
+    "meaningVi": "mùa hè",
     "definitionEn": "the warmest season of the year, coming between spring and autumn",
     "exampleEn": "in the summer We're going away in the summer.",
     "exampleVi": "cái nóng của mùa hè",
@@ -36781,8 +36831,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/summer",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -36791,7 +36841,7 @@ export const generatedVocabulary = [
     "ipa": "/taʊn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tow/town_/town__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Thành phố",
+    "meaningVi": "thị trấn",
     "definitionEn": "a place with many houses, shops, etc. where people live and work. It is larger than a village but smaller than a city.",
     "exampleEn": "The nearest town is ten miles away.",
     "exampleVi": "Thị trấn gần nhất cách đó mười dặm.",
@@ -36813,8 +36863,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -37236,7 +37286,7 @@ export const generatedVocabulary = [
     "ipa": "/ɔːl ˈraɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/all/all_r/all_right_1_gb_2.mp3",
     "type": "adj.",
-    "meaningVi": "Xem được",
+    "meaningVi": "được",
     "definitionEn": "acceptable; in an acceptable manner",
     "exampleEn": "Is the coffee all right?",
     "exampleVi": "Cà phê ổn chứ?",
@@ -37257,8 +37307,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/%C4%91%C6%B0%E1%BB%A3c",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -37329,7 +37379,7 @@ export const generatedVocabulary = [
     "ipa": "/əˈmeɪzɪŋ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/ama/amazi/amazing__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Làm kinh ngạc",
+    "meaningVi": "tuyệt vời",
     "definitionEn": "very surprising, especially in a way that you like or admire",
     "exampleEn": "an amazing feat/story/experience",
     "exampleVi": "một kỳ tích/câu chuyện/trải nghiệm tuyệt vời",
@@ -37350,9 +37400,10 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=95870676",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "amazing"
   },
   {
     "id": "any-primary",
@@ -37484,7 +37535,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈeəriə/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/are/area_/area__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Diện tích",
+    "meaningVi": "khu vực",
     "definitionEn": "part of a place, town, etc., or a region of a country or the world",
     "exampleEn": "to improve access to services in rural areas",
     "exampleVi": "cải thiện khả năng tiếp cận dịch vụ ở khu vực nông thôn",
@@ -37505,8 +37556,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/area",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -37794,7 +37845,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈbetə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bet/bette/better__gb_2.mp3",
     "type": "adj.",
-    "meaningVi": "cấp so sánh của good",
+    "meaningVi": "tốt hơn",
     "definitionEn": "of a higher standard or less poor quality; not as bad as something else",
     "exampleEn": "We're hoping for better weather tomorrow.",
     "exampleVi": "Chúng tôi hy vọng thời tiết tốt hơn vào ngày mai.",
@@ -37815,8 +37866,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/better",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -37918,7 +37969,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈbrɪliənt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bri/brill/brilliant__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Sáng rực đến lóa mắt",
+    "meaningVi": "tài giỏi",
     "definitionEn": "extremely clever or impressive",
     "exampleEn": "What a brilliant idea!",
     "exampleVi": "Thật là một ý tưởng tuyệt vời!",
@@ -37939,9 +37990,10 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/brilliant",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true
   },
   {
     "id": "bring-primary",
@@ -37949,7 +38001,7 @@ export const generatedVocabulary = [
     "ipa": "/brɪŋ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bri/bring/bring__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Cầm lại",
+    "meaningVi": "mang theo",
     "definitionEn": "to come to a place with somebody/something",
     "exampleEn": "bring somebody/something (with you) Don't forget to bring your books with you.",
     "exampleVi": "mang theo ai đó/cái gì đó (với bạn) Đừng quên mang theo sách của bạn.",
@@ -37970,9 +38022,9 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "build-primary",
@@ -37980,7 +38032,7 @@ export const generatedVocabulary = [
     "ipa": "/bɪld/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bui/build/build__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Xây",
+    "meaningVi": "xây dựng",
     "definitionEn": "to make something, especially a building, by putting parts together",
     "exampleEn": "build (something) They have permission to build 200 new homes.",
     "exampleVi": "xây dựng (cái gì đó) Họ được phép xây dựng 200 ngôi nhà mới.",
@@ -38001,8 +38053,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/build",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -38042,7 +38094,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkænɒt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/can/canno/cannot__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Xem không thể",
+    "meaningVi": "không thể",
     "definitionEn": "the negative of can; can not",
     "exampleEn": "I cannot believe the price of the tickets!",
     "exampleVi": "Tôi không thể tin được giá vé!",
@@ -38063,17 +38115,17 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "capital-primary",
     "word": "capital",
     "ipa": "/ˈkæpɪtl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cap/capit/capital__gb_1.mp3",
-    "type": "adj.",
-    "meaningVi": "Quan hệ đến sinh mạng",
+    "type": "n.",
+    "meaningVi": "chữ viết hoa",
     "definitionEn": "having the form and size used at the beginning of a sentence or a name",
     "exampleEn": "English is written with a capital ‘E’.",
     "exampleVi": "Tiếng Anh được viết bằng chữ 'E' viết hoa.",
@@ -38094,8 +38146,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/capital",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -38202,7 +38254,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsentʃəri/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cen/centu/century__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Trăm năm",
+    "meaningVi": "thế kỷ",
     "definitionEn": "a period of 100 years",
     "exampleEn": "A century ago, Valparaiso was the country's main port.",
     "exampleVi": "Đó là thế kỷ chuyên nghiệp thứ mười của anh ấy.",
@@ -38223,8 +38275,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/century",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -38233,7 +38285,7 @@ export const generatedVocabulary = [
     "ipa": "/tʃek/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/che/check/check__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Cản",
+    "meaningVi": "kiểm tra",
     "definitionEn": "an act of making sure that something is safe, correct or in good condition by examining it",
     "exampleEn": "check something She gave me the minutes of the meeting to read and check.",
     "exampleVi": "kiểm tra cái gì đó Cô ấy đưa cho tôi biên bản cuộc họp để đọc và kiểm tra.",
@@ -38254,9 +38306,10 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/check",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "common-primary",
@@ -38295,7 +38348,7 @@ export const generatedVocabulary = [
     "ipa": "/kʊd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cou/could/could__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Đóng hộp",
+    "meaningVi": "có thể",
     "definitionEn": "used as the past tense of ‘can’",
     "exampleEn": "She said that she couldn't come.",
     "exampleVi": "Cô ấy nói rằng cô ấy không thể đến được.",
@@ -38316,8 +38369,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/could",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -38362,7 +38415,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkʌltʃə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cul/cultu/culture__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sự mở mang",
+    "meaningVi": "văn hóa",
     "definitionEn": "the customs and beliefs, art, way of life and social organization of a particular country or group",
     "exampleEn": "African/American/European/Islamic culture",
     "exampleVi": "Văn hóa Châu Phi/Mỹ/Châu Âu/Hồi giáo",
@@ -38388,8 +38441,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/culture",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -38421,7 +38474,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "dangerous-primary",
@@ -38522,7 +38576,7 @@ export const generatedVocabulary = [
     "ipa": "/dɪˈsaɪd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dec/decid/decide__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Giải quyết",
+    "meaningVi": "quyết định",
     "definitionEn": "to think carefully about the different possibilities that are available and choose one of them",
     "exampleEn": "It's up to you to decide.",
     "exampleVi": "Chúng mình quyết định đi bằng tàu hỏa.",
@@ -38548,8 +38602,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/decide",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/decide",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -38681,8 +38735,8 @@ export const generatedVocabulary = [
     "word": "drop",
     "ipa": "/drɒp/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/dro/drop_/drop__gb_2.mp3",
-    "type": "v.",
-    "meaningVi": "Chảy nhỏ giọt",
+    "type": "n.",
+    "meaningVi": "giọt",
     "definitionEn": "a very small amount of liquid that forms a round shape",
     "exampleEn": "The first drops of rain fell.",
     "exampleVi": "Những giọt mưa đầu tiên rơi xuống.",
@@ -38703,8 +38757,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/drop",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -38837,7 +38891,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪˈvent/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/eve/event/event__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự việc",
+    "meaningVi": "sự kiện",
     "definitionEn": "a thing that happens, especially something important",
     "exampleEn": "recent/current/world events",
     "exampleVi": "sự kiện gần đây/hiện tại/thế giới",
@@ -38858,8 +38912,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/event",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -38899,7 +38953,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪkˈsaɪtɪŋ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/exc/excit/exciting__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Kích thích",
+    "meaningVi": "lý thú",
     "definitionEn": "causing great interest or excitement",
     "exampleEn": "This is an exciting opportunity for me.",
     "exampleVi": "Đây là một cơ hội thú vị đối với tôi.",
@@ -38920,9 +38974,10 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=93692951",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "exciting"
   },
   {
     "id": "extra-primary",
@@ -38961,7 +39016,7 @@ export const generatedVocabulary = [
     "ipa": "/fækt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fac/fact_/fact__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Việc",
+    "meaningVi": "sự thật",
     "definitionEn": "a thing that is known to be true, especially when it can be proved",
     "exampleEn": "fact about something First, some basic facts about healthy eating.",
     "exampleVi": "sự thật về điều gì đó Đầu tiên, một số sự thật cơ bản về việc ăn uống lành mạnh.",
@@ -38982,8 +39037,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/fact",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -39202,7 +39257,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "fire-primary",
@@ -39241,7 +39297,7 @@ export const generatedVocabulary = [
     "ipa": "/fɪks/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fix/fix__/fix__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Đóng",
+    "meaningVi": "sửa chữa",
     "definitionEn": "to repair or correct something",
     "exampleEn": "The car won't start—can you fix it?",
     "exampleVi": "Xe không khởi động được - bạn có thể sửa được không?",
@@ -39262,8 +39318,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/fix",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -39334,7 +39390,7 @@ export const generatedVocabulary = [
     "ipa": "/friː/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fre/free_/free__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Tự do",
+    "meaningVi": "rảnh",
     "definitionEn": "without particular plans or arrangements; not busy",
     "exampleEn": "Are you free on Saturday? We're having a barbecue.",
     "exampleVi": "Bạn có rảnh vào thứ bảy không? Chúng tôi đang ăn thịt nướng.",
@@ -39355,8 +39411,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/free",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -39459,7 +39515,7 @@ export const generatedVocabulary = [
     "ipa": "/ɡrəʊ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/g/gro/grow_/grow__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Mọc",
+    "meaningVi": "phát triển",
     "definitionEn": "to increase in size, number, strength or quality",
     "exampleEn": "The sector is growing at a phenomenal rate.",
     "exampleVi": "Lĩnh vực này đang phát triển với tốc độ đáng kinh ngạc.",
@@ -39480,8 +39536,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/grow",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -39521,7 +39577,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈhæpən/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/h/hap/happe/happen__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Xảy đến",
+    "meaningVi": "xảy ra",
     "definitionEn": "to take place, especially without being planned",
     "exampleEn": "You'll never guess what's happened!",
     "exampleVi": "Điều gì đã xảy ra trong tin tức ngày hôm nay?",
@@ -39542,8 +39598,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/happen",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -39614,7 +39670,7 @@ export const generatedVocabulary = [
     "ipa": "/haɪd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/h/hid/hide_/hide__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Lột da",
+    "meaningVi": "giấu",
     "definitionEn": "to put or keep somebody/something in a place where they/it cannot be seen or found",
     "exampleEn": "hide somebody/something + adv./prep. He hid the letter in a drawer.",
     "exampleVi": "giấu ai đó/thứ gì đó + adv./prep. Anh ta giấu lá thư trong ngăn kéo.",
@@ -39635,8 +39691,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/gi%E1%BA%A5u",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -39676,7 +39732,7 @@ export const generatedVocabulary = [
     "ipa": "/haʊˈevə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/h/how/howev/however__gb_2.mp3",
     "type": "adv.",
-    "meaningVi": "Dù đến đâu",
+    "meaningVi": "tuy nhiên",
     "definitionEn": "used to introduce a statement that contrasts with something that has just been said",
     "exampleEn": "He was feeling bad. He went to work, however, and tried to concentrate.",
     "exampleVi": "Anh ấy đang cảm thấy tồi tệ. Tuy nhiên, anh ấy đã đi làm và cố gắng tập trung.",
@@ -39697,8 +39753,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/tuy_nhi%C3%AAn",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -39805,7 +39861,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪmˈpruːv/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/imp/impro/improve__gb_3.mp3",
     "type": "v.",
-    "meaningVi": "Cải tiến",
+    "meaningVi": "cải thiện",
     "definitionEn": "to become better than before; to make something/somebody better than before",
     "exampleEn": "Overall the situation has improved dramatically.",
     "exampleVi": "Đọc sách mỗi ngày có thể cải thiện tiếng Anh của bạn.",
@@ -39831,8 +39887,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/improve",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/improve",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -39872,7 +39928,7 @@ export const generatedVocabulary = [
     "ipa": "/ˌɪnfəˈmeɪʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/inf/infor/information__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sự cung cấp tin tức",
+    "meaningVi": "thông tin",
     "definitionEn": "facts or details about somebody/something",
     "exampleEn": "a piece of information",
     "exampleVi": "một thông tin",
@@ -39893,9 +39949,9 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "inside-primary",
@@ -39996,7 +40052,7 @@ export const generatedVocabulary = [
     "ipa": "/dʒɔɪn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/j/joi/join_/join__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Nối lại",
+    "meaningVi": "tham gia",
     "definitionEn": "to fix or connect two or more things together",
     "exampleEn": "join A to/onto B Join one section of pipe to the next.",
     "exampleVi": "Tôi đã tham gia một phòng tập thể dục vào tháng trước.",
@@ -40017,8 +40073,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/join",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -40213,7 +40269,7 @@ export const generatedVocabulary = [
     "ipa": "/lɑːdʒ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/lar/large/large__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Rộng",
+    "meaningVi": "lớn",
     "definitionEn": "big in size or quantity",
     "exampleEn": "a large group/city/area/crowd/family",
     "exampleVi": "một nhóm lớn/thành phố/khu vực/đám đông/gia đình",
@@ -40234,8 +40290,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/large",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -40331,7 +40387,9 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true,
+    "omitDefinition": true
   },
   {
     "id": "list-primary",
@@ -40339,7 +40397,7 @@ export const generatedVocabulary = [
     "ipa": "/lɪst/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/lis/list_/list__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Trạng thái nghiêng",
+    "meaningVi": "danh sách",
     "definitionEn": "a series of names, items, figures, etc., especially when they are written or printed",
     "exampleEn": "The guest list includes numerous celebrities.",
     "exampleVi": "Danh sách khách mời bao gồm nhiều người nổi tiếng.",
@@ -40360,8 +40418,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/list",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -40486,7 +40544,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true
   },
   {
     "id": "maybe-primary",
@@ -40556,7 +40615,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈmiːtə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/met/metre/metre__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Vận luật",
+    "meaningVi": "mét",
     "definitionEn": "a unit for measuring length; a hundred centimetres",
     "exampleEn": "a 50-metre swimming pool",
     "exampleVi": "một bể bơi dài 50 mét",
@@ -40577,8 +40636,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/metre",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -40765,7 +40824,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "much-primary",
@@ -40835,7 +40895,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈnɔːti/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/naughty-us-cot-caught%20merger.mp3",
     "type": "adj.",
-    "meaningVi": "Hư",
+    "meaningVi": "nghịch ngợm",
     "definitionEn": "behaving badly (for children)",
     "exampleEn": "I was a naughty boy.",
     "exampleVi": "Tôi vốn là một cậu bé nghịch ngợm.",
@@ -40857,8 +40917,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/naughty",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -40890,7 +40950,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "negative-primary",
@@ -40929,7 +40990,7 @@ export const generatedVocabulary = [
     "ipa": "/njuːz/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/n/new/news_/news__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Tin",
+    "meaningVi": "tin tức",
     "definitionEn": "new information about something that has happened recently",
     "exampleEn": "What's the latest news?",
     "exampleVi": "Tin tức mới nhất là gì?",
@@ -40950,8 +41011,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/news",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -41084,7 +41145,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈnʌθɪŋ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/n/not/nothi/nothing__gb_1.mp3",
     "type": "pron.",
-    "meaningVi": "Sự không có",
+    "meaningVi": "không có gì",
     "definitionEn": "not anything; no single thing",
     "exampleEn": "There was nothing in her bag.",
     "exampleVi": "Trong túi của cô không có gì cả.",
@@ -41105,8 +41166,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/kh%C3%B4ng_c%C3%B3_g%C3%AC",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -41332,7 +41393,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈəʊvə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/o/ove/over_/over__gb_1.mp3",
     "type": "adv.",
-    "meaningVi": "Nghiêng",
+    "meaningVi": "qua",
     "definitionEn": "across a street, an open space, etc.",
     "exampleEn": "I stopped and crossed over.",
     "exampleVi": "Tôi dừng lại và vượt qua.",
@@ -41353,8 +41414,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/over",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -41487,7 +41548,7 @@ export const generatedVocabulary = [
     "ipa": "/freɪz/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/phr/phras/phrase__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Câu nói",
+    "meaningVi": "cụm từ",
     "definitionEn": "a group of words that have a particular meaning when used together",
     "exampleEn": "a memorable/catchy phrase",
     "exampleVi": "một cụm từ đáng nhớ/hấp dẫn",
@@ -41508,8 +41569,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/phrase",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -41549,7 +41610,7 @@ export const generatedVocabulary = [
     "ipa": "/plæn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pla/plan_/plan__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sơ đồ",
+    "meaningVi": "kế hoạch",
     "definitionEn": "something that you intend to do or achieve",
     "exampleEn": "plan for something Do you have any plans for the summer?",
     "exampleVi": "lên kế hoạch cho việc gì đó Bạn có kế hoạch gì cho mùa hè không?",
@@ -41570,8 +41631,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/plan",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -41611,7 +41672,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈpɒzətɪv/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pos/posit/positive__gb_3.mp3",
     "type": "adj.",
-    "meaningVi": "Xác thực",
+    "meaningVi": "tích cực",
     "definitionEn": "good or useful",
     "exampleEn": "The tests have so far yielded positive results.",
     "exampleVi": "Các thử nghiệm cho đến nay đã mang lại kết quả tích cực.",
@@ -41632,8 +41693,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/positive",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -41678,7 +41739,7 @@ export const generatedVocabulary = [
     "ipa": "/pəʊst/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pos/post_/post__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Cột trụ",
+    "meaningVi": "bưu điện",
     "definitionEn": "the official system used for sending and delivering letters, packages, etc.",
     "exampleEn": "by post I'll send the original to you by post.",
     "exampleVi": "qua đường bưu điện tôi sẽ gửi bản gốc cho bạn qua đường bưu điện.",
@@ -41699,8 +41760,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/post",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -41709,7 +41770,7 @@ export const generatedVocabulary = [
     "ipa": "/prɪˈpeə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pre/prepa/prepare__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Sửa soạn sắm sửa",
+    "meaningVi": "chuẩn bị",
     "definitionEn": "to make something or somebody ready to be used or to do something",
     "exampleEn": "prepare something/somebody to prepare a report",
     "exampleVi": "Chúng mình cần chuẩn bị ghi chú trước buổi học.",
@@ -41735,8 +41796,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/prepare",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/prepare",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -42029,7 +42090,7 @@ export const generatedVocabulary = [
     "ipa": "/staɪl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sty/style/style__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Cột đồng hồ mặt trời",
+    "meaningVi": "phong cách",
     "definitionEn": "the particular way in which something is done",
     "exampleEn": "a wide range of musical styles",
     "exampleVi": "Tôi thích phong cách của cô ấy.",
@@ -42050,8 +42111,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/style",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -42255,7 +42316,7 @@ export const generatedVocabulary = [
     "ipa": "/bɔːd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bor/bored/bored__gb_3.mp3",
     "type": "adj.",
-    "meaningVi": "Nhàm chán",
+    "meaningVi": "chán nản",
     "definitionEn": "feeling tired and impatient because you have lost interest in somebody/something or because you have nothing to do",
     "exampleEn": "There was a bored expression on her face.",
     "exampleVi": "Trên mặt cô hiện lên vẻ chán nản.",
@@ -42277,8 +42338,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/bored",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -42287,7 +42348,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈbɔːrɪŋ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bor/borin/boring__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Buồn tẻ",
+    "meaningVi": "nhàm chán",
     "definitionEn": "not interesting; making you feel tired and impatient",
     "exampleEn": "He's such a boring man!",
     "exampleVi": "Anh ấy quả là một người đàn ông nhàm chán!",
@@ -42309,8 +42370,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/boring",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -42319,7 +42380,7 @@ export const generatedVocabulary = [
     "ipa": "/breɪv/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bra/brave/brave__gb_2.mp3",
     "type": "adj.",
-    "meaningVi": "Gan dạ",
+    "meaningVi": "dũng cảm",
     "definitionEn": "willing to do things that are difficult, dangerous or painful; not afraid",
     "exampleEn": "brave men and women",
     "exampleVi": "những người đàn ông và phụ nữ dũng cảm",
@@ -42341,8 +42402,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/brave",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -42351,7 +42412,7 @@ export const generatedVocabulary = [
     "ipa": "/kəmˈpeə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/com/compa/compare__gb_3.mp3",
     "type": "v.",
-    "meaningVi": "So",
+    "meaningVi": "so sánh",
     "definitionEn": "to examine people or things to see how they are similar and how they are different",
     "exampleEn": "compare A and B It is interesting to compare their situation and ours.",
     "exampleVi": "Hãy so sánh hai bức tranh và miêu tả chúng.",
@@ -42378,8 +42439,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/compare",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/compare",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -42548,7 +42609,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪkˈsaɪtɪd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/exc/excit/excited__gb_3.mp3",
     "type": "adj.",
-    "meaningVi": "Bị kích thích",
+    "meaningVi": "phấn khởi",
     "definitionEn": "feeling or showing happiness and enthusiasm",
     "exampleEn": "Staff got excited when they heard they were getting a bonus.",
     "exampleVi": "Nhân viên rất phấn khích khi biết tin họ được thưởng.",
@@ -42570,8 +42631,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/ph%E1%BA%A5n_kh%E1%BB%9Fi",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -42700,7 +42761,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "hope-primary",
@@ -42732,7 +42794,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "important-primary",
@@ -42804,7 +42867,7 @@ export const generatedVocabulary = [
     "ipa": "/liːv/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/lea/leave/leave__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Để lại",
+    "meaningVi": "rời đi",
     "definitionEn": "to go away from a person or a place",
     "exampleEn": "Come on, it's time we left (= time for us to leave).",
     "exampleVi": "Thôi nào, đã đến lúc chúng ta phải rời đi (= đã đến lúc chúng ta phải rời đi).",
@@ -42826,8 +42889,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/leave",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -42900,7 +42963,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈmiːtɪŋ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mee/meeti/meeting__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Cuộc mít tinh",
+    "meaningVi": "cuộc họp",
     "definitionEn": "an occasion when people come together to discuss or decide something",
     "exampleEn": "A hundred people attended the public meeting.",
     "exampleVi": "Tôi có cuộc họp lúc mười giờ.",
@@ -42922,8 +42985,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/cu%E1%BB%99c_h%E1%BB%8Dp",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -42996,7 +43059,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɔːdə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/o/ord/order/order__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Thứ",
+    "meaningVi": "thứ tự",
     "definitionEn": "the way in which people or things are placed or arranged in relation to each other",
     "exampleEn": "in… order The names are listed in alphabetical order.",
     "exampleVi": "Tôi đã đặt mua một cuốn sách trực tuyến.",
@@ -43018,9 +43081,10 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/order",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true
   },
   {
     "id": "other-primary",
@@ -43129,7 +43193,7 @@ export const generatedVocabulary = [
     "ipa": "/ʃeə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sha/share/share__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Chia",
+    "meaningVi": "chia sẻ",
     "definitionEn": "one part of something that is divided between two or more people",
     "exampleEn": "There isn't an empty table. Would you mind sharing?",
     "exampleVi": "Bạn có thể chia sẻ liên kết với tôi không?",
@@ -43151,9 +43215,10 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/share",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "character-primary",
@@ -43161,7 +43226,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkæɹəktə/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/character-us.mp3",
     "type": "n.",
-    "meaningVi": "Tính nết",
+    "meaningVi": "nhân vật",
     "definitionEn": "a person in a book or movie",
     "exampleEn": "The main character is a young girl.",
     "exampleVi": "Nhân vật chính là một cô gái trẻ.",
@@ -43187,8 +43252,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 4"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/character",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -43197,7 +43262,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈklevə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cle/cleve/clever__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Lanh lợi",
+    "meaningVi": "thông minh",
     "definitionEn": "quick at learning and understanding things",
     "exampleEn": "a clever child",
     "exampleVi": "một đứa trẻ thông minh",
@@ -43218,8 +43283,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/clever",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -43228,7 +43293,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkɒlɪdʒ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/col/colle/college__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Trường đại học",
+    "meaningVi": "trường cao đẳng",
     "definitionEn": "(in the UK) a place where students go to study or to receive training after they have left school",
     "exampleEn": "a secretarial college",
     "exampleVi": "một trường cao đẳng thư ký",
@@ -43249,8 +43314,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/college",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -43259,7 +43324,7 @@ export const generatedVocabulary = [
     "ipa": "/kɔːs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/cou/cours/course__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Tiến trình",
+    "meaningVi": "khóa học",
     "definitionEn": "a series of lessons or lectures on a particular subject",
     "exampleEn": "a French/chemistry course",
     "exampleVi": "một khóa học tiếng Pháp/hóa học",
@@ -43280,8 +43345,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/course",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -43321,7 +43386,7 @@ export const generatedVocabulary = [
     "ipa": "/feɪl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fai/fail_/fail__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Không nhớ",
+    "meaningVi": "trượt",
     "definitionEn": "to not be successful in an exam",
     "exampleEn": "He failed his math exam.",
     "exampleVi": "Anh ấy đã trượt bài kiểm tra toán của mình.",
@@ -43342,8 +43407,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 4"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/fail",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -43414,7 +43479,7 @@ export const generatedVocabulary = [
     "ipa": "/ɡreɪd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/g/gra/grade/grade__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Grát",
+    "meaningVi": "điểm",
     "definitionEn": "a letter or number that shows how good your work is (British English: mark)",
     "exampleEn": "She got a good grade in English.",
     "exampleVi": "Cô ấy đạt điểm cao môn tiếng Anh.",
@@ -43435,8 +43500,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 4"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/grade",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -43445,7 +43510,7 @@ export const generatedVocabulary = [
     "ipa": "/dʒɪm/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/g/gym/gym__/gym__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Gymnasium",
+    "meaningVi": "phòng tập thể dục",
     "definitionEn": "a room or hall with equipment for doing physical exercise, for example in a school",
     "exampleEn": "The school has recently built a new gym.",
     "exampleVi": "Tôi đi đến phòng tập thể dục sau giờ làm việc.",
@@ -43466,9 +43531,10 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/w/index.php?oldid=95455682",
+    "meaningLicense": "CC BY-SA 4.0",
+    "translationEntry": "gym"
   },
   {
     "id": "high-school-primary",
@@ -43539,7 +43605,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɪntəvjuː/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/i/int/inter/interview__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự gặp gỡ",
+    "meaningVi": "cuộc phỏng vấn",
     "definitionEn": "a formal meeting at which somebody is asked questions to see if they are suitable for a particular job, or for a course of study at a college, university, etc.",
     "exampleEn": "a job interview",
     "exampleVi": "một cuộc phỏng vấn việc làm",
@@ -43560,8 +43626,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/interview",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -43694,7 +43760,7 @@ export const generatedVocabulary = [
     "ipa": "/rɪˈvaɪz/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rev/revis/revise__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Đọc lại",
+    "meaningVi": "ôn tập",
     "definitionEn": "to study again before an exam (British English)",
     "exampleEn": "I'm revising for my exams.",
     "exampleVi": "Tôi đang ôn tập cho kỳ thi của mình.",
@@ -43715,8 +43781,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 4"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -43849,7 +43915,7 @@ export const generatedVocabulary = [
     "ipa": "/dɪˈlɪvə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/d/del/deliv/deliver__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Cứu",
+    "meaningVi": "giao hàng",
     "definitionEn": "to bring goods to someone's home",
     "exampleEn": "They deliver in two days.",
     "exampleVi": "Họ giao hàng trong hai ngày.",
@@ -43870,8 +43936,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 4"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/giao_h%C3%A0ng",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -43911,7 +43977,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈjʊərəʊ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/eur/euro_/euro__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Loài canguru lớn da đỏ xám",
+    "meaningVi": "đồng ơ-rô",
     "definitionEn": "the unit of money of some countries of the European Union",
     "exampleEn": "I paid five euros for it.",
     "exampleVi": "Tôi đã trả năm euro cho nó.",
@@ -43932,8 +43998,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/euro",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -44009,7 +44075,7 @@ export const generatedVocabulary = [
     "ipa": "/peɪ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pay/pay__/pay__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Trả",
+    "meaningVi": "thanh toán",
     "definitionEn": "the money that somebody gets for doing regular work",
     "exampleEn": "Who's paying?",
     "exampleVi": "Công việc của cô vất vả nhưng lương lại khá.",
@@ -44030,9 +44096,11 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/pay",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true,
+    "omitDefinition": true
   },
   {
     "id": "poor-primary",
@@ -44133,7 +44201,7 @@ export const generatedVocabulary = [
     "ipa": "/kjuː/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/q/que/queue/queue__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Đuôi sam",
+    "meaningVi": "hàng xếp nối đuôi",
     "definitionEn": "a line of people waiting (American English: line)",
     "exampleEn": "There was a long queue at the checkout.",
     "exampleVi": "Có một hàng dài ở quầy thanh toán.",
@@ -44154,8 +44222,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 4"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/queue",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -44164,7 +44232,7 @@ export const generatedVocabulary = [
     "ipa": "/rɪˈsiːt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rec/recei/receipt__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Công thức",
+    "meaningVi": "biên lai",
     "definitionEn": "a piece of paper that shows what you paid",
     "exampleEn": "Keep the receipt in case you want to return it.",
     "exampleVi": "Hãy giữ lại biên lai trong trường hợp bạn muốn trả lại.",
@@ -44185,8 +44253,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 4"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/receipt",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -44289,7 +44357,7 @@ export const generatedVocabulary = [
     "ipa": "/ɑːt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/art/art__/art__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "Tài khéo léo",
+    "meaningVi": "nghệ thuật",
     "definitionEn": "the use of the imagination to express ideas or feelings, particularly in painting, drawing or sculpture",
     "exampleEn": "modern/contemporary art",
     "exampleVi": "nghệ thuật hiện đại/đương đại",
@@ -44311,8 +44379,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/art",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -44321,7 +44389,7 @@ export const generatedVocabulary = [
     "ipa": "/klʌb/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/clu/club_/club__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Dùi cui",
+    "meaningVi": "câu lạc bộ",
     "definitionEn": "an organization for people who share an interest or do a sport or activity together",
     "exampleEn": "a golf/tennis/chess/film club",
     "exampleVi": "câu lạc bộ gôn/quần vợt/cờ vua/phim ảnh",
@@ -44343,8 +44411,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/club",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -44353,7 +44421,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈfestɪvl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fes/festi/festival__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Ngày hội",
+    "meaningVi": "lễ hội",
     "definitionEn": "a series of performances of music, plays, films, etc., usually organized in the same place once a year; a series of public events connected with a particular activity or idea",
     "exampleEn": "a film/music festival",
     "exampleVi": "Có một lễ hội âm nhạc vào tháng Bảy.",
@@ -44375,8 +44443,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -44385,7 +44453,7 @@ export const generatedVocabulary = [
     "ipa": "/mætʃ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mat/match/match__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Diêm",
+    "meaningVi": "trận đấu",
     "definitionEn": "a sports event where people or teams compete against each other",
     "exampleEn": "(British English) a football match",
     "exampleVi": "Bạn có xem trận đấu tối qua không?",
@@ -44407,8 +44475,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/tr%E1%BA%ADn_%C4%91%E1%BA%A5u",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -44669,7 +44737,7 @@ export const generatedVocabulary = [
     "ipa": "/flaɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fli/fligh/flight__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự bỏ chạy",
+    "meaningVi": "chuyến bay",
     "definitionEn": "a journey made by air, especially in a plane",
     "exampleEn": "a smooth/comfortable/bumpy flight",
     "exampleVi": "một chuyến bay suôn sẻ/thoải mái/gập ghềnh",
@@ -44690,8 +44758,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/flight",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -44736,7 +44804,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɒpəzɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/o/opp/oppos/opposite__gb_1.mp3",
     "type": "prep.",
-    "meaningVi": "Trước mặt",
+    "meaningVi": "đối diện",
     "definitionEn": "on the other side of a particular area from somebody/something and usually facing them",
     "exampleEn": "Answers are given on the opposite page.",
     "exampleVi": "Quán cà phê nằm đối diện nhà ga.",
@@ -44758,8 +44826,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/opposite",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -44768,7 +44836,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈsteɪʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sta/stati/station__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Trạm",
+    "meaningVi": "nhà ga",
     "definitionEn": "a place where trains stop so that passengers can get on and off; the buildings connected with this",
     "exampleEn": "the main station",
     "exampleVi": "Chúng mình đợi tàu ở nhà ga.",
@@ -44794,8 +44862,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/station",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/station",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -44804,7 +44872,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈtræfɪk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tra/traff/traffic__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Sự đi lại",
+    "meaningVi": "xe cộ",
     "definitionEn": "the vehicles that are on a road at a particular time",
     "exampleEn": "There's always a lot of traffic at this time of day.",
     "exampleVi": "Có rất nhiều xe cộ vào buổi sáng.",
@@ -44825,9 +44893,9 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Ruby Academy · trích ví dụ song ngữ",
+    "meaningSourceUrl": "",
+    "meaningLicense": ""
   },
   {
     "id": "job-primary",
@@ -44835,7 +44903,7 @@ export const generatedVocabulary = [
     "ipa": "/dʒɒb/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/j/job/job__/job__gb_4.mp3",
     "type": "n.",
-    "meaningVi": "việc",
+    "meaningVi": "công việc",
     "definitionEn": "work for which you receive regular payment",
     "exampleEn": "I don't have a job at present.",
     "exampleVi": "Tôi muốn có một công việc ở bệnh viện.",
@@ -44856,8 +44924,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/job",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -44990,7 +45058,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɪn.dʒə.ɹi/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/injury-us.mp3",
     "type": "n.",
-    "meaningVi": "Sự làm hại",
+    "meaningVi": "chấn thương",
     "definitionEn": "damage to the body in an accident",
     "exampleEn": "He has a knee injury.",
     "exampleVi": "Anh ấy bị chấn thương đầu gối.",
@@ -45011,8 +45079,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 5"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/ch%E1%BA%A5n_th%C6%B0%C6%A1ng",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -45021,7 +45089,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈmætə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mat/matte/matter__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Chất",
+    "meaningVi": "chuyện",
     "definitionEn": "used (to ask) if somebody is upset, unhappy, etc. or if there is a problem",
     "exampleEn": "What's the matter? Is there something wrong?",
     "exampleVi": "Có chuyện gì vậy? Có điều gì sai trái phải không?",
@@ -45042,8 +45110,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/matter",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -45238,7 +45306,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈɛnəd͡ʒi/",
     "audioUrl": "https://api.dictionaryapi.dev/media/pronunciations/en/energy-us.mp3",
     "type": "n.",
-    "meaningVi": "Nghị lực",
+    "meaningVi": "năng lượng",
     "definitionEn": "power from electricity, gas or the sun",
     "exampleEn": "Turn off the lights to save energy.",
     "exampleVi": "Tắt đèn để tiết kiệm năng lượng.",
@@ -45264,8 +45332,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/energy",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/energy",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -45310,7 +45378,7 @@ export const generatedVocabulary = [
     "ipa": "/leɪk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/lak/lake_/lake__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Chất màu đỏ tía",
+    "meaningVi": "hồ",
     "definitionEn": "a large area of water that is surrounded by land",
     "exampleEn": "in a lake We swam in the lake.",
     "exampleVi": "trong một cái hồ, Chúng tôi bơi trong hồ.",
@@ -45331,8 +45399,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/lake",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -45372,7 +45440,7 @@ export const generatedVocabulary = [
     "ipa": "/plɑːnt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pla/plant/plant__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "nhà máy",
+    "meaningVi": "cây",
     "definitionEn": "a living thing that grows in the earth and usually has a stem, leaves and roots, especially one that is smaller than a tree or bush",
     "exampleEn": "All plants need light and water.",
     "exampleVi": "Tất cả các loại cây đều cần ánh sáng và nước.",
@@ -45393,8 +45461,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/c%C3%A2y",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -45470,7 +45538,7 @@ export const generatedVocabulary = [
     "ipa": "/ˌriːˈsaɪkl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rec/recyc/recycle__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Tái sinh",
+    "meaningVi": "tái chế",
     "definitionEn": "to treat used things so they can be used again",
     "exampleEn": "We recycle paper, glass and plastic.",
     "exampleVi": "Chúng tôi tái chế giấy, thủy tinh và nhựa.",
@@ -45491,8 +45559,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 5"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/recycle",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -45532,7 +45600,7 @@ export const generatedVocabulary = [
     "ipa": "/seɪv/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sav/save_/save__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Cứu nguy",
+    "meaningVi": "tiết kiệm",
     "definitionEn": "to use less of something",
     "exampleEn": "Take shorter showers to save water.",
     "exampleVi": "Tắm nhanh hơn để tiết kiệm nước.",
@@ -45553,8 +45621,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 5"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/save",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -45594,7 +45662,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈpiːpl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/peo/peopl/people__gb_4.mp3",
     "type": "n.",
-    "meaningVi": "Nhân dân",
+    "meaningVi": "người",
     "definitionEn": "human beings; men, women and children",
     "exampleEn": "At least ten people were killed in the crash.",
     "exampleVi": "Tôi biết rất nhiều người ở đây.",
@@ -45615,8 +45683,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/people",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -45625,7 +45693,7 @@ export const generatedVocabulary = [
     "ipa": "/ˌeksɪˈbɪʃn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/exh/exhib/exhibition__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Cuộc triển lãm cuộc trưng bày",
+    "meaningVi": "triển lãm",
     "definitionEn": "a show of art or objects in a museum",
     "exampleEn": "There's a new exhibition at the museum.",
     "exampleVi": "Có một cuộc triển lãm mới ở bảo tàng.",
@@ -45646,8 +45714,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 5"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/tri%E1%BB%83n_l%C3%A3m",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -45687,7 +45755,7 @@ export const generatedVocabulary = [
     "ipa": "/ɡəʊl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/g/goa/goal_/goal__gb_3.mp3",
     "type": "n.",
-    "meaningVi": "bàn thắng",
+    "meaningVi": "khung thành",
     "definitionEn": "a frame with a net into which players must kick or hit the ball in order to score a point",
     "exampleEn": "He headed the ball into an open goal (= one that had nobody defending it).",
     "exampleVi": "Anh ta đánh đầu đưa bóng vào một khung thành mở (= một khung thành không có ai bảo vệ nó).",
@@ -45708,8 +45776,8 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/khung_th%C3%A0nh",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -45810,8 +45878,8 @@ export const generatedVocabulary = [
     "word": "sail",
     "ipa": "/seɪl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/sai/sail_/sail__gb_2.mp3",
-    "type": "v.",
-    "meaningVi": "cánh buồm",
+    "type": "n.",
+    "meaningVi": "buồm",
     "definitionEn": "a sheet of strong cloth which the wind blows against to make a boat or ship travel through the water",
     "exampleEn": "As the boat moved down the river the wind began to fill the sails.",
     "exampleVi": "+ adv./prep., đi thuyền vào bến cảng",
@@ -45832,9 +45900,10 @@ export const generatedVocabulary = [
       "primary",
       "movers"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/sail",
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true
   },
   {
     "id": "score-primary",
@@ -45873,7 +45942,7 @@ export const generatedVocabulary = [
     "ipa": "/taɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tig/tight/tight__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Kín",
+    "meaningVi": "chật",
     "definitionEn": "fitting very close to your body",
     "exampleEn": "These jeans are too tight.",
     "exampleVi": "Những chiếc quần jean này quá chật.",
@@ -45894,8 +45963,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 6"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/tight",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -46028,7 +46097,7 @@ export const generatedVocabulary = [
     "ipa": "/ʃɪft/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/shi/shift/shift__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sự thay đổi vị trí",
+    "meaningVi": "ca",
     "definitionEn": "a period of work, often at night or at the weekend",
     "exampleEn": "I'm working the night shift this week.",
     "exampleVi": "Tuần này tôi làm việc ca đêm.",
@@ -46049,8 +46118,8 @@ export const generatedVocabulary = [
     "grades": [
       "Lớp 6"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/shift",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -46389,7 +46458,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈætməsfɪə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/a/atm/atmos/atmosphere__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Quyển khí",
+    "meaningVi": "không khí",
     "definitionEn": "the mixture of gases that surrounds the earth",
     "exampleEn": "Wind power doesn't release carbon dioxide into the atmosphere.",
     "exampleVi": "Bầu không khí thân thiện giúp mọi người thư giãn.",
@@ -46415,8 +46484,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/atmosphere",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Skypedia",
+    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary/tree/6c2ee34d56f66f0fd423bfe83f25b52ab2f9d921",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -46460,7 +46529,7 @@ export const generatedVocabulary = [
     "ipa": "/ɪnˈkʌrɪdʒ/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/e/enc/encou/encourage__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Làm can đảm",
+    "meaningVi": "khuyến khích",
     "definitionEn": "to give somebody support, courage or hope",
     "exampleEn": "encourage somebody We were greatly encouraged by the positive response of the public.",
     "exampleVi": "Huấn luyện viên khuyến khích chúng mình tiếp tục luyện tập.",
@@ -46486,8 +46555,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/encourage",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/encourage",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -46530,7 +46599,7 @@ export const generatedVocabulary = [
     "ipa": "/rɪˈlaɪəbl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rel/relia/reliable__gb_2.mp3",
     "type": "adj.",
-    "meaningVi": "Chắc chắn",
+    "meaningVi": "đáng tin cậy",
     "definitionEn": "that can be trusted to do something well; that you can rely on",
     "exampleEn": "We are looking for someone who is reliable and hard-working.",
     "exampleVi": "Chúng ta cần một nguồn thông tin đáng tin cậy.",
@@ -46556,8 +46625,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/reliable",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/reliable",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -46692,7 +46761,7 @@ export const generatedVocabulary = [
     "ipa": "/trend/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tre/trend/trend__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Phương hướng",
+    "meaningVi": "xu hướng",
     "definitionEn": "a general direction in which a situation is changing or developing",
     "exampleEn": "social/economic/political/demographic trends",
     "exampleVi": "Áo khoác oversized đang là xu hướng lớn trong năm nay.",
@@ -46713,8 +46782,8 @@ export const generatedVocabulary = [
       "secondary",
       "pet"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/trend",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -46723,7 +46792,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈkɒnfɪdənt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/x/xco/xconf/xconfident__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Tin chắc",
+    "meaningVi": "tự tin",
     "definitionEn": "feeling sure about your own ability to do things and be successful",
     "exampleEn": "She was in a relaxed, confident mood.",
     "exampleVi": "Cậu ấy cảm thấy tự tin hơn sau khi luyện bài nói.",
@@ -46749,8 +46818,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/confidant",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/confident",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -46823,7 +46892,7 @@ export const generatedVocabulary = [
     "ipa": "/spred/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/spr/sprea/spread__gb_2.mp3",
     "type": "v.",
-    "meaningVi": "Trải",
+    "meaningVi": "lan truyền",
     "definitionEn": "to affect or make something affect, be known by, or be used by more and more people",
     "exampleEn": "The news had spread and was causing great excitement.",
     "exampleVi": "Tin đồn lan truyền nhanh chóng trên mạng xã hội.",
@@ -46844,8 +46913,8 @@ export const generatedVocabulary = [
       "secondary",
       "pet"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/lan_truy%E1%BB%81n",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -46854,7 +46923,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈtriːtmənt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/t/tre/treat/treatment__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Sự đối xử",
+    "meaningVi": "sự điều trị",
     "definitionEn": "something that is done to cure an illness or injury, or to make somebody look and feel good",
     "exampleEn": "The drug is used in the treatment of depression.",
     "exampleVi": "Việc điều trị kéo dài hai tuần.",
@@ -46875,8 +46944,8 @@ export const generatedVocabulary = [
       "secondary",
       "pet"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/treatment",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -46885,7 +46954,7 @@ export const generatedVocabulary = [
     "ipa": "/ˌvɒlənˈtɪə(r)/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/v/vol/volun/volunteer__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Quân tình nguyện",
+    "meaningVi": "tình nguyện viên",
     "definitionEn": "a person who does a job without being paid for it",
     "exampleEn": "Schools need volunteers to help children to read.",
     "exampleVi": "Tình nguyện viên làm sạch bãi biển.",
@@ -46906,8 +46975,8 @@ export const generatedVocabulary = [
       "secondary",
       "pet"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/t%C3%ACnh_nguy%E1%BB%87n_vi%C3%AAn",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -46986,7 +47055,7 @@ export const generatedVocabulary = [
     "ipa": "/ˌʌnɪmˈplɔɪd/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/u/une/unemp/unemployed__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Không dùng",
+    "meaningVi": "thất nghiệp",
     "definitionEn": "without a job although able to work",
     "exampleEn": "How long have you been unemployed?",
     "exampleVi": "Anh ta đã thất nghiệp sáu tháng rồi.",
@@ -47008,8 +47077,8 @@ export const generatedVocabulary = [
       "secondary",
       "pet"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/unemployed",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -47214,7 +47283,7 @@ export const generatedVocabulary = [
     "ipa": "/pet/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pet/pet__/pet__gb_5.mp3",
     "type": "n.",
-    "meaningVi": "Cơn giận",
+    "meaningVi": "thú cưng",
     "definitionEn": "an animal, a bird, etc. that you have at home for pleasure, rather than one that is kept for work or food",
     "exampleEn": "Do you have any pets?",
     "exampleVi": "Bạn có vật nuôi nào không?",
@@ -47235,8 +47304,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/th%C3%BA_c%C6%B0ng",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -48991,8 +49060,8 @@ export const generatedVocabulary = [
     "word": "close",
     "ipa": "/kləʊs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/clo/close/close__gb_2.mp3",
-    "type": "v.",
-    "meaningVi": "Đóng",
+    "type": "adj.",
+    "meaningVi": "gần",
     "definitionEn": "near in space or time",
     "exampleEn": "I had no idea the beach was so close.",
     "exampleVi": "Tôi không biết bãi biển lại gần đến thế.",
@@ -49013,8 +49082,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/close",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -49147,7 +49216,7 @@ export const generatedVocabulary = [
     "ipa": "/pen/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pen/pen__/pen__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Bút lông chim",
+    "meaningVi": "bút",
     "definitionEn": "an instrument made of plastic or metal used for writing with ink (= coloured liquid for writing, etc.)",
     "exampleEn": "an ink pen",
     "exampleVi": "Tôi có thể mượn một cây bút được không?",
@@ -49168,8 +49237,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/pen",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -49327,7 +49396,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "hold-starters",
@@ -49402,7 +49472,7 @@ export const generatedVocabulary = [
     "word": "smile",
     "ipa": "/smaɪl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/smi/smile/smile__gb_1.mp3",
-    "type": "adj.",
+    "type": "n.",
     "meaningVi": "Nụ cười",
     "definitionEn": "the expression that you have on your face when you are happy or you think something is funny, in which the corners of your mouth turn upwards",
     "exampleEn": "a broad/warm/bright/slight smile",
@@ -49465,7 +49535,7 @@ export const generatedVocabulary = [
     "ipa": "/skɜːt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/s/ski/skirt/skirt__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Vạt áo",
+    "meaningVi": "váy",
     "definitionEn": "a piece of clothing that hangs from the middle part of the body",
     "exampleEn": "a short/long/pleated/denim skirt",
     "exampleVi": "Tôi đã mua một chiếc váy mới.",
@@ -49486,8 +49556,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/skirt",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -49617,7 +49687,9 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true,
+    "omitDefinition": true
   },
   {
     "id": "mother-starters",
@@ -49726,8 +49798,8 @@ export const generatedVocabulary = [
     "word": "can",
     "ipa": "/kæn/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/c/can/can__/can__gb_7.mp3",
-    "type": "v.",
-    "meaningVi": "Đóng hộp",
+    "type": "n.",
+    "meaningVi": "lon",
     "definitionEn": "a metal container in which food and drink is sold",
     "exampleEn": "can of something a can of beans/beer/soda",
     "exampleVi": "lon gì đó, lon đậu/bia/soda",
@@ -49749,8 +49821,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/can",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -49813,7 +49885,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitExample": true
   },
   {
     "id": "egg-starters",
@@ -49852,7 +49925,7 @@ export const generatedVocabulary = [
     "ipa": "/fruːt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fru/fruit/fruit__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Quả",
+    "meaningVi": "trái cây",
     "definitionEn": "the part of a plant that consists of one or more seeds and a soft inner part, can be eaten as food and usually tastes sweet",
     "exampleEn": "tropical fruits, such as bananas and pineapples",
     "exampleVi": "Tôi ăn rất nhiều trái cây.",
@@ -49873,8 +49946,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/fruit",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -49914,7 +49987,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈlemən/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/lem/lemon/lemon__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Cá bơn lêmon",
+    "meaningVi": "quả chanh",
     "definitionEn": "a yellow citrus fruit with juice that has a bitter, sharp taste. Slices of lemon and lemon juice are used in cooking and drinks.",
     "exampleEn": "Add a squeeze of lemon juice.",
     "exampleVi": "Thêm một chút nước cốt chanh.",
@@ -49935,8 +50008,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/lemon",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -49944,8 +50017,8 @@ export const generatedVocabulary = [
     "word": "wave",
     "ipa": "/weɪv/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/w/wav/wave_/wave__gb_1.mp3",
-    "type": "v.",
-    "meaningVi": "Gợn sóng",
+    "type": "n.",
+    "meaningVi": "sóng",
     "definitionEn": "a raised line of water that moves across the surface of the sea, ocean, etc.",
     "exampleEn": "Huge waves were breaking on the shore.",
     "exampleVi": "Những con sóng lớn ập vào bờ.",
@@ -49967,8 +50040,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/wave",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -50227,7 +50300,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "toy-starters",
@@ -50297,7 +50371,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈbɑːskɪtbɔːl/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/b/bas/baske/basketball__gb_2.mp3",
     "type": "n.",
-    "meaningVi": "Thể bóng rổ",
+    "meaningVi": "bóng rổ",
     "definitionEn": "a game played by two teams of five players, using a large ball which players try to throw into a high net hanging from a ring",
     "exampleEn": "a basketball game/coach/team/player",
     "exampleVi": "một trận đấu/huấn luyện viên/đội/cầu thủ bóng rổ",
@@ -50318,8 +50392,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/b%C3%B3ng_r%E1%BB%95",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -50364,7 +50438,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈfeɪvərɪt/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fav/favou/favourite__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Được mến chuộng",
+    "meaningVi": "yêu thích",
     "definitionEn": "liked more than others of the same kind",
     "exampleEn": "It's one of my favourite movies.",
     "exampleVi": "Màu xanh dương là màu mình yêu thích nhất.",
@@ -50390,8 +50464,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/favourite",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/y%C3%AAu_th%C3%ADch",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -50454,7 +50528,9 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true,
+    "omitExample": true
   },
   {
     "id": "hockey-starters",
@@ -50462,7 +50538,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈhɒki/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/h/hoc/hocke/hockey__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Môn bóng gậy cong",
+    "meaningVi": "khúc côn cầu",
     "definitionEn": "a game played on a field by two teams of 11 players, with curved sticks and a small hard ball. Teams try to hit the ball into the other team’s goal.",
     "exampleEn": "to play hockey",
     "exampleVi": "chơi khúc côn cầu",
@@ -50483,8 +50559,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/hockey",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -50494,8 +50570,8 @@ export const generatedVocabulary = [
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/pla/play_/play__gb_1.mp3",
     "type": "v.",
     "meaningVi": "chơi",
-    "definitionEn": "a piece of writing performed by actors in a theatre or on television or radio",
-    "exampleEn": "a stage/radio play",
+    "definitionEn": "to do a game or sport; to make music on an instrument",
+    "exampleEn": "I play the guitar.",
     "exampleVi": "Tôi chơi ghi-ta.",
     "level": "starters",
     "gradeGroup": "Tiểu học",
@@ -50516,7 +50592,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "contextSource": "https://englishcue.app/english-vocabulary/hobbies-and-free-time-a1"
   },
   {
     "id": "run-starters",
@@ -50525,9 +50602,9 @@ export const generatedVocabulary = [
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/run/run__/run__gb_1.mp3",
     "type": "v.",
     "meaningVi": "Chạy",
-    "definitionEn": "an act of running; a period of time spent running or the distance that somebody runs",
-    "exampleEn": "I go for a run every morning.",
-    "exampleVi": "Tôi chạy bộ vào mỗi buổi sáng.",
+    "definitionEn": "to move fast on foot",
+    "exampleEn": "I run five kilometers every morning.",
+    "exampleVi": "Tôi chạy năm km mỗi sáng.",
     "level": "starters",
     "gradeGroup": "Tiểu học",
     "grade": 2,
@@ -50547,7 +50624,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "contextSource": "https://englishcue.app/english-vocabulary/sports-a1"
   },
   {
     "id": "sport-starters",
@@ -50614,7 +50692,8 @@ export const generatedVocabulary = [
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "throw-starters",
@@ -50707,7 +50786,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "whose-starters",
@@ -50805,7 +50885,8 @@ export const generatedVocabulary = [
     ],
     "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
     "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningLicense": "CC BY-SA 4.0",
+    "omitDefinition": true
   },
   {
     "id": "fantastic-starters",
@@ -50813,7 +50894,7 @@ export const generatedVocabulary = [
     "ipa": "/fænˈtæstɪk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/f/fan/fanta/fantastic__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Kỳ quái",
+    "meaningVi": "tuyệt diệu",
     "definitionEn": "extremely good; excellent",
     "exampleEn": "He's done a fantastic job.",
     "exampleVi": "Chúng mình đã có một ngày tuyệt vời ở bảo tàng khoa học.",
@@ -50839,8 +50920,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/fantastic",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "English Wiktionary",
+    "meaningSourceUrl": "https://en.wiktionary.org/wiki/tuy%E1%BB%87t_di%E1%BB%87u",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -50848,10 +50929,10 @@ export const generatedVocabulary = [
     "word": "like",
     "ipa": "/laɪk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/l/lik/like_/like__gb_1.mp3",
-    "type": "prep.",
-    "meaningVi": "Như",
-    "definitionEn": "the things that you like",
-    "exampleEn": "We all have different likes and dislikes.",
+    "type": "v.",
+    "meaningVi": "thích",
+    "definitionEn": "to enjoy something",
+    "exampleEn": "I like reading.",
     "exampleVi": "Tôi thích đọc sách.",
     "level": "starters",
     "gradeGroup": "Tiểu học",
@@ -50870,9 +50951,10 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/like",
+    "meaningLicense": "CC BY-SA 4.0",
+    "contextSource": "https://englishcue.app/english-vocabulary/hobbies-and-free-time-a1"
   },
   {
     "id": "long-starters",
@@ -50911,7 +50993,7 @@ export const generatedVocabulary = [
     "ipa": "/mɪs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/m/mis/miss_/miss__gb_1.mp3",
     "type": "v.",
-    "meaningVi": "Trượt",
+    "meaningVi": "nhớ",
     "definitionEn": "to be or arrive too late for something",
     "exampleEn": "If I don't leave now I'll miss my plane.",
     "exampleVi": "Tôi nhớ những người bạn cũ của tôi.",
@@ -50932,8 +51014,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/miss",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -50942,7 +51024,7 @@ export const generatedVocabulary = [
     "ipa": "/naɪs/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/n/nic/nice_/nice__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Thú vị",
+    "meaningVi": "dễ chịu",
     "definitionEn": "pleasant or attractive",
     "exampleEn": "a nice day/smile/place",
     "exampleVi": "Bạn của bạn thật sự rất tốt.",
@@ -50963,8 +51045,8 @@ export const generatedVocabulary = [
       "starters",
       "primary"
     ],
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/nice",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -50973,7 +51055,7 @@ export const generatedVocabulary = [
     "ipa": "/ˈhæpi/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/h/hap/happy/happy__gb_1.mp3",
     "type": "adj.",
-    "meaningVi": "Vui sướng",
+    "meaningVi": "hạnh phúc",
     "definitionEn": "feeling or showing pleasure; pleased",
     "exampleEn": "a happy family",
     "exampleVi": "Chúc mừng sinh nhật!",
@@ -50999,8 +51081,8 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/happy",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/happy",
     "meaningLicense": "CC BY-SA 4.0"
   },
   {
@@ -51045,9 +51127,9 @@ export const generatedVocabulary = [
     "ipa": "/pɑːk/",
     "audioUrl": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/p/par/park_/park__gb_1.mp3",
     "type": "n.",
-    "meaningVi": "Vườn hoa",
-    "definitionEn": "an area of public land in a town or a city where people go to walk, play and relax",
-    "exampleEn": "Hyde Park",
+    "meaningVi": "công viên",
+    "definitionEn": "a public area with grass and trees",
+    "exampleEn": "We play football in the park.",
     "exampleVi": "Chúng tôi chơi bóng đá trong công viên.",
     "level": "starters",
     "gradeGroup": "Tiểu học",
@@ -51071,8 +51153,9 @@ export const generatedVocabulary = [
     "dictionarySourceUrl": "https://en.wiktionary.org/wiki/park",
     "dictionaryLicense": "CC BY-SA 3.0",
     "dictionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "meaningSource": "Skypedia English–Vietnamese Dictionary; Ruby Academy reviewed glosses",
-    "meaningSourceUrl": "https://github.com/skypediacode/english-vietnamese-dictionary",
-    "meaningLicense": "CC BY-SA 4.0"
+    "meaningSource": "Wiktionary tiếng Việt",
+    "meaningSourceUrl": "https://vi.wiktionary.org/wiki/park",
+    "meaningLicense": "CC BY-SA 4.0",
+    "contextSource": "https://englishcue.app/english-vocabulary/hobbies-and-free-time-a1"
   }
 ];

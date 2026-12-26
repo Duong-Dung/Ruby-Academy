@@ -14,7 +14,8 @@
     "import:listening": "node scripts/import-tatoeba.mjs",
     "vocabulary:build": "node scripts/build-vocabulary.mjs",
     "vocabulary:curriculum": "node scripts/import-curriculum-vocabulary.mjs",
-    "vocabulary:fetch": "python scripts/fetch_vocab.py"
+    "vocabulary:fetch": "python scripts/fetch_vocab.py",
+    "vocabulary:review": "python scripts/refresh_glosses.py"
   },
   "engines": {"node": ">=22.13"}
 }

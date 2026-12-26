@@ -98,7 +98,13 @@ export const examFormats = {
 export function publicCatalog(custom=[],customVocabulary=[],hiddenVocabulary=[],rewardOverrides=[],notices=[],settings={}) {
  const known=new Set(vocabulary.map(v=>v.word.toLowerCase()));
  const expanded=generatedVocabulary.filter(v=>v.grade!=null||/^(EnglishCue|ozbonus|tyypgzl|winterdl)/i.test(v.source||'')||!known.has(v.word.toLowerCase()));
- const words=new Map([...vocabulary,...expanded].map(v=>[v.id,v]));
+ // Keep rejected contexts in the import file for review, away from flashcards and quizzes.
+ const words=new Map([...vocabulary,...expanded].map(v=>{
+  const hideExample = v.omitExample || /^I learned the word .+ today\.$/.test(v.exampleEn);
+  const hideDefinition = v.omitDefinition || /^The word .+ is used in English\.$/.test(v.definitionEn);
+  if (!hideExample && !hideDefinition) return [v.id,v];
+  return [v.id,{...v,...(hideExample ? {exampleEn:'',exampleVi:''} : {}),...(hideDefinition ? {definitionEn:''} : {})}];
+ }));
  for(const v of customVocabulary)words.set(v.id,v);
  for(const id of hiddenVocabulary)words.delete(id);
  const rewardMap=new Map(rewards.map(r=>[r.id,r]));

@@ -6,5 +6,6 @@ Sources used by scripts/fetch_vocab.py
 - Oxford audio/definition dataset: https://raw.githubusercontent.com/winterdl/oxford-5000-vocabulary-audio-definition/main/data/oxford_5000.json (review upstream repository license before redistribution).
 - Concise Vietnamese word glosses: https://github.com/skypediacode/english-vietnamese-dictionary (CC BY-SA 4.0; database at https://github.com/skypediacode/english-vietnamese-dictionary/raw/main/dictionary_en_vi.db).
 - Pronunciation metadata: Free Dictionary API (dictionaryapi.dev).
+- Wiktionary contributors via Kaikki.org and MediaWiki. See data/vocabulary-attribution.txt for source and license links.
 - Images: Openverse API results retain image credit, landing page, and per-image license. Openverse data is not endorsed or certified by Openverse.
 - If UNSPLASH_ACCESS_KEY is configured, Unsplash image URLs and creator credits are retained under its license.

@@ -456,3 +456,6 @@ html[data-theme=dark] .quiz-feedback.try-again {color:#ffca83}
   .crumb strong {overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
   .class-intro p {text-wrap:balance}
 }
+.vocabulary-card .gloss-source {display:block;width:fit-content;max-width:100%;margin:-5px 0 12px;color:#345583;font-size:12px;line-height:1.5;text-underline-offset:3px;overflow-wrap:anywhere}
+.word-quiz-card .quiz-context {max-width:540px;line-height:1.5;margin:4px 0 0;color:#345583;font-style:italic;overflow-wrap:anywhere}
+html[data-theme=dark] :is(.gloss-source,.quiz-context) {color:#c3d6f5}

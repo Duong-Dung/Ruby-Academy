@@ -1,5 +1,15 @@
 # Build the Ruby Academy vocabulary dataset
 
+## Refresh dictionary evidence for existing cards
+
+Use Python 3.10+ and the standard library. Run `npm run vocabulary:review -- --refresh` to download Skypedia and Wiktionary data, check the selected senses and generate `scripts/sources/sense-review.csv` locally. Run without `--refresh` to reuse the download cache. There are no LLM calls. The script fetches public dictionary terms only. Raw sources, including the Kaikki extracts, stay out of Git.
+
+Review each ambiguous case against the English definition, example and part of speech. The report lists dictionary candidates matching the part of speech. A match alone does not prove the intended meaning. Avoid automatically selecting the first gloss. Update the approved card in `data/vocabulary.json` and retain its ID, source, license and entry URL. The optional `translationEntry` records a direct translation lookup, including spelling variants and synonyms. `omitExample` and `omitDefinition` suppress unrelated material until it can be replaced. Run `npm run vocabulary:review -- --export` to validate sources and write the web module, then `npm test`. A missing selection requires review before export.
+
+The live dataset uses `data/vocabulary.json` and `data/vocabulary.generated.mjs`. The CSV and curriculum files belong to separate older import pipelines. Run those pipelines only to replace their respective datasets, since they can overwrite the live module.
+
+## Legacy seed pipeline
+
 The native Node.js pipeline is `scripts/build-vocabulary.mjs`. It reads the included `data/vocabulary-seed.csv`, removes duplicate words, keeps the occurrence from the lowest level, looks up pronunciation, audio, part of speech and examples in Free Dictionary API, then exports JSON and CSV.
 
 ```powershell
@@ -57,7 +67,7 @@ python scripts/fetch_vocab.py --percent 50 --limit 0 --translation-limit 0 --ima
 # Increase a batch after confirming the external APIs respond reliably:
 python scripts/fetch_vocab.py --limit 100 --translation-limit 100 --image-limit 100
 # Use --image-limit 0 to fetch all remaining images.
-# Add --skip-images for a quicker import, or --no-translate to skip translations.
+# Add --skip-images for a quicker import, or --translate to opt in to translation for new cards.
 ```
 
-Optional environment variables: `GEMINI_API_KEY` to use Gemini for translations; `UNSPLASH_ACCESS_KEY` to use Unsplash only when Openverse has no result. Each Openverse image keeps its credit, source page and license. Check upstream licenses before republishing third-party datasets or audio. The Cambridge CSV repository is marked CC BY-SA 4.0; the official Cambridge PDF remains a reference source.
+Machine translation is off by default in fetch_vocab.py. Existing word senses, examples, source information and IDs are preserved as a unit. Optional environment variables: `GEMINI_API_KEY` to use Gemini for translations; `UNSPLASH_ACCESS_KEY` to use Unsplash only when Openverse has no result. Each Openverse image keeps its credit, source page and license. Check upstream licenses before republishing third-party datasets or audio. The Cambridge CSV repository is marked CC BY-SA 4.0; the official Cambridge PDF remains a reference source.
