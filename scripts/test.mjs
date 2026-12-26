@@ -1,10 +1,12 @@
 import assert from 'node:assert/strict';
+import './test-learning.mjs';
+import {assets} from '../assets.mjs';
 import {spawn} from 'node:child_process';
 import {mkdtempSync,mkdirSync,cpSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join,resolve} from 'node:path';
 const dir=mkdtempSync(join(tmpdir(),'ruby-test-'));
-for(const f of ['server.mjs','router.mjs','supabase-backend.mjs','backend.mjs','catalog.mjs','open-listening.mjs','schema.sql','public'])cpSync(resolve(f),join(dir,f),{recursive:true});
+for(const f of ['server.mjs','assets.mjs','router.mjs','supabase-backend.mjs','backend.mjs','catalog.mjs','open-listening.mjs','schema.sql','public'])cpSync(resolve(f),join(dir,f),{recursive:true});
 mkdirSync(join(dir,'data'),{recursive:true});
 cpSync(resolve('data/vocabulary.generated.mjs'),join(dir,'data/vocabulary.generated.mjs'));
 const proc=spawn(process.execPath,['server.mjs'],{cwd:dir,env:{...process.env,PORT:'31847',RUBY_SETUP_CODE:'test-setup-code'},stdio:['ignore','pipe','pipe']});
@@ -14,6 +16,16 @@ async function call(path,data,cookie){const isForm=data instanceof FormData;let 
 try{
  for(let i=0;i<50&&!output.includes('Ruby Academy:');i++)await new Promise(r=>setTimeout(r,100));
  assert.equal((await fetch(base)).status,200);
+ for(const [path,[,type]] of Object.entries(assets)){
+  const response=await fetch(base+path);
+  assert.equal(response.status,200,path);
+  assert.equal(response.headers.get('content-type'),type,path);
+  assert.ok((await response.arrayBuffer()).byteLength>0,path);
+ }
+ const welcome=(await call('catalog?view=welcome')).body;
+ assert.equal(welcome.levels.length,5);
+ assert.deepEqual(Object.keys(welcome.settings),['schoolYears']);
+ assert.ok(!('vocabulary' in welcome));
  const publicCatalog=(await call('catalog')).body;
  assert.equal(publicCatalog.levels.length,5);
  assert.equal(publicCatalog.quizSizes.starters,10);

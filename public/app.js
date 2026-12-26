@@ -1,4 +1,13 @@
+import {samples, wordQuizData, searchKey} from './learning.js';
+
 const paths = {
+    search: '<circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/>',
+    arrow: '<path d="M4 12h16m-7-7 7 7-7 7"/>',
+    headset: '<path d="M3 15v-3a9 9 0 1 1 18 0v4a5 5 0 0 1-5 5h-4"/><rect x="3" y="11" width="4" height="7" rx="2"/><rect x="17" y="11" width="4" height="7" rx="2"/>',
+    person: '<circle cx="12" cy="7.5" r="4"/><path d="M4.5 21v-1a6 6 0 0 1 6-6h3a6 6 0 0 1 6 6v1"/>',
+    lock: '<rect x="4.5" y="10" width="15" height="11" rx="2.5"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3M12 15v2"/>',
+    eye: '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>',
+    hide: '<path d="m3 3 18 18M6 7C3 9 2 12 2 12s3.5 7 10 7q3 0 5-1M10 5q1-.2 2 0c6.5 0 10 7 10 7s-.8 2-2 3M10 10a3 3 0 0 0 4 4"/>',
     home: '<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/>',
     book: '<path d="M12 6c-3-2-6-2-9-1v13c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v13"/>',
     award: '<circle cx="12" cy="9" r="6"/><path d="m8 14-2 7 6-3 6 3-2-7m-4-9 1 2 2 .4-1.5 1.5.3 2.1-1.8-1-1.8 1 .3-2.1L7 7.4l2-.4Z"/>',
@@ -46,14 +55,14 @@ function readDraft(id) { try { return JSON.parse(localStorage.getItem(draftKey(i
 function saveDraft(form) {
     const id = form.dataset.level, previous = readDraft(id);
     const answers = Object.fromEntries(new FormData(form));
-    const draft = { answers, questions: activeQuiz, attemptId: previous?.attemptId || crypto.randomUUID(), updated: new Date().toISOString() };
-    try { localStorage.setItem(draftKey(id), JSON.stringify(draft)); } catch { toast('Thiết bị không cho phép lưu nháp.'); }
+    const draft = { answers, questions: activeQuiz, attemptId: previous?.attemptId && JSON.stringify(previous.questions) === JSON.stringify(activeQuiz) ? previous.attemptId : crypto.randomUUID(), updated: new Date().toISOString() };
+    try { localStorage.setItem(draftKey(id), JSON.stringify(draft)); } catch { draft.unsaved = true; }
     return draft;
 }
 function clearDraft(id) { try { localStorage.removeItem(draftKey(id)) } catch { } }
 function streak() { if (user) return user.streak; let set = new Set(demo.attendance), n = 0, i = set.has(today()) ? 0 : -1; while (set.has(offsetDay(i--))) n++; return n }
 const has = item => current().completions.some(x => x.item === item);
-async function api(path, data) { let r; try { r = await fetch('/api/' + path, data === undefined ? {} : { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) }) } catch { throw Error('Mất kết nối. Bản nháp vẫn được giữ trên thiết bị, hãy thử nộp lại.') } let v; try { v = await r.json() } catch { throw Error('Máy chủ đang bận. Vui lòng thử lại, bản nháp vẫn được giữ.') } if (!r.ok) throw Error(v.error || 'Không thể xử lý yêu cầu.'); return v }
+async function api(path, data) { let r; try { r = await fetch('/api/' + path, data === undefined ? {} : { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) }) } catch { throw Error('Mất kết nối. Hãy kiểm tra mạng và thử lại.') } let v; try { v = await r.json() } catch { throw Error('Máy chủ đang bận. Vui lòng thử lại.') } if (!r.ok) throw Error(v.error || 'Không thể xử lý yêu cầu.'); return v }
 let toastTimer;
 function toast(t) { const el = $('#toast'); el.textContent = t; el.style.display = 'block'; clearTimeout(toastTimer); toastTimer = setTimeout(() => el.style.display = 'none', 3500) }
 function celebrateXp(lesson) { const layer = document.createElement('div'); layer.className = 'confetti-layer'; for (let i = 0; i < 32; i++) { const bit = document.createElement('i'); bit.style.left = (Math.random() * 100) + '%'; bit.style.animationDelay = (Math.random() * .5) + 's'; bit.style.setProperty('--confetti-color', ['#d9284f', '#2869d8', '#ffc857', '#3bb890', '#9b7be5'][i % 5]); layer.append(bit) } document.body.append(layer); setTimeout(() => layer.remove(), 2300); modal('Bài giảng hoàn thành!', '<div class="xp-reward"><span>⭐</span><h3>+10 XP</h3><p>' + esc(lesson?.title || 'Bạn đã học xong một bài') + '</p><div class="notice">Chuỗi học hiện tại: <strong>' + streak() + ' ngày</strong>. Tiếp tục học ngày mai nhé!</div><button class="blue-button" data-action="close">Tuyệt vời!</button></div>') }
@@ -66,7 +75,7 @@ function levelCard(l) { return '<button class="level-card ' + l.color + '" data-
 function heading(title, sub, action = '') { return '<div class="section-heading"><div><h2>' + title + '</h2><p>' + sub + '</p></div>' + action + '</div>' }
 function overview() {
     const u = current(), next = catalog.lessons.find(l => !has('lesson:' + l.id)) || catalog.lessons[0];
-    const count = u.completions.filter(x => x.item.startsWith('lesson:')).length;
+    const count = u.completions.filter(x => x.item.startsWith('lesson:') || x.item.startsWith('quiz:')).length;
     const lessonAction = next ? '<button class="primary" data-lesson="' + esc(next.id) + '">' + icon('play') + ' Tiếp tục học</button>' : '<button class="primary" data-go="vocabulary">' + icon('list') + ' Học từ vựng</button>';
     const activity = next
         ? '<button class="panel activity-card" data-lesson="' + esc(next.id) + '"><span class="activity-icon">' + icon('book') + '</span><span><h3>' + esc(next.title) + '</h3><p>Bài giảng dạng slide · ' + esc(levelName(next.level)) + '</p></span></button>'
@@ -99,23 +108,63 @@ function saveLessonProgress(id, index) { try { const key = 'ruby-lesson-progress
 function lessonMeta(l) { const slides = lessonSlides(l), files = lessonFiles(l?.id); return { slides, files: files.length, vocab: slides.filter(s => s.type === 'vocabulary').length, minutes: l.minutes || Math.max(3, slides.length * 2) } }
 function lessonsPage() {
     if (!catalog.lessons?.length) return pageHead('Bài giảng', 'Slide bài học và tài liệu PDF, Word, PowerPoint do giáo viên đăng sẽ xuất hiện tại đây.') + (isAdmin() ? '<div class="row admin-toolbar"><button class="blue-button" data-action="newlesson">＋ Thêm bài giảng</button><button class="secondary" data-action="newvocab">＋ Thêm từ vựng</button></div>' : '') + '<section class="panel lesson-empty-state"><span class="activity-icon">' + icon('book') + '</span><div><h2>Chưa có slide bài giảng</h2><p>Giáo viên đang chuẩn bị nội dung. Hãy quay lại sau hoặc học từ vựng trong lúc chờ.</p><button class="blue-button" data-go="vocabulary">Học từ vựng</button></div></section>';
-    let items = catalog.lessons.filter(l => (filter === 'all' || l.level === filter) && (!lessonSearch || [l.title, l.description, levelName(l.level)].join(' ').toLowerCase().includes(lessonSearch.toLowerCase()))).map(l => ({ ...l, progress: lessonProgress(l) })).filter(l => lessonStatusFilter === 'all' || l.progress.status === lessonStatusFilter);
+    let items = catalog.lessons.filter(l => (filter === 'all' || l.level === filter) && (!lessonSearch || searchKey([l.title, l.description, levelName(l.level)].join(' ')).includes(searchKey(lessonSearch)))).map(l => ({ ...l, progress: lessonProgress(l) })).filter(l => lessonStatusFilter === 'all' || l.progress.status === lessonStatusFilter);
     return pageHead('Bài giảng', 'Chọn một bài để học theo slide, xem tài liệu PDF / PowerPoint / Word và thử câu hỏi nhanh.') + (isAdmin() ? '<div class="row admin-toolbar"><button class="blue-button" data-action="newlesson">＋ Thêm bài giảng</button><button class="secondary" data-action="newvocab">＋ Thêm từ vựng</button></div>' : '') + '<div class="lesson-tools"><label class="lesson-search">⌕<input data-lesson-search type="search" value="' + esc(lessonSearch) + '" placeholder="Tìm bài giảng..."></label><div class="status-filters">' + [['all', 'Tất cả'], ['new', 'Chưa học'], ['progress', 'Đang học'], ['completed', 'Đã hoàn thành']].map(([id, label]) => '<button class="chip ' + (lessonStatusFilter === id ? 'selected' : '') + '" data-lesson-status="' + id + '">' + label + '</button>').join('') + '</div></div>' + filters() + (items.length ? '<div class="lesson-grid">' + items.map(l => { const m = lessonMeta(l), state = l.progress.status, cta = state === 'completed' ? 'Ôn lại' : state === 'progress' ? 'Học tiếp' : 'Bắt đầu học'; return '<article class="panel lesson-card"><div class="lesson-banner level-' + esc(l.level) + '"><span>' + esc(l.emoji || '📚') + '</span><span class="lesson-reward">✦ +10 XP</span></div><div class="lesson-card-body"><div class="lesson-badges"><span class="badge">' + esc(levelName(l.level)) + '</span><span class="lesson-state ' + state + '">' + (state === 'completed' ? 'Đã hoàn thành' : state === 'progress' ? 'Đang học' : 'Mới') + '</span></div><h3>' + esc(l.title) + '</h3><p class="lesson-description">' + esc(l.description || 'Bài giảng tiếng Anh theo cấp độ.') + '</p><div class="lesson-meta"><span>▤ ' + m.slides.length + ' slides</span>' + (m.files ? '<span>📎 ' + m.files + ' tệp</span>' : '<span>✎ ' + m.vocab + ' từ vựng</span>') + '<span>◷ ' + m.minutes + ' phút</span></div><div class="lesson-progress"><span style="width:' + l.progress.percent + '%"></span></div><button class="blue-button lesson-cta" data-lesson="' + esc(l.id) + '">' + cta + ' <span>→</span></button>' + (isAdmin() ? '<div class="row admin-row"><button class="secondary" data-edit-lesson="' + esc(l.id) + '">Sửa</button><button class="secondary" data-delete-lesson="' + esc(l.id) + '">Xóa</button></div>' : '') + '</div></article>' }).join('') + '</div>' : '<div class="empty">Không tìm thấy bài giảng phù hợp.</div>');
 }
 function examsPage() { return pageHead('Kỳ thi Cambridge', 'Tìm hiểu cấp độ và cấu trúc kỳ thi từ Cambridge English.') + '<div class="stack">' + catalog.levels.map(l => '<article class="panel ' + l.color + '"><div class="row"><span class="level-icon">' + icon(l.icon) + '</span><div><h3 style="margin:0">' + esc(l.name) + '</h3><span class="badge">' + esc(l.cefr) + '</span></div></div><p>' + esc(l.format) + '</p><div class="table-wrap"><table><tbody>' + catalog.examFormats[l.id].map(([skill, detail]) => '<tr><td><strong>' + esc(skill) + '</strong></td><td class="muted">' + esc(detail) + '</td></tr>').join('') + '</tbody></table></div><div class="row" style="margin-top:12px"><button class="blue-button" data-quiz="' + esc(l.id) + '">Luyện đề ' + esc(l.name) + '</button><a class="exam-link" href="' + esc(l.url) + '" target="_blank" rel="noopener noreferrer">Đọc thể lệ chính thức</a></div></article>').join('') + '</div><p class="notice">Thông tin tóm tắt theo Cambridge English. Thời lượng có thể khác theo hình thức thi và cách tổ chức. Xem trang Cambridge để biết yêu cầu mới nhất.</p>' }
-function practicePage() { const levelFilter = catalog.levels.some(l => l.id === filter) ? filter : 'all'; const builtIn = catalog.levels.filter(l => levelFilter === 'all' || l.id === levelFilter); const extraTests = (catalog.tests || []).filter(t => levelFilter === 'all' || t.level === levelFilter); return pageHead('Luyện đề', 'Làm bộ câu hỏi Cambridge, bài nghe hiểu nguồn mở và đề do giáo viên tạo. Hoàn thành mỗi đề lần đầu nhận 10 điểm Ruby.') + (isAdmin() ? '<div class="row admin-toolbar"><button class="blue-button" data-action="newtest">＋ Tạo đề luyện tập</button></div>' : '') + '<div class="filter-row">' + [['all', 'Tất cả'], ...catalog.levels.map(l => [l.id, l.name])].map(([id, name]) => '<button class="chip ' + (levelFilter === id ? 'selected' : '') + '" data-filter="' + id + '">' + esc(name) + '</button>').join('') + '</div><section class="section">' + heading('Bộ luyện Cambridge', 'Mỗi bộ gồm 10 câu trắc nghiệm theo cấp độ.') + '<div class="stack">' + builtIn.map(l => '<article class="panel list-card"><div><div class="row"><span class="badge">' + esc(l.cefr) + '</span>' + (has('quiz:' + l.id) ? '<span class="badge done">Đã hoàn thành</span>' : '') + '</div><h3>Bộ luyện ' + esc(l.name) + '</h3><p class="muted">' + (catalog.quizSizes?.[l.id] || 10) + ' câu hỏi · ' + esc(l.desc) + '</p></div><button class="blue-button" data-quiz="' + esc(l.id) + '">' + (has('quiz:' + l.id) ? 'Làm lại' : 'Bắt đầu') + '</button></article>').join('') + '</div></section><section class="section">' + heading('Bài nghe & Đề của trung tâm', 'Bài nghe Tatoeba và các đề trắc nghiệm do giáo viên biên soạn.') + (extraTests.length ? '<div class="stack">' + extraTests.map(t => '<article class="panel list-card"><div><div class="row"><span class="badge">' + esc(levelName(t.level)) + '</span>' + (t.audioCount ? '<span class="badge">🔊 ' + t.audioCount + ' đoạn nghe</span>' : '') + (has('quiz:' + t.id) ? '<span class="badge done">Đã hoàn thành</span>' : '') + '</div><h3>' + esc(t.title) + '</h3><p class="muted">' + Number(t.size || 0) + ' câu hỏi</p></div><button class="blue-button" data-quiz="' + esc(t.id) + '">' + (has('quiz:' + t.id) ? 'Làm lại' : 'Làm bài') + '</button></article>').join('') + '</div>' : '<div class="empty">Chưa có đề phù hợp cho cấp độ này.</div>') + '</section>' + attemptHistory() }
+function practiceAction(id, initial) {
+    const draft = readDraft(id);
+    const count = Object.keys(draft?.answers || {}).length;
+    if (count && draft?.questions?.length) return 'Tiếp tục (' + count + '/' + draft.questions.length + ')';
+    return has('quiz:' + id) ? 'Làm lại' : initial;
+}
+function practicePage() { const levelFilter = catalog.levels.some(l => l.id === filter) ? filter : 'all'; const builtIn = catalog.levels.filter(l => levelFilter === 'all' || l.id === levelFilter); const extraTests = (catalog.tests || []).filter(t => levelFilter === 'all' || t.level === levelFilter); return pageHead('Luyện đề', 'Làm bộ câu hỏi Cambridge, bài nghe hiểu nguồn mở và đề do giáo viên tạo. Hoàn thành mỗi đề lần đầu nhận 10 điểm Ruby.') + (isAdmin() ? '<div class="row admin-toolbar"><button class="blue-button" data-action="newtest">＋ Tạo đề luyện tập</button></div>' : '') + '<div class="filter-row">' + [['all', 'Tất cả'], ...catalog.levels.map(l => [l.id, l.name])].map(([id, name]) => '<button class="chip ' + (levelFilter === id ? 'selected' : '') + '" data-filter="' + id + '">' + esc(name) + '</button>').join('') + '</div><section class="section">' + heading('Bộ luyện Cambridge', 'Mỗi bộ gồm 10 câu trắc nghiệm theo cấp độ.') + '<div class="stack">' + builtIn.map(l => '<article class="panel list-card"><div><div class="row"><span class="badge">' + esc(l.cefr) + '</span>' + (has('quiz:' + l.id) ? '<span class="badge done">Đã hoàn thành</span>' : '') + '</div><h3>Bộ luyện ' + esc(l.name) + '</h3><p class="muted">' + (catalog.quizSizes?.[l.id] || 10) + ' câu hỏi · ' + esc(l.desc) + '</p></div><button class="blue-button" data-quiz="' + esc(l.id) + '">' + practiceAction(l.id, 'Bắt đầu') + '</button></article>').join('') + '</div></section><section class="section">' + heading('Bài nghe & Đề của trung tâm', 'Bài nghe Tatoeba và các đề trắc nghiệm do giáo viên biên soạn.') + (extraTests.length ? '<div class="stack">' + extraTests.map(t => '<article class="panel list-card"><div><div class="row"><span class="badge">' + esc(levelName(t.level)) + '</span>' + (t.audioCount ? '<span class="badge">🔊 ' + t.audioCount + ' đoạn nghe</span>' : '') + (has('quiz:' + t.id) ? '<span class="badge done">Đã hoàn thành</span>' : '') + '</div><h3>' + esc(t.title) + '</h3><p class="muted">' + Number(t.size || 0) + ' câu hỏi</p></div><button class="blue-button" data-quiz="' + esc(t.id) + '">' + practiceAction(t.id, 'Làm bài') + '</button></article>').join('') + '</div>' : '<div class="empty">Chưa có đề phù hợp cho cấp độ này.</div>') + '</section>' + attemptHistory() }
 function canonicalTopic(value) { const key = String(value || '').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[_-]+/g, ' ').replace(/\s+/g, ' '); const aliases = { 'animal': 'Động vật', 'animals': 'Động vật', 'animals and pets': 'Động vật', 'dong vat': 'Động vật', 'school': 'Trường học', 'school and education': 'Trường học', 'books and reading': 'Trường học', 'truong hoc': 'Trường học', 'hoc tap': 'Trường học', 'daily life': 'Sinh hoạt hằng ngày', 'daily routines': 'Sinh hoạt hằng ngày', 'childhood and memories': 'Sinh hoạt hằng ngày', 'cities and hometowns': 'Du lịch', 'travel': 'Du lịch', 'travel and holidays': 'Du lịch', 'clothes': 'Quần áo', 'clothes and fashion': 'Quần áo', 'quan ao': 'Quần áo', 'culture and traditions': 'Giải trí', 'holidays and celebrations': 'Giải trí', 'movies and tv': 'Giải trí', 'music': 'Giải trí', 'entertainment': 'Giải trí', 'cong nghe': 'Công nghệ', 'technology': 'Công nghệ', 'technology and the internet': 'Công nghệ', 'social media': 'Công nghệ', 'news and media': 'Công nghệ', 'people and feelings': 'Cảm xúc', 'cam xuc': 'Cảm xúc', 'family': 'Gia đình', 'family and friends': 'Gia đình', 'friends and friendship': 'Gia đình', 'food': 'Đồ ăn', 'food and drink': 'Đồ ăn', 'do an': 'Đồ ăn', 'body and health': 'Sức khỏe', 'health and the body': 'Sức khỏe', 'health medicine and exercise': 'Sức khỏe', 'hobbies and free time': 'Thể thao & sở thích', 'sports and exercise': 'Thể thao & sở thích', 'sports and leisure': 'Thể thao & sở thích', 'sports and hobbies': 'Thể thao & sở thích', 'home': 'Nhà cửa', 'home and housing': 'Nhà cửa', 'shopping': 'Mua sắm', 'money and banking': 'Mua sắm', 'shopping and money': 'Mua sắm', 'nature': 'Thiên nhiên', 'nature and the environment': 'Thiên nhiên', 'weather and seasons': 'Thiên nhiên', 'the natural world': 'Thiên nhiên', 'work': 'Công việc', 'work and jobs': 'Công việc', 'communication': 'Giao tiếp', 'giao tiep': 'Giao tiếp', 'colors': 'Màu sắc', 'colours': 'Màu sắc', 'mau sac': 'Màu sắc', 'numbers': '\u0053\u1ed1 \u0111\u1ebfm', 'number': '\u0053\u1ed1 \u0111\u1ebfm', 'so dem': '\u0053\u1ed1 \u0111\u1ebfm', 'society': '\u0058\u00e3 h\u1ed9i', 'other': 'Khác', 'khac': 'Khác' }; return aliases[key] || (String(value || '').trim() || 'Khác') }
 function normalWord(v) { return { ...v, grades: Array.isArray(v.grades) ? v.grades : v.grade ? ['Lớp ' + v.grade] : [], levels: Array.isArray(v.levels) ? v.levels : [v.level], type: v.partOfSpeech || (v.type && v.type !== 'vocabulary' ? v.type : 'noun'), meaningVi: v.meaningVi || v.meaning || 'Bản dịch tiếng Việt đang được bổ sung', ipa: v.ipa || '', topic: canonicalTopic(v.topic), emoji: v.emoji || '📘', imageUrl: safeExternal(v.imageUrl) === '#' ? '' : safeExternal(v.imageUrl), audioUrl: safeAudio(v.audioUrl) === '#' ? '' : safeAudio(v.audioUrl), memoryTip: v.memoryTip || 'Đọc từ, nghĩa và ví dụ thành tiếng để ghi nhớ.', synonym: v.synonym || '', antonym: v.antonym || '' } }
 function wordImageStyle(v) { return v.imageUrl ? ' style="background-image:url(&quot;' + v.imageUrl + '&quot;)"' : '' }
 function wordAudioButton(v, textLabel = 'Phát âm') { return v.audioUrl ? '<button class="vocab-audio" data-vocab-audio="' + v.audioUrl + '">🔊 ' + textLabel + '</button>' : '<button class="vocab-audio" data-vocab-speak="' + esc(v.word) + '">🔊 ' + textLabel + '</button>' }
-function allWords() { const required = ['word', 'meaningVi', 'level']; return (Array.isArray(catalog?.vocabulary) ? catalog.vocabulary : []).filter(v => required.every(key => String(v?.[key] ?? '').trim())).map(normalWord) }
-function filteredWords() { return allWords().filter(v => (vocabLevel === 'all' || v.level === vocabLevel || v.levels.includes(vocabLevel)) && (vocabGrade === 'all' || v.grades.includes('Lớp ' + vocabGrade) || String(v.grade || '') === String(vocabGrade)) && (vocabTopic === 'all' || v.topic === vocabTopic) && (!vocabSearch || [v.word, v.meaningVi, v.definitionEn].join(' ').toLowerCase().includes(vocabSearch.toLowerCase()))) }
+let wordSource, normalizedWords = [];
+function allWords() {
+    if (wordSource !== catalog?.vocabulary) {
+        wordSource = catalog?.vocabulary;
+        normalizedWords = (wordSource || [])
+            .filter(v => ['word', 'meaningVi', 'level'].every(key => String(v?.[key] ?? '').trim()))
+            .map(normalWord);
+    }
+    return normalizedWords;
+}
+function matchesGrade(v) {
+    return vocabGrade === 'all' || v.grades.includes('Lớp ' + vocabGrade) || String(v.grade || '') === vocabGrade;
+}
+function filteredWords() { const query = searchKey(vocabSearch); return allWords().filter(v => (vocabLevel === 'all' || v.level === vocabLevel || v.levels.includes(vocabLevel)) && matchesGrade(v) && (vocabTopic === 'all' || v.topic === vocabTopic) && (!query || searchKey([v.word, v.meaningVi, v.definitionEn].join(' ')).includes(query))) }
 function wordGrades(v) { return v.grades?.length ? ' · ' + v.grades.join(', ') : v.grade ? ' · Lớp ' + v.grade : '' }
 function wordRecord(id) { return (user?.completions || []).find(c => c.item === 'vocab:' + id) || null }
 function wordStatus(id) { const row = wordRecord(id); if (!row) return 'new'; const value = Number(row.score) % 10; return value === 2 ? 'mastered' : value === 1 ? 'unsure' : 'again' }
 function wordStats() { const rows = (user?.completions || []).filter(c => c.item.startsWith('vocab:')); const mastered = rows.filter(c => Number(c.score) % 10 === 2).length; return { studied: rows.length, mastered, review: rows.length - mastered } }
 function modeButtons() { return '<div class="vocab-modes">' + [['grid', '▦', 'Danh sách thẻ'], ['flash', '▣', 'Flashcard'], ['quiz', '✓', 'Kiểm tra nhanh']].map(([id, ic, label]) => '<button class="vocab-mode ' + (vocabMode === id ? 'active' : '') + '" data-vocab-mode="' + id + '"><span>' + ic + '</span>' + label + '</button>').join('') + '</div>' }
-function vocabFilters() { const base = allWords().filter(v => vocabLevel === 'all' || v.level === vocabLevel || v.levels.includes(vocabLevel)), grades = [...new Set(base.flatMap(v => v.grades || []))].map(label => Number(String(label).match(/\d+/)?.[0])).filter(Number.isFinite).sort((a, b) => a - b), topicCounts = base.reduce((counts, v) => (counts[v.topic] = (counts[v.topic] || 0) + 1, counts), {}), topics = Object.keys(topicCounts).sort(); return '<div class="vocab-filter-panel"><label class="lesson-search">⌕<input data-vocab-search type="search" value="' + esc(vocabSearch) + '" placeholder="Tìm từ hoặc nghĩa tiếng Việt..."></label><div class="vocab-filter-label">Cấp độ</div><div class="status-filters">' + [['all', 'Tất cả'], ...catalog.programs.map(x => [x.id, x.name]), ...catalog.levels.map(x => [x.id, x.name])].map(([id, label]) => '<button class="chip ' + (vocabLevel === id ? 'selected' : '') + '" data-vocab-level="' + id + '">' + label + '</button>').join('') + '</div>' + (grades.length ? '<div class="vocab-filter-label">Lớp</div><div class="status-filters">' + [['all', 'Tất cả lớp'], ...grades.map(grade => [String(grade), 'Lớp ' + grade])].map(([id, label]) => '<button class="chip ' + (String(vocabGrade) === id ? 'selected' : '') + '" data-vocab-grade="' + id + '">' + label + '</button>').join('') + '</div>' : '') + '<div class="vocab-filter-label">Chủ đề · số từ</div><div class="status-filters">' + [['all', 'Mọi chủ đề'], ...topics.map(t => [t, t + ' · ' + topicCounts[t]])].map(([id, label]) => '<button class="chip ' + (vocabTopic === id ? 'selected' : '') + '" data-vocab-topic="' + esc(id) + '">' + esc(label) + '</button>').join('') + '</div></div>' }
+function vocabFilters() {
+    const levels = [['all', 'Mọi cấp độ'], ...[...catalog.programs, ...catalog.levels].map(l => [l.id, l.name])];
+    const base = allWords().filter(v => vocabLevel === 'all' || v.level === vocabLevel || v.levels.includes(vocabLevel));
+    const grades = [...new Set(base.flatMap(v => v.grades).map(label => Number(String(label).match(/\d+/)?.[0])).filter(Number.isFinite))].sort((a,b) => a-b);
+    const gradeOptions = [['all', 'Mọi lớp'], ...grades.map(g => [String(g), 'Lớp ' + g])];
+    const counts = new Map();
+    for (const word of base) {
+        if (matchesGrade(word)) counts.set(word.topic, (counts.get(word.topic) || 0) + 1);
+    }
+    const topics = [['all', 'Mọi chủ đề'], ...[...counts.keys()].sort((a,b) => a.localeCompare(b, 'vi')).map(t => [t, t + ' · ' + counts.get(t)])];
+    const select = (key, title, options, selected) => `<label>${title}
+        <select data-word-filter="${key}">${options.map(([id, text]) =>
+            `<option value="${esc(id)}" ${id === selected ? 'selected' : ''}>${esc(text)}</option>`).join('')}</select>
+        </label>`;
+    return `<div class="vocab-filter-panel">
+        <label class="lesson-search">${icon('search')}<input data-vocab-search type="search" value="${esc(vocabSearch)}" aria-label="Tìm từ hoặc nghĩa tiếng Việt" placeholder="Tìm từ hoặc nghĩa tiếng Việt"></label>
+        <div class="word-filters">
+            ${select('level', 'Cấp độ', levels, vocabLevel)}
+            ${grades.length ? select('grade', 'Lớp', gradeOptions, vocabGrade) : ''}
+            ${select('topic', 'Chủ đề', topics, vocabTopic)}
+        </div>
+    </div>`;
+}
 function speakText(text, rate = 0.92) { if (!('speechSynthesis' in window)) { toast('Trình duyệt này chưa hỗ trợ phát âm.'); return } window.speechSynthesis.cancel(); const utterance = new SpeechSynthesisUtterance(text); utterance.lang = 'en-GB'; utterance.rate = rate; window.speechSynthesis.speak(utterance) }
 function vocabGrid(words) {
     const pageSize = 48, pages = Math.ceil(words.length / pageSize), activePage = Math.max(0, Math.min(vocabGridPage, pages - 1)), visible = words.slice(activePage * pageSize, (activePage + 1) * pageSize);
@@ -129,28 +178,135 @@ function flashcardView(words) {
     if (!v) return '<div class="empty">Không có từ trong danh sách.</div>';
     return '<div class="flash-wrap"><div class="flashcard-stage"><div class="flashcard-inner ' + (flashFlipped ? 'is-flipped' : '') + '" data-flip role="button" tabindex="0" aria-label="Lật thẻ từ ' + esc(v.word) + '"><article class="flashcard-face flashcard-front"><div class="flashcard-top"><span class="badge">' + esc(levelName(v.level)) + '</span><span class="flash-topic">' + esc(v.topic) + '</span></div><span class="flash-emoji vocab-word-image"' + wordImageStyle(v) + '>' + esc(v.emoji) + '</span><h2>' + esc(v.word) + '</h2><p class="flash-type">' + esc(partOfSpeechLabel(v.type)) + '</p><div class="flash-ipa">' + esc(v.ipa || 'IPA chưa có; dùng phát âm trình duyệt') + '</div>' + wordAudioButton(v, 'Nghe từ') + '<span class="flip-hint">Bấm thẻ hoặc nhấn Space để lật</span></article><article class="flashcard-face flashcard-back"><span class="slide-word-label">NGHĨA TIẾNG VIỆT</span><h2>' + esc(v.meaningVi) + '</h2><p class="flash-definition">' + esc(v.definitionEn) + '</p><div class="vocab-example"><strong>' + esc(v.exampleEn) + '</strong><span>' + esc(v.exampleVi) + '</span><button class="vocab-audio" data-vocab-speak="' + esc(v.exampleEn) + '">🔊 Nghe câu ví dụ</button></div><p class="memory-tip">💡 ' + esc(v.memoryTip) + (v.synonym ? ' · Gần nghĩa: ' + esc(v.synonym) : '') + (v.antonym ? ' · Trái nghĩa: ' + esc(v.antonym) : '') + '</p><span class="flip-hint">Bấm thẻ hoặc nhấn Space để xem mặt trước</span></article></div></div><div class="flash-progress"><span>Từ ' + (flashIndex + 1) + ' / ' + flashQueue.length + '</span><div class="lesson-progress"><span style="width:' + Math.round((flashIndex / flashQueue.length) * 100) + '%"></span></div></div><div class="flash-ratings"><button class="rate-again" data-rate-word="again">↻ Chưa nhớ</button><button class="rate-unsure" data-rate-word="unsure">? Còn phân vân</button><button class="rate-mastered" data-rate-word="mastered">✓ Đã thuộc · +2 XP</button></div></div>';
 }
-function wordQuizData(words) { const source = allWords(), pool = words.slice().sort(() => Math.random() - .5).slice(0, Math.min(10, words.length)); return pool.map((v, i) => { const wrong = source.filter(x => x.id !== v.id && x.meaningVi !== v.meaningVi).map(x => x.meaningVi).filter((x, j, a) => a.indexOf(x) === j).slice(0, 3); const choices = [v.meaningVi, ...wrong].slice(0, 4), offset = i % choices.length, rotated = [...choices.slice(offset), ...choices.slice(0, offset)]; return { word: v, choices: rotated, correct: rotated.indexOf(v.meaningVi) } }) }
-function wordQuizView() { if (!wordQuiz.length) return '<div class="empty">Cần có từ vựng để bắt đầu kiểm tra.</div>'; if (wordQuizIndex >= wordQuiz.length) { const score = wordQuizResults.filter(Boolean).length; return '<div class="flash-complete panel"><span>🏆</span><h2>Hoàn thành kiểm tra!</h2><p>Bạn trả lời đúng <strong>' + score + ' / ' + wordQuiz.length + '</strong> từ trong ' + esc(vocabTopic === 'all' ? 'bộ từ hiện tại' : canonicalTopic(vocabTopic)) + '.</p><div class="row"><button class="blue-button" data-vocab-mode="quiz">Làm lại</button><button class="secondary" data-vocab-mode="flash">Ôn lại từ</button></div></div>' } const item = wordQuiz[wordQuizIndex], answered = wordQuizChoice !== null; return '<div class="word-quiz-card panel"><div class="flash-progress"><span>Câu ' + (wordQuizIndex + 1) + ' / ' + wordQuiz.length + '</span><div class="lesson-progress"><span style="width:' + Math.round((wordQuizIndex / wordQuiz.length) * 100) + '%"></span></div></div><span class="word-emoji">' + esc(item.word.emoji) + '</span><span class="badge">' + esc(levelName(item.word.level)) + '</span><h2>' + esc(item.word.word) + '</h2><p class="flash-ipa">' + esc(item.word.ipa) + ' · ' + esc(partOfSpeechLabel(item.word.type)) + '</p><p class="quiz-prompt">Chọn nghĩa đúng:</p><div class="word-quiz-choices">' + item.choices.map((choice, i) => '<button class="quiz-choice ' + (answered && i === item.correct ? 'correct' : answered && i === wordQuizChoice ? 'incorrect' : '') + '" data-word-quiz-answer="' + i + '" ' + (answered ? 'disabled' : '') + '>' + esc(choice) + '</button>').join('') + '</div>' + (answered ? '<p class="quiz-feedback ' + (wordQuizChoice === item.correct ? 'right' : 'try-again') + '">' + (wordQuizChoice === item.correct ? 'Chính xác! ' + esc(item.word.definitionEn) : 'Đáp án: ' + esc(item.word.meaningVi) + '. ' + esc(item.word.definitionEn)) + '</p><button class="blue-button" data-word-quiz-next>' + (wordQuizIndex === wordQuiz.length - 1 ? 'Xem kết quả' : 'Tiếp câu') + ' →</button>' : '') + '</div>' }
-function vocabularyPage() { const words = filteredWords(), stats = wordStats(); return pageHead('Từ vựng', 'Học, ôn tập và ghi nhớ từ theo từng lớp, cấp độ Cambridge và chủ đề.') + (isAdmin() ? '<div class="row admin-toolbar"><button class="blue-button" data-action="newvocab">＋ Thêm từ vựng</button></div>' : '') + '<div class="vocab-stats">' + stat('book', 'indigo', 'Tổng số từ đã học', stats.studied, 'từ') + stat('star', 'gold', 'Từ đã thuộc', stats.mastered, 'từ') + stat('flame', 'orange', 'Từ cần ôn lại', stats.review, 'từ') + '</div>' + vocabFilters(words) + modeButtons() + (vocabMode === 'grid' ? vocabGrid(words) : vocabMode === 'flash' ? flashcardView(words) : wordQuizView()) + '<p class="vocab-attribution">Một phần danh sách được tổng hợp từ <a href="https://englishcue.app/datasets/english-vocabulary-by-topic" target="_blank" rel="noopener noreferrer">EnglishCue</a>, giấy phép CC BY 4.0. Vietnamese word meanings: <a href="https://github.com/skypediacode/english-vietnamese-dictionary" target="_blank" rel="noopener noreferrer">Skypedia dictionary</a> (CC BY-SA 4.0).</p>' }
+function wordQuizView() { if (!wordQuiz.length) return '<div class="empty">Chưa đủ từ để kiểm tra. Hãy thử đổi bộ lọc.</div>'; if (wordQuizIndex >= wordQuiz.length) { const score = wordQuizResults.filter(Boolean).length; return '<div class="flash-complete panel"><span>🏆</span><h2>Hoàn thành kiểm tra!</h2><p>Bạn trả lời đúng <strong>' + score + ' / ' + wordQuiz.length + '</strong> từ trong ' + esc(vocabTopic === 'all' ? 'bộ từ hiện tại' : canonicalTopic(vocabTopic)) + '.</p><div class="row"><button class="blue-button" data-vocab-mode="quiz">Làm lại</button>' + (score < wordQuiz.length ? '<button class="secondary" data-review-missed>Ôn ' + (wordQuiz.length - score) + ' từ trả lời sai</button>' : '<button class="secondary" data-vocab-mode="flash">Ôn lại từ</button>') + '</div></div>' } const item = wordQuiz[wordQuizIndex], answered = wordQuizChoice !== null; return '<div class="word-quiz-card panel"><div class="flash-progress"><span>Câu ' + (wordQuizIndex + 1) + ' / ' + wordQuiz.length + '</span><div class="lesson-progress"><span style="width:' + Math.round((wordQuizIndex / wordQuiz.length) * 100) + '%"></span></div></div><span class="word-emoji">' + esc(item.word.emoji) + '</span><span class="badge">' + esc(levelName(item.word.level)) + '</span><h2>' + esc(item.word.word) + '</h2><p class="flash-ipa">' + esc(item.word.ipa) + ' · ' + esc(partOfSpeechLabel(item.word.type)) + '</p><p class="quiz-prompt">Chọn nghĩa đúng:</p><div class="word-quiz-choices">' + item.choices.map((choice, i) => '<button class="quiz-choice ' + (answered && i === item.correct ? 'correct' : answered && i === wordQuizChoice ? 'incorrect' : '') + '" data-word-quiz-answer="' + i + '" ' + (answered ? 'disabled' : '') + '>' + esc(choice) + '</button>').join('') + '</div>' + (answered ? '<p class="quiz-feedback ' + (wordQuizChoice === item.correct ? 'right' : 'try-again') + '">' + (wordQuizChoice === item.correct ? 'Chính xác! ' + esc(item.word.definitionEn) : 'Đáp án: ' + esc(item.word.meaningVi) + '. ' + esc(item.word.definitionEn)) + '</p><button class="blue-button" data-word-quiz-next>' + (wordQuizIndex === wordQuiz.length - 1 ? 'Xem kết quả' : 'Tiếp câu') + ' →</button>' : '') + '</div>' }
+function vocabularyPage() { const words = filteredWords(), stats = wordStats(); return pageHead('Từ vựng', 'Học, ôn tập và ghi nhớ từ theo từng lớp, cấp độ Cambridge và chủ đề.') + (isAdmin() ? '<div class="row admin-toolbar"><button class="blue-button" data-action="newvocab">＋ Thêm từ vựng</button></div>' : '') + '<div class="vocab-stats">' + stat('book', 'indigo', 'Đã học', stats.studied, 'từ') + stat('star', 'gold', 'Đã thuộc', stats.mastered, 'từ') + stat('flame', 'orange', 'Cần ôn', stats.review, 'từ') + '</div>' + vocabFilters() + modeButtons() + (vocabMode === 'grid' ? vocabGrid(words) : vocabMode === 'flash' ? flashcardView(words) : wordQuizView()) + '<p class="vocab-attribution">Một phần danh sách được tổng hợp từ <a href="https://englishcue.app/datasets/english-vocabulary-by-topic" target="_blank" rel="noopener noreferrer">EnglishCue</a>, giấy phép CC BY 4.0. Vietnamese word meanings: <a href="https://github.com/skypediacode/english-vietnamese-dictionary" target="_blank" rel="noopener noreferrer">Skypedia dictionary</a> (CC BY-SA 4.0).</p>' }
 function attendancePage() { let u = current(), done = u.attendance.includes(today()); return pageHead('Điểm danh', 'Ghi nhận ngày học và nhận 5 điểm Ruby mỗi ngày.') + '<div class="panel"><div class="row"><span class="activity-icon yellow">' + icon('calendar') + '</span><div><h3 style="margin:0 0 4px">Điểm danh hôm nay</h3><div class="muted">' + esc(today()) + ' · Chuỗi ' + streak() + ' ngày</div></div></div><div class="modal-actions"><button class="blue-button" data-action="attendance" ' + (done ? 'disabled style="opacity:.6;cursor:default"' : '') + '>' + (done ? 'Đã điểm danh hôm nay' : 'Xác nhận điểm danh') + '</button></div></div><section class="section">' + heading('Lịch sử điểm danh', 'Các ngày bạn đã điểm danh.') + (u.attendance.length ? '<div class="panel">' + u.attendance.map(d => '<div style="padding:10px 0;border-bottom:1px solid #e4eaf4" class="row"><span class="badge done">Có mặt</span>' + esc(d) + '</div>').join('') + '</div>' : '<div class="empty">Chưa có ngày điểm danh.</div>') + '</section>' }
 function rewardsPage() { let u = current(); return pageHead('Đổi quà Ruby', 'Bạn có ' + u.points + ' điểm Ruby. Chọn quà và gửi yêu cầu đổi.') + (isAdmin() ? '<div class="row admin-toolbar"><button class="blue-button" data-action="newreward">＋ Thêm quà</button></div>' : '') + '<div class="reward-grid">' + catalog.rewards.map(r => '<article class="panel reward-card"><span class="activity-icon yellow">' + icon(r.icon) + '</span><h3>' + esc(r.name) + '</h3><p>' + r.cost + ' điểm Ruby</p><button class="secondary" data-redeem="' + r.id + '" ' + (u.points < r.cost ? 'disabled style="opacity:.55;cursor:default"' : '') + '>Đổi quà</button>' + (isAdmin() ? '<div class="row admin-row"><button class="secondary admin-mini" data-edit-reward="' + esc(r.id) + '">Sửa</button><button class="secondary admin-mini" data-delete-reward="' + esc(r.id) + '">Xóa</button></div>' : '') + '</article>').join('') + '</div><section class="section">' + heading('Lịch sử đổi quà', 'Theo dõi trạng thái yêu cầu của bạn.') + (u.redemptions.length ? '<div class="panel">' + u.redemptions.map(r => '<p>' + esc(catalog.rewards.find(x => x.id === r.reward)?.name || r.reward) + ' · ' + esc(r.cost) + ' điểm · <span class="badge">' + statusName(r.status) + '</span></p>').join('') + '</div>' : '<div class="empty">Chưa có yêu cầu đổi quà.</div>') + (isAdmin() && manageData?.redemptions?.length ? '<div class="stack">' + manageData.redemptions.map(r => '<div class="panel list-card"><div><strong>' + esc(r.name || 'Học viên') + '</strong><p>' + esc(catalog.rewards.find(x => x.id === r.reward)?.name || r.reward) + ' · ' + r.cost + ' điểm · ' + statusName(r.status) + '</p></div>' + (r.status === 'pending' ? '<div class="row"><button class="secondary" data-review="' + esc(r.id) + '" data-status="approved">Duyệt</button><button class="secondary" data-review="' + esc(r.id) + '" data-status="rejected">Từ chối</button></div>' : '') + '</div>').join('') + '</div>' : '') + '</section>' }
 function notificationsPage() { return pageHead('Thông báo', 'Cập nhật bài học, hoạt động và tin mới từ Ruby Academy.') + (isAdmin() ? '<div class="row admin-toolbar"><button class="blue-button" data-action="newnotice">＋ Tạo thông báo</button></div>' : '') + (catalog.announcements?.length ? '<div class="stack">' + catalog.announcements.map(n => '<article class="panel notice-card"><div class="row"><span class="activity-icon yellow">' + icon('bell') + '</span><div><h2>' + esc(n.title) + '</h2><small class="muted">' + esc(new Date(n.created || Date.now()).toLocaleDateString('vi-VN')) + '</small></div></div><p>' + esc(n.body) + '</p>' + (isAdmin() ? '<div class="row"><button class="secondary admin-mini" data-edit-notice="' + esc(n.id) + '">Sửa</button><button class="secondary admin-mini" data-delete-notice="' + esc(n.id) + '">Xóa</button></div>' : '') + '</article>').join('') + '</div>' : '<div class="empty">Hiện chưa có thông báo mới.</div>') }
 function settingsPage() { let savedYears = []; try { const parsed = JSON.parse(catalog.settings?.schoolYears || '[]'); if (Array.isArray(parsed)) savedYears = parsed; } catch { } return pageHead('Cài đặt', 'Tùy chỉnh giao diện và tài khoản của bạn.') + '<section class="panel settings-card"><div><h2>Giao diện</h2><p class="muted">Chọn chế độ hiển thị phù hợp.</p></div><div class="row"><button class="' + (themeMode === 'light' ? 'blue-button' : 'secondary') + '" data-theme-set="light">☀ Sáng</button><button class="' + (themeMode === 'dark' ? 'blue-button' : 'secondary') + '" data-theme-set="dark">☾ Tối</button></div></section>' + '<section class="section panel"><h2>Tài khoản</h2><p class="muted">Đổi tên hiển thị và tên đăng nhập để đăng nhập khác nhé.</p><form data-form="profile" class="settings-form">' + field('name', 'Họ tên', 'text', 'value="' + esc(user.name) + '"') + field('username', 'Tên đăng nhập', 'text', 'value="' + esc(user.username) + '" minlength="3" maxlength="40" pattern="[A-Za-z0-9._-]+"') + '<p class="error" role="alert"></p><button class="blue-button">Lưu tài khoản</button></form></section>' + '<section class="section panel"><h2>Lớp học và năm học</h2><p class="muted">' + esc(user.schoolGrade === 'not_attending' ? 'Không đi học' : user.schoolGrade || 'Chưa chọn lớp') + ' &middot; ' + esc(user.schoolYear || 'Không năm học') + '</p><form data-form="academic" class="settings-form">' + academicFields(user.schoolGrade, user.schoolYear) + '<p class="error" role="alert"></p><button class="blue-button">Cập nhật thông tin học tập</button></form></section>' + (isAdmin() ? '<section class="section panel"><h2>Năm học</h2><p class="muted">Quản trị viên có thể thêm các năm học sắp tới cho danh sách lựa chọn.</p><form data-form="schoolyear-add" class="settings-form">' + field('value', 'Năm học (ví dụ: 2027-2028)', 'text', 'pattern="[0-9]{4}-[0-9]{4}" placeholder="2027-2028" required') + '<p class="error" role="alert"></p><button class="blue-button">Thêm năm học</button></form><p class="muted">' + (savedYears.map(esc).join(' &middot; ') || 'Chưa có năm học tự thêm.') + '</p></section>' : '') + (isAdmin() ? '<section class="section"><h2>Cài đặt trang tổng quan</h2><p class="muted">Nội dung chào mừng được hiển thị trên trang Tổng quan cho mọi người.</p><div class="stack">' + [['overviewTitle', 'Tiêu đề tổng quan', catalog.settings?.overviewTitle || 'Mỗi ngày một bước tiến!'], ['overviewDescription', 'Mô tả tổng quan', catalog.settings?.overviewDescription || 'Không gian học tiếng Anh và luyện thi Cambridge dành cho học sinh tiểu học, THCS.']].map(([key, label, value]) => '<form class="panel setting-form" data-form="setting" data-setting-key="' + key + '"><label class="field">' + label + '<input name="value" value="' + esc(value) + '" required></label><button class="secondary">Lưu thay đổi</button></form>').join('') + '</div></section>' : '') }
 function statusName(s) { return ({ pending: 'Chờ duyệt', approved: 'Đã duyệt', rejected: 'Đã từ chối' })[s] || esc(s) }
 function managePage() { if (!manageData) return pageHead('Quản lý trung tâm', 'Đang tải dữ liệu...'); const d = manageData; return pageHead('Quản lý trung tâm', 'Quản lý tài khoản, từ vựng, bài giảng, đề luyện và hoạt động.') + '<div class="row" style="margin-bottom:18px"><button class="blue-button" data-action="newaccount">Thêm tài khoản</button><button class="secondary" data-action="newlesson">Thêm slide bài giảng</button><button class="secondary" data-action="newvocab">Thêm từ vựng</button><button class="secondary" data-action="newtest">Thêm đề luyện</button></div><section class="section">' + heading('Yêu cầu đổi quà', 'Duyệt hoặc từ chối yêu cầu đang chờ.') + '<div class="stack">' + (d.redemptions.map(r => '<div class="panel list-card"><div><h3>' + esc(r.name) + '</h3><p>' + esc(catalog.rewards.find(x => x.id === r.reward)?.name || r.reward) + ' · ' + r.cost + ' điểm · ' + statusName(r.status) + '</p></div>' + (r.status === 'pending' ? '<div class="row"><button class="secondary" data-review="' + esc(r.id) + '" data-status="approved">Duyệt</button><button class="secondary" data-review="' + esc(r.id) + '" data-status="rejected">Từ chối</button></div>' : '') + '</div>').join('') || '<div class="empty">Chưa có yêu cầu.</div>') + '</div></section>' }
-function authPage() { let signup = authMode === 'signup'; let fields = signup ? accountFields() : field('username', 'Tên đăng nhập', 'text', 'autocomplete="username"') + field('password', 'Mật khẩu', 'password', 'autocomplete="current-password"'); return '<main class="auth-shell"><section class="auth-card"><div class="auth-brand">' + logo + '<div><div class="brand-name">Ruby Academy</div><div class="brand-sub">ENGLISH CENTER</div></div></div><span class="eyebrow auth-eyebrow">CỔNG HỌC TẬP RUBY</span><h1>' + (signup ? 'Tạo tài khoản học viên' : 'Đăng nhập để bắt đầu') + '</h1><p class="auth-copy">' + (signup ? 'Tạo tài khoản để vào lớp học, luyện đề và lưu kết quả của bạn.' : 'Vào lớp học, luyện đề và theo dõi tiến độ của bạn.') + '</p><form data-form="' + (signup ? 'signup' : 'login') + '" class="auth-form">' + fields + '<p class="error" role="alert"></p><button class="blue-button auth-submit" type="submit">' + (signup ? 'Tạo tài khoản' : 'Đăng nhập') + '</button></form><p class="auth-switch">' + (signup ? 'Đã có tài khoản? <button data-action="show-login">Đăng nhập</button>' : 'Chưa có tài khoản? <button data-action="show-signup">Đăng ký học viên</button>') + '</p></section><aside class="auth-side"><div class="auth-side-glow"></div><span class="auth-side-label">RUBY LEARNING HUB</span><h2>Học tiếng Anh<br>mỗi ngày một bước tiến.</h2><p>Lộ trình Cambridge, bài luyện tập và kết quả học được lưu trong tài khoản của bạn.</p><div class="auth-pill-row"><span>Starters</span><span>Movers</span><span>Flyers</span><span>KET</span><span>PET</span></div></aside></main>' }
-function contactFab() { return '<button class="contact-fab" data-action="contact" aria-label="Liên hệ và nhận hỗ trợ từ Ruby Academy"><span class="contact-fab-icon">✦</span><span><strong>Liên hệ Ruby</strong><small>Cần hỗ trợ học tập?</small></span><span class="contact-fab-arrow">→</span></button>' }
+const portalBrand = `<div class="portal-brand">${logo}<div><strong><span>Ruby</span> Academy</strong><small>ENGLISH CENTER</small></div></div>`;
+
+function authPage() {
+    const signup = authMode === 'signup';
+    return `<main class="portal">
+        <header class="portal-header">
+            ${portalBrand}
+            <button class="support-link" data-action="contact">${icon('headset')} Liên hệ Ruby</button>
+        </header>
+        <aside class="portal-art">
+            <img src="/ruby-london.webp" width="1122" height="1402" alt="" fetchpriority="high">
+            <div>
+                <h2>Học tiếng Anh<br>cùng <span>Ruby<svg viewBox="0 0 145 16" aria-hidden="true"><path d="M3 12Q59 -6 142 8Q75 5 4 16Z" fill="#ffce37"/></svg></span></h2>
+                <button data-action="explore">${icon('book')} Khám phá lộ trình ${icon('arrow')}</button>
+            </div>
+        </aside>
+        <section class="portal-body ${signup ? 'joining' : ''}">
+            <div class="portal-content">
+                <h1>${signup ? 'Đăng ký học viên' : 'Đăng nhập'}</h1>
+                <p>${signup ? 'Tạo tài khoản để lưu bài học và kết quả luyện tập.' : 'Vào lớp học và tiếp tục hành trình của bạn.'}</p>
+                <form data-form="${authMode}">
+                    ${signup ? field('name', 'Họ và tên', 'text', 'minlength="2" maxlength="80" autocomplete="name" placeholder="Nhập họ và tên"') : ''}
+                    <div class="field">
+                        <label for="portal-user">Tên đăng nhập</label>
+                        <div class="portal-input">${icon('person')}
+                            <input id="portal-user" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Nhập tên đăng nhập" required
+                                ${signup ? 'minlength="3" maxlength="40" pattern="[A-Za-z0-9._\\-]+" aria-describedby="username-help"' : ''}>
+                        </div>
+                        ${signup ? '<small id="username-help">3–40 ký tự, gồm chữ không dấu, số hoặc dấu chấm, gạch dưới, gạch ngang.</small>' : ''}
+                    </div>
+                    <div class="field">
+                        <div class="password-row"><label for="portal-pass">Mật khẩu</label>
+                            ${signup ? '' : '<button type="button" data-action="forgot">Quên mật khẩu?</button>'}
+                        </div>
+                        <div class="portal-input">${icon('lock')}
+                            <input id="portal-pass" name="password" type="password" required
+                                ${signup ? 'autocomplete="new-password" minlength="8" maxlength="128" placeholder="Ít nhất 8 ký tự"' : 'autocomplete="current-password" placeholder="Nhập mật khẩu"'}>
+                            <button type="button" data-action="reveal" aria-label="Hiện mật khẩu">${icon('eye')}</button>
+                        </div>
+                    </div>
+                    ${signup ? '<details><summary>Lớp và năm học (không bắt buộc)</summary>' + academicFields() + '</details>' : ''}
+                    <p class="error" role="alert"></p>
+                    <button class="portal-submit" type="submit">${signup ? 'Tạo tài khoản' : 'Đăng nhập'} ${icon('arrow')}</button>
+                </form>
+                <p class="portal-switch">${signup
+                    ? 'Đã có tài khoản? <button data-action="show-login">Đăng nhập</button>'
+                    : 'Chưa có tài khoản? <button data-action="show-signup">Đăng ký học viên</button>'}</p>
+            </div>
+        </section>
+        <footer>© ${new Date().getFullYear()} Ruby Academy · Trung tâm Ngoại ngữ Ruby</footer>
+    </main>`;
+}
+
+function contact(forgot = false) {
+    modal(forgot ? 'Quên mật khẩu?' : 'Liên hệ Ruby Academy', `
+        ${forgot ? '<p>Hãy nhờ phụ huynh gọi cho trung tâm và cung cấp tên đăng nhập để được hỗ trợ đặt lại mật khẩu. Bạn không cần gửi mật khẩu cũ.</p>' : ''}
+        <p><strong>Trung tâm Ngoại ngữ Ruby</strong><br>138 Điện Biên Phủ, thị trấn Ngãi Giao, Hồ Chí Minh</p>
+        <a class="phone-row" href="tel:0941868537">Ms. Lê Thị Hồng Vân <strong>0941 868 537</strong></a>
+        <a class="phone-row" href="tel:0933630735">Mr. Bùi Mình Viên <strong>0933 630 735</strong></a>`);
+}
+
+function explore(levelId = 'starters') {
+    const level = catalog.levels.find(l => l.id === levelId);
+    const item = samples[levelId];
+    modal('Lộ trình Cambridge', `<div class="preview-levels">${catalog.levels.map(l =>
+        `<button data-preview="${esc(l.id)}" aria-pressed="${l.id === levelId}">${esc(l.name)}</button>`).join('')}</div>
+        <h3>${esc(level.cefr)} · ${esc(level.desc)}</h3><p>${esc(level.format)}</p>
+        <div class="preview-sample" data-sample="${levelId}">
+            <small>HỌC THỬ</small><h3 lang="en">${esc(item.question)}</h3>
+            ${item.options.map((answer, i) => `<button lang="en" data-try="${i}">${String.fromCharCode(65 + i)}. ${esc(answer)}</button>`).join('')}
+            <p role="status"></p>
+        </div>
+        <div class="modal-actions"><button class="blue-button" data-action="show-signup">Đăng ký học viên</button>
+        <button class="secondary" data-action="contact">Liên hệ tư vấn</button></div>`);
+}
+
+function trySample(button) {
+    const box = button.closest('[data-sample]');
+    const item = samples[box.dataset.sample];
+    const right = Number(button.dataset.try) === item.answer;
+    for (const choice of box.querySelectorAll('button')) {
+        choice.disabled = true;
+        if (Number(choice.dataset.try) === item.answer) choice.classList.add('right');
+        else if (choice === button) choice.classList.add('wrong');
+    }
+    box.querySelector('[role=status]').textContent = (right ? 'Chính xác! ' : 'Đáp án đúng là “' + item.options[item.answer] + '”. ') + item.hint;
+}
+
+async function welcome(button) {
+    if (catalog) return;
+    button.disabled = true;
+    button.setAttribute('aria-busy', 'true');
+    try {
+        const data = await api('catalog?view=welcome');
+        if (!user) catalog = data;
+    } finally {
+        button.disabled = false;
+        button.removeAttribute('aria-busy');
+    }
+}
 function academicDue(u) { if (!u?.schoolGrade || u.schoolGrade === 'not_attending' || !u.schoolYear || !u.schoolUpdatedAt) return false; const updated = Date.parse(u.schoolUpdatedAt); return Number.isFinite(updated) && Date.now() - updated >= 365 * 86400000 }
-function render() { if (!catalog) return; if (!user) { $('#app').innerHTML = authPage() + contactFab(); return } if (academicDue(user)) { $('#app').innerHTML = academicUpdatePage(); return } let pages = { overview, lessons: lessonsPage, exams: examsPage, practice: practicePage, vocabulary: vocabularyPage, attendance: attendancePage, rewards: rewardsPage, notifications: notificationsPage, settings: settingsPage, manage: managePage }; if (!pages[page]) page = isAdmin() ? 'manage' : 'overview'; $('#app').innerHTML = '<div class="shell">' + sidebar() + '<div class="workspace">' + topbar() + '<main class="content">' + pages[page]() + (page === 'manage' ? adminUserSection() + archiveHistorySection() + manageExtras() : '') + '</main></div></div>' + contactFab() }
+function render() { if (!user) { $('#app').innerHTML = authPage(); return } if (!catalog) return; if (academicDue(user)) { $('#app').innerHTML = academicUpdatePage(); return } let pages = { overview, lessons: lessonsPage, exams: examsPage, practice: practicePage, vocabulary: vocabularyPage, attendance: attendancePage, rewards: rewardsPage, notifications: notificationsPage, settings: settingsPage, manage: managePage }; if (!pages[page]) page = isAdmin() ? 'manage' : 'overview'; $('#app').innerHTML = '<div class="shell">' + sidebar() + '<div class="workspace">' + topbar() + '<main class="content">' + pages[page]() + (page === 'manage' ? adminUserSection() + archiveHistorySection() + manageExtras() : '') + '</main></div></div>' }
 function attemptHistory() { let a = user?.attempts || []; return a.length ? '<section class="section">' + heading('Lịch sử làm bài', 'Kết quả được lưu trên máy chủ.') + '<div class="panel">' + a.map(x => '<p>' + esc(catalog.tests.find(t => t.id === x.test_id)?.title || levelName(x.test_id)) + ' · ' + x.score + '/' + x.total + ' · ' + esc(new Date(x.created).toLocaleString('vi-VN')) + '</p>').join('') + '</div></section>' : '' }
 function adminUserSection() { const all = manageData?.users || [], tests = manageData?.tests || [], q = adminUserSearch.trim().toLowerCase(), users = all.filter(u => (!q || [u.name, u.username, u.schoolGrade, u.schoolYear].some(x => String(x || '').toLowerCase().includes(q))) && (adminGradeFilter === 'all' || (adminGradeFilter === '__none' ? !u.schoolGrade : u.schoolGrade === adminGradeFilter)) && (adminYearFilter === 'all' || (adminYearFilter === '__none' ? !u.schoolYear : u.schoolYear === adminYearFilter))); const grades = [...new Set(all.map(u => u.schoolGrade).filter(Boolean))].sort((a, b) => (Number(a.match(/\d+/)?.[0]) || 999) - (Number(b.match(/\d+/)?.[0]) || 999) || a.localeCompare(b)), years = [...new Set(all.map(u => u.schoolYear).filter(Boolean))].sort().reverse(); return '<section class="section">' + heading('Qu\u1ea3n l\u00fd t\u00e0i kho\u1ea3n', 'T\u00ecm theo t\u00ean, t\u00e0i kho\u1ea3n, l\u1edbp ho\u1eb7c n\u0103m h\u1ecdc; l\u1ecdc danh s\u00e1ch b\u00ean d\u01b0\u1edbi.') + '<div class="row admin-toolbar"><button class="blue-button" data-action="newaccount">+ T\u1ea1o t\u00e0i kho\u1ea3n</button><input class="admin-search" data-admin-search type="search" value="' + esc(adminUserSearch) + '" placeholder="T\u00ecm t\u00ean, t\u00e0i kho\u1ea3n, l\u1edbp, n\u0103m h\u1ecdc..."><select class="admin-filter" data-admin-grade><option value="all">M\u1ecdi l\u1edbp</option>' + (all.some(u => !u.schoolGrade) ? '<option value="__none" ' + (adminGradeFilter === '__none' ? 'selected' : '') + '>Ch\u01b0a ch\u1ecdn l\u1edbp</option>' : '') + grades.map(x => '<option value="' + esc(x) + '" ' + (x === adminGradeFilter ? 'selected' : '') + '>' + esc(x === 'not_attending' ? 'Kh\u00f4ng \u0111i h\u1ecdc' : x) + '</option>').join('') + '</select><select class="admin-filter" data-admin-year><option value="all">M\u1ecdi n\u0103m h\u1ecdc</option>' + (all.some(u => !u.schoolYear) ? '<option value="__none" ' + (adminYearFilter === '__none' ? 'selected' : '') + '>Kh\u00f4ng n\u0103m h\u1ecdc</option>' : '') + years.map(x => '<option value="' + esc(x) + '" ' + (x === adminYearFilter ? 'selected' : '') + '>' + esc(x) + '</option>').join('') + '</select></div><div class="panel table-wrap"><table><thead><tr><th>H\u1ecd t\u00ean</th><th>T\u00ean \u0111\u0103ng nh\u1eadp</th><th>L\u1edbp</th><th>N\u0103m h\u1ecdc</th><th>Vai tr\u00f2</th><th>\u0110i\u1ec3m</th><th>Tr\u1ea1ng th\u00e1i</th><th>Thao t\u00e1c</th></tr></thead><tbody>' + users.map(u => '<tr><td>' + esc(u.name) + '</td><td>' + esc(u.username) + '</td><td>' + esc(u.schoolGrade === 'not_attending' ? 'Kh\u00f4ng \u0111i h\u1ecdc' : u.schoolGrade || 'Ch\u01b0a ch\u1ecdn') + '</td><td>' + esc(u.schoolYear || 'Kh\u00f4ng n\u0103m h\u1ecdc') + '</td><td>' + (u.role === 'teacher' ? 'Qu\u1ea3n tr\u1ecb vi\u00ean' : 'H\u1ecdc vi\u00ean') + '</td><td>' + Number(u.points || 0) + '</td><td>' + (u.archived_at ? '<span class="badge archived">\u0110\u00e3 l\u01b0u tr\u1eef</span>' : '\u0110ang ho\u1ea1t \u0111\u1ed9ng') + '</td><td><div class="row">' + (u.archived_at ? '<button class="secondary admin-mini" data-restore-user="' + esc(u.id) + '">Kh\u00f4i ph\u1ee5c</button>' : '<button class="secondary admin-mini" data-edit-user="' + esc(u.id) + '">S\u1eeda</button><button class="secondary admin-mini" data-delete-user="' + esc(u.id) + '" ' + (u.id === user.id ? 'disabled' : '') + '>L\u01b0u tr\u1eef</button>') + '</div></td></tr>').join('') + '</tbody></table>' + (users.length ? '' : '<p class="muted">Kh\u00f4ng t\u00ecm th\u1ea5y t\u00e0i kho\u1ea3n ph\u00f9 h\u1ee3p.</p>') + '</div></section><section class="section">' + heading('\u0110\u1ec1 luy\u1ec7n t\u1eadp', 'T\u1ea1o, s\u1eeda ho\u1eb7c x\u00f3a \u0111\u1ec1 do trung t\u00e2m th\u00eam.') + '<div class="row admin-toolbar"><button class="blue-button" data-action="newtest">+ T\u1ea1o \u0111\u1ec1 luy\u1ec7n t\u1eadp</button></div><div class="stack">' + (tests.map(t => '<article class="panel list-card"><div><h3>' + esc(t.title) + '</h3><p>' + esc(levelName(t.level)) + ' &middot; ' + (t.questions?.length || 0) + ' c\u00e2u</p></div><div class="row"><button class="secondary admin-mini" data-edit-test="' + esc(t.id) + '">S\u1eeda</button><button class="secondary admin-mini" data-delete-test="' + esc(t.id) + '">X\u00f3a</button></div></article>').join('') || '<div class="empty">Ch\u01b0a c\u00f3 \u0111\u1ec1 t\u1ef1 t\u1ea1o.</div>') + '</div></section>' }
 function archiveHistorySection() { const old = (manageData?.users || []).filter(u => u.archived_at); return '<section class="section">' + heading('Lịch sử tài khoản đã lưu trữ', 'Tài khoản và dữ liệu học tập được giữ lại. Có thể khôi phục bất cứ lúc nào.') + (old.length ? '<div class="stack">' + old.map(u => '<article class="panel list-card"><div><h3>' + esc(u.name) + '</h3><p>' + esc(u.username) + ' · ' + (u.role === 'teacher' ? 'Quản trị viên' : 'Học viên') + ' · lưu trữ ' + esc(new Date(u.archived_at).toLocaleString('vi-VN')) + '</p></div><button class="secondary" data-restore-user="' + esc(u.id) + '">Khôi phục tài khoản</button></article>').join('') + '</div>' : '<div class="empty">Chưa có tài khoản lưu trữ.</div>') + '</section>' }
 function manageExtras() { return '<section class="section">' + heading('Sao lưu & tài liệu', 'Chỉ tài khoản giáo viên có thể tải dữ liệu hoặc tải tệp bài giảng.') + '<div class="panel row"><a class="secondary" href="/api/backup?format=json" download>Tải JSON</a>' + (catalog.storage === 'supabase' ? '<a class="secondary" href="/api/backup?format=csv" download>Tải điểm CSV</a>' : '') + (catalog.uploadsEnabled || catalog.storage === 'supabase' ? '<button class="secondary" data-action="upload">Thêm tệp PDF / Word / PPT / Ảnh</button>' : '<span class="muted">Đang dùng cơ sở dữ liệu hiện tại. Kết nối Supabase để bật Storage.</span>') + '</div></section>' + ((manageData?.attempts || []).length ? '<section class="section">' + heading('Kết quả làm bài', 'Các lần nộp của học viên.') + '<div class="panel table-wrap"><table><thead><tr><th>Học viên</th><th>Đề</th><th>Điểm</th><th>Thời gian</th></tr></thead><tbody>' + manageData.attempts.map(a => '<tr><td>' + esc(manageData.users.find(u => u.id === a.user_id)?.name) + '</td><td>' + esc(catalog.tests.find(t => t.id === a.test_id)?.title || levelName(a.test_id)) + '</td><td>' + a.score + '/' + a.total + '</td><td>' + esc(new Date(a.created).toLocaleString('vi-VN')) + '</td></tr>').join('') + '</tbody></table></div></section>' : '') }
-function modal(title, body) { $('#modal-root').innerHTML = '<div class="modal-overlay"><section class="modal" role="dialog" aria-modal="true" aria-label="' + esc(title) + '"><div class="modal-head"><h2>' + esc(title) + '</h2><button class="close" data-action="close" aria-label="Đóng">' + icon('close') + '</button></div>' + body + '</section></div>'; $('.modal .close').focus() }
-function closeModal() { $('#modal-root').innerHTML = ''; activeLessonId = null }
+let modalTrigger;
+function modal(title, body) { if (!$('#modal-root').firstChild) modalTrigger = document.activeElement; $('#app').inert = true; $('#modal-root').innerHTML = '<div class="modal-overlay"><section class="modal" role="dialog" aria-modal="true" aria-label="' + esc(title) + '"><div class="modal-head"><h2>' + esc(title) + '</h2><button class="close" data-action="close" aria-label="Đóng">' + icon('close') + '</button></div>' + body + '</section></div>'; $('.modal .close').focus() }
+function closeModal() { const quiz = $('#modal-root form[data-form=quiz]'); if (quiz && modalTrigger?.dataset.quiz === quiz.dataset.level) modalTrigger.textContent = practiceAction(quiz.dataset.level, catalog.levels.some(l => l.id === quiz.dataset.level) ? 'Bắt đầu' : 'Làm bài'); $('#modal-root').innerHTML = ''; $('#app').inert = false; modalTrigger?.focus({preventScroll:true}); modalTrigger = null; activeLessonId = null }
 function field(name, label, type = 'text', extra = '') { return '<label class="field">' + label + '<input name="' + name + '" type="' + type + '" required ' + extra + '></label>' }
 function optionalField(name, label) { return '<label class="field">' + label + '<input name="' + name + '" type="text"></label>' }
-function startVocabMode(mode) { vocabMode = mode; vocabGridPage = 0; flashFlipped = false; flashIndex = 0; wordQuizIndex = 0; wordQuizChoice = null; wordQuizResults = []; flashRetryCounts = {}; const words = filteredWords(); if (mode === 'flash') flashQueue = words.map(v => v.id); if (mode === 'quiz') wordQuiz = wordQuizData(words); }
+function startVocabMode(mode) {
+    vocabMode = mode;
+    vocabGridPage = flashIndex = wordQuizIndex = 0;
+    flashFlipped = false;
+    wordQuizChoice = null;
+    wordQuizResults = [];
+    flashRetryCounts = {};
+    wordQuiz = mode === 'quiz' ? wordQuizData(filteredWords(), allWords()) : [];
+    flashQueue = mode === 'flash' ? filteredWords().map(v => v.id) : [];
+}
 function form(kind, body, button) { modal(({ login: 'Đăng nhập', student: 'Thêm học viên', newaccount: 'Tạo tài khoản', newlesson: 'Thêm slide bài giảng', newvocab: 'Thêm từ vựng', editvocab: 'Sửa từ vựng', edituser: 'Quản lý tài khoản', password: 'Đổi mật khẩu', newreward: 'Thêm phần quà', editreward: 'Sửa phần quà', newnotice: 'Tạo thông báo', editnotice: 'Sửa thông báo', newtest: 'Tạo đề luyện tập', edittest: 'Sửa đề luyện tập', editlesson: 'Sửa bài giảng' })[kind], '<form data-form="' + kind + '">' + body + '<p class="error" role="alert"></p><button class="blue-button" type="submit">' + button + '</button></form>') }
 function editVocabulary(id) { const v = allWords().find(x => x.id === id); if (!v) return; const sel = (name, label, values, current) => '<label class="field">' + label + '<select name="' + name + '">' + values.map(x => '<option ' + (x === current ? 'selected' : '') + '>' + esc(x) + '</option>').join('') + '</select></label>'; form('editvocab', '<input type="hidden" name="id" value="' + esc(v.id) + '">' + sel('level', 'Cấp độ', [...catalog.programs, ...catalog.levels].map(x => x.id), v.level) + field('word', 'Từ tiếng Anh', 'text', 'value="' + esc(v.word) + '"') + '<label class="field">Phiên âm IPA<input name="ipa" type="text" value="' + esc(v.ipa) + '"></label>' + sel('partOfSpeech', 'Loại từ', ['noun', 'verb', 'adjective', 'adverb', 'preposition', 'other'], String(v.type).toLowerCase()) + field('meaningVi', 'Nghĩa tiếng Việt', 'text', 'value="' + esc(v.meaningVi) + '"') + field('topic', 'Chủ đề', 'text', 'value="' + esc(v.topic) + '"') + field('emoji', 'Emoji', 'text', 'value="' + esc(v.emoji) + '"') + '<label class="field">Audio URL<input name="audioUrl" type="url" value="' + esc(v.audioUrl || '') + '"></label><label class="field">Giải thích tiếng Anh<textarea name="definitionEn">' + esc(v.definitionEn || '') + '</textarea></label><label class="field">Ví dụ tiếng Anh<input name="exampleEn" type="text" value="' + esc(v.exampleEn || '') + '"></label><label class="field">Ví dụ tiếng Việt<input name="exampleVi" type="text" value="' + esc(v.exampleVi || '') + '"></label>', 'Lưu từ vựng') }
 function editAccount(id) { const u = manageData?.users.find(x => x.id === id); if (!u) return; form('edituser', '<input type="hidden" name="id" value="' + esc(u.id) + '">' + field('name', 'Họ tên', 'text', 'value="' + esc(u.name) + '"') + field('username', 'Tên đăng nhập', 'text', 'value="' + esc(u.username) + '"') + '<label class="field">Mật khẩu mới (để trống nếu không đổi)<input name="password" type="password" minlength="8"></label><label class="field">Vai trò<select name="role"><option value="student" ' + (u.role === 'student' ? 'selected' : '') + '>Học viên</option><option value="teacher" ' + (u.role === 'teacher' ? 'selected' : '') + '>Quản trị viên</option></select></label>' + academicFields(u.schoolGrade, u.schoolYear) + field('points', 'Điểm Ruby', 'number', 'min="0" value="' + Number(u.points || 0) + '"'), 'Lưu tài khoản') }
@@ -209,10 +365,38 @@ function showLesson(id) {
         '<div class="modal-actions slide-actions"><button class="secondary" data-slide-nav="prev" ' + (activeLessonSlide === 0 ? 'disabled' : '') + '>← Trước</button>' +
         (isLast ? (isAdmin() ? '<button class="blue-button" data-action="close">Đóng xem trước</button>' : '<button class="blue-button" data-complete="' + esc(lesson.id) + '" ' + (!canComplete || has('lesson:' + lesson.id) ? 'disabled' : '') + '>' + (has('lesson:' + lesson.id) ? 'Đã hoàn thành' : canComplete ? 'Hoàn thành · +10 XP' : 'Trả lời đúng để hoàn thành') + '</button>') : '<button class="blue-button" data-slide-nav="next">Tiếp →</button>') + '</div>');
 }
-async function showQuiz(level) { let draft = readDraft(level), q; try { q = await api('quiz/' + level) } catch (e) { if (!draft?.questions) throw e; q = draft.questions } activeQuiz = q; let test = catalog.tests.find(t => t.id === level); modal(test?.title || 'Luyện tập ' + levelName(level), '<form data-form="quiz" data-level="' + level + '"><div class="notice" id="draft-status">' + (isAdmin() ? 'Chế độ xem trước quản trị viên: kết quả chấm thử không lưu vào điểm học viên.' : draft ? 'Đã khôi phục bản nháp trên thiết bị này.' : 'Đáp án được tự động lưu nháp trên thiết bị này.') + '</div>' + q.map((v, i) => '<div class="question">' + (v.audioUrl ? '<strong>Đoạn nghe ' + (i + 1) + '</strong><audio controls preload="metadata" src="' + safeAudio(v.audioUrl) + '"></audio><p class="muted">Nguồn: <a href="' + safeExternal(v.sourceUrl) + '" target="_blank" rel="noopener noreferrer">Tatoeba</a> · ' + esc(v.audioLicense || '') + (v.audioAuthor ? ' · <a href="' + safeExternal(v.audioAttributionUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(v.audioAuthor) + '</a>' : '') + '</p>' : '') + '<strong>' + (i + 1) + '. ' + esc(v.question) + '</strong>' + v.options.map((o, j) => '<label class="option"><input type="radio" name="q' + i + '" value="' + j + '" ' + (draft?.answers?.['q' + i] === String(j) ? 'checked' : '') + ' required> ' + esc(o) + '</label>').join('') + '</div>').join('') + '<p class="error" role="alert"></p><button class="blue-button">' + (isAdmin() ? 'Chấm thử' : 'Nộp bài') + '</button></form>') }
+function showResult(result, questions) {
+    const rows = result.details.map(({correct, chosen}, i) => {
+        const question = questions[i];
+        const answer = index => String.fromCharCode(65 + index) + '. ' + esc(question.options[index]);
+        return `<article class="answer-review ${correct === chosen ? 'right' : 'wrong'}">
+            <strong>Câu ${i + 1} · ${correct === chosen ? 'Đúng' : 'Cần ôn lại'}</strong>
+            <p>${esc(question.question)}</p>
+            ${question.audioUrl ? `<audio controls preload="none" src="${safeAudio(question.audioUrl)}"></audio>` : ''}
+            ${correct !== chosen ? `<div>Bạn chọn <s>${answer(chosen)}</s></div>` : ''}
+            <div>Đáp án đúng <b>${answer(correct)}</b></div>
+        </article>`;
+    });
+    modal('Kết quả luyện tập', `<p class="notice">Bạn trả lời đúng <strong>${result.score}/${result.total}</strong> câu.</p>
+        ${rows.join('')}<button class="blue-button" data-action="close">Hoàn tất</button>`);
+}
+
+async function showQuiz(level) { let draft = readDraft(level), q; try { q = await api('quiz/' + level) } catch (e) { if (!draft?.questions) throw e; q = draft.questions } const changed = draft && JSON.stringify(draft.questions) !== JSON.stringify(q);
+    if (changed) draft = null;
+    activeQuiz = q; let test = catalog.tests.find(t => t.id === level); modal(test?.title || 'Luyện tập ' + levelName(level), '<form data-form="quiz" data-level="' + level + '"><div class="notice" id="draft-status">' + (isAdmin() ? 'Chế độ xem trước quản trị viên: kết quả chấm thử không lưu vào điểm học viên.' : changed ? 'Đề đã thay đổi. Hãy làm lại từ đầu để tránh nhầm đáp án.' : draft ? 'Đã khôi phục bản nháp trên thiết bị này.' : 'Đáp án được tự động lưu nháp trên thiết bị này.') + '</div>' + q.map((v, i) => '<div class="question">' + (v.audioUrl ? '<strong>Đoạn nghe ' + (i + 1) + '</strong><audio controls preload="metadata" src="' + safeAudio(v.audioUrl) + '"></audio><p class="muted">Nguồn: <a href="' + safeExternal(v.sourceUrl) + '" target="_blank" rel="noopener noreferrer">Tatoeba</a> · ' + esc(v.audioLicense || '') + (v.audioAuthor ? ' · <a href="' + safeExternal(v.audioAttributionUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(v.audioAuthor) + '</a>' : '') + '</p>' : '') + '<strong>' + (i + 1) + '. ' + esc(v.question) + '</strong>' + v.options.map((o, j) => '<label class="option"><input type="radio" name="q' + i + '" value="' + j + '" ' + (draft?.answers?.['q' + i] === String(j) ? 'checked' : '') + ' required> ' + esc(o) + '</label>').join('') + '</div>').join('') + '<p class="error" role="alert"></p><button class="blue-button">' + (isAdmin() ? 'Chấm thử' : 'Nộp bài') + '</button></form>') }
+document.addEventListener('change', e => {
+    const key = e.target.dataset.wordFilter;
+    if (!key) return;
+    if (key === 'level') { vocabLevel = e.target.value; vocabGrade = vocabTopic = 'all' }
+    if (key === 'grade') { vocabGrade = e.target.value; vocabTopic = 'all' }
+    if (key === 'topic') vocabTopic = e.target.value;
+    startVocabMode(vocabMode);
+    render();
+    $('[data-word-filter="' + key + '"]')?.focus({ preventScroll: true });
+});
 document.addEventListener('change', e => {
     const f = e.target.closest('form[data-form="quiz"]');
-    if (f && e.target.matches('input[type="radio"]')) { saveDraft(f); const s = $('#draft-status'); if (s) s.textContent = 'Đã lưu nháp trên thiết bị này.' }
+    if (f && e.target.matches('input[type="radio"]')) { const draft = saveDraft(f); const s = $('#draft-status'); if (s) s.textContent = draft.unsaved ? 'Thiết bị không cho phép lưu nháp. Hãy giữ trang này mở.' : 'Đã lưu nháp · ' + Object.keys(draft.answers).length + '/' + activeQuiz.length + ' câu.' }
 });
 document.addEventListener('input', e => { if (e.target.matches('[data-admin-search]')) { adminUserSearch = e.target.value; const cursor = e.target.selectionStart, content = $('.content'); if (content) { content.innerHTML = managePage() + adminUserSection() + archiveHistorySection() + manageExtras(); const input = content.querySelector('[data-admin-search]'); input?.focus(); input?.setSelectionRange(cursor, cursor) } } });
 document.addEventListener('change', e => { if (e.target.matches('[data-admin-grade]')) { adminGradeFilter = e.target.value; render() } else if (e.target.matches('[data-admin-year]')) { adminYearFilter = e.target.value; render() } });
@@ -221,6 +405,14 @@ async function loadManage() { try { manageData = await api('manage'); if (page =
 async function updateAction(kind, data = {}) { if (user) { let r = await api(kind, data); if (r.user) user = r.user; return r } let u = demo; if (kind === 'attendance') { if (!u.attendance.includes(today())) { u.attendance.unshift(today()); u.points += 5 } } else if (kind === 'complete') { if (!has('lesson:' + data.id)) { u.completions.push({ item: 'lesson:' + data.id, score: 1 }); u.points += 10 } } else if (kind === 'grade') { let r = await api('check', data); if (!has('quiz:' + data.level)) { u.completions.push({ item: 'quiz:' + data.level, score: r.result.score }); u.points += 10 } persistDemo(); return r } else if (kind === 'redeem') { let r = catalog.rewards.find(x => x.id === data.id); if (!r || u.points < r.cost) throw Error('Chưa đủ điểm Ruby.'); u.points -= r.cost; u.redemptions.unshift({ id: String(Date.now()), reward: r.id, cost: r.cost, status: 'pending' }) } persistDemo(); return {} }
 document.addEventListener('click', async e => {
     let b = e.target.closest('button,[data-action="menu"],[data-lesson],[data-flip]'); if (!b) { if (menuOpen && !e.target.closest('.profile-wrap')) { menuOpen = false; render() } return } try {
+        if (b.dataset.preview) { explore(b.dataset.preview); return }
+        if (b.hasAttribute('data-try')) { trySample(b); return }
+        if (b.hasAttribute('data-review-missed')) {
+            const missed = wordQuiz.filter((item, i) => !wordQuizResults[i]);
+            startVocabMode('flash');
+            flashQueue = missed.map(item => item.word.id);
+            render(); return;
+        }
         if (b.dataset.editVocab) { editVocabulary(b.dataset.editVocab); return }
         if (b.dataset.deleteVocab) { const v = allWords().find(x => x.id === b.dataset.deleteVocab); if (!confirm('Xóa từ “' + (v?.word || '') + '” khỏi danh sách học?')) return; await api('admin', { action: 'vocab-delete', id: b.dataset.deleteVocab, level: v?.level, word: v?.word }); catalog = await api('catalog'); render(); toast('Đã xóa từ vựng.'); return }
         if (b.dataset.editUser) { editAccount(b.dataset.editUser); return }
@@ -239,17 +431,30 @@ document.addEventListener('click', async e => {
         if (b.dataset.go) { go(b.dataset.go); return }
         if (b.dataset.vocabPage) { const count = filteredWords().length, pages = Math.max(1, Math.ceil(count / 48)); vocabGridPage = Math.max(0, Math.min(pages - 1, vocabGridPage + (b.dataset.vocabPage === 'next' ? 1 : -1))); render(); return }
         if (b.dataset.vocabMode) { startVocabMode(b.dataset.vocabMode); render(); return }
-        if (b.dataset.vocabLevel !== undefined) { vocabLevel = b.dataset.vocabLevel; vocabGrade = 'all'; startVocabMode(vocabMode); render(); return }
-        if (b.dataset.vocabGrade !== undefined) { vocabGrade = b.dataset.vocabGrade; startVocabMode(vocabMode); render(); return }
-        if (b.dataset.vocabTopic !== undefined) { vocabTopic = b.dataset.vocabTopic; startVocabMode(vocabMode); render(); return }
         if (b.dataset.vocabAudio) { try { const player = new Audio(safeAudio(b.dataset.vocabAudio)); await player.play() } catch { toast('Không phát được file âm thanh; thử nút đọc bằng trình duyệt.') } return }
         if (b.dataset.vocabSpeak) { speakText(b.dataset.vocabSpeak, b.hasAttribute('data-slow') ? .75 : .92); return }
         if (b.hasAttribute('data-flip')) { flashFlipped = !flashFlipped; render(); return }
         if (b.dataset.masterWord) { const status = wordStatus(b.dataset.masterWord) === 'mastered' ? 'again' : 'mastered', result = await api('vocab-review', { id: b.dataset.masterWord, status }); if (result.user) user = result.user; render(); toast(status === 'mastered' ? (result.awarded ? 'Đã thuộc! +2 XP' : 'Đã đánh dấu từ đã thuộc.') : 'Đã chuyển từ sang cần ôn lại.'); return }
         if (b.dataset.rateWord) { const id = flashQueue[flashIndex], result = await api('vocab-review', { id, status: b.dataset.rateWord }); if (result.user) user = result.user; if (b.dataset.rateWord === 'again' && (flashRetryCounts[id] || 0) < 1) { flashRetryCounts[id] = (flashRetryCounts[id] || 0) + 1; flashQueue.push(id) } flashIndex++; flashFlipped = false; render(); if (b.dataset.rateWord === 'mastered' && result.awarded) toast('Đã thuộc! +2 XP'); return }
         if (b.dataset.wordQuizAnswer !== undefined) { wordQuizChoice = Number(b.dataset.wordQuizAnswer); render(); return }
-        if (b.hasAttribute('data-word-quiz-next')) { const item = wordQuiz[wordQuizIndex], correct = wordQuizChoice === item.correct; wordQuizResults.push(correct); const result = await api('vocab-review', { id: item.word.id, status: correct ? 'mastered' : 'again' }); if (result.user) user = result.user; wordQuizIndex++; wordQuizChoice = null; render(); return }
-        if (b.dataset.level) { go('lessons', b.dataset.level); return }
+        if (b.hasAttribute('data-word-quiz-next')) {
+            const item = wordQuiz[wordQuizIndex], correct = wordQuizChoice === item.correct;
+            b.disabled = true;
+            try {
+                const result = await api('vocab-review', { id: item.word.id, status: correct ? 'mastered' : 'again' });
+                if (wordQuiz[wordQuizIndex] !== item || !user) return;
+                if (result.user) user = result.user;
+                wordQuizResults.push(correct);
+                wordQuizIndex++; wordQuizChoice = null; render();
+            } finally { b.disabled = false }
+            return;
+        }
+        if (b.dataset.level) {
+            const id = b.dataset.level;
+            lessonSearch = ''; lessonStatusFilter = 'all';
+            go(catalog.lessons.some(l => l.level === id) ? 'lessons' : 'practice', id);
+            return;
+        }
         if (b.dataset.filter) { filter = b.dataset.filter; render(); return }
         if (b.dataset.lessonStatus) { lessonStatusFilter = b.dataset.lessonStatus; render(); return }
         if (b.dataset.slideNav) { activeLessonSlide = Math.max(0, Math.min(lessonSlides(catalog.lessons.find(x => x.id === activeLessonId)).length - 1, activeLessonSlide + (b.dataset.slideNav === 'next' ? 1 : -1))); showLesson(activeLessonId); return }
@@ -265,12 +470,29 @@ document.addEventListener('click', async e => {
             case 'menu': $('.sidebar').classList.toggle('open'); $('.sidebar-backdrop').classList.toggle('open'); break;
             case 'profile': menuOpen = !menuOpen; render(); break;
             case 'close': closeModal(); break;
-            case 'contact': modal('Liên hệ Ruby Academy', '<p><strong>Trung tâm Ngoại ngữ Ruby</strong><br>138 Điện Biên Phủ, thị trấn Ngãi Giao, Hồ Chí Minh</p><p>Ms. Lê Thị Hồng Vân · <a href="tel:0941868537">0941 868 537</a><br>Mr. Bùi Mình Viên · <a href="tel:0933630735">0933 630 735</a></p>'); break;
-            case 'show-signup': authMode = 'signup'; render(); break;
-            case 'show-login': authMode = 'login'; render(); break;
+            case 'contact': contact(); break;
+            case 'forgot': contact(true); break;
+            case 'reveal': {
+                const input = $('#portal-pass'), show = input.type === 'password';
+                input.type = show ? 'text' : 'password';
+                b.setAttribute('aria-label', show ? 'Ẩn mật khẩu' : 'Hiện mật khẩu');
+                b.innerHTML = icon(show ? 'hide' : 'eye');
+                break;
+            }
+            case 'explore':
+                await welcome(b);
+                if (b.isConnected && !user) explore();
+                break;
+            case 'show-signup':
+                await welcome(b);
+                if (!b.isConnected || user) break;
+                closeModal();
+                authMode = 'signup'; render(); window.scrollTo(0, 0); break;
+            case 'show-login': authMode = 'login'; render(); window.scrollTo(0, 0); break;
+            case 'retry': init(); break;
             case 'login': menuOpen = false; render(); login(); break;
             case 'password': menuOpen = false; render(); form('password', field('current', 'Mật khẩu hiện tại', 'password', 'autocomplete="current-password"') + field('password', 'Mật khẩu mới', 'password', 'minlength="8" autocomplete="new-password"'), 'Đổi mật khẩu'); break;
-            case 'logout': await api('logout', {}); user = null; manageData = null; page = 'login'; render(); toast('Đã đăng xuất.'); break;
+            case 'logout': await api('logout', {}); await enterPortal(null); toast('Đã đăng xuất.'); break;
             case 'reset': menuOpen = false; demo = demoSeed(); persistDemo(); render(); toast('Đã đặt lại dữ liệu mẫu.'); break;
             case 'attendance': await updateAction('attendance'); render(); toast('Đã điểm danh hôm nay.'); break;
             case 'student': form('student', accountFields(), 'Tạo học viên'); break;
@@ -293,8 +515,19 @@ document.addEventListener('submit', async e => {
         if (kind === 'schoolyear-add') { const value = String(b.value || '').trim(), years = JSON.parse(catalog.settings?.schoolYears || '[]'); if (!/^[0-9]{4}-[0-9]{4}$/.test(value) || Number(value.slice(5)) !== Number(value.slice(0, 4)) + 1) throw Error('Nhập năm theo dạng 2027-2028.'); if (!years.includes(value)) years.push(value); await api('admin', { action: 'settings-save', key: 'schoolYears', value: JSON.stringify(years) }); catalog = await api('catalog'); render(); toast('Đã thêm năm học ' + value + '.') }
         if (kind === 'profile') { const r = await api('profile', b); user = r.user; render(); toast('Đã lưu tài khoản.') }
         if (kind === 'academic') { let r = await api('academic', b); user = r.user; if (page === 'login') page = isAdmin() ? 'manage' : 'overview'; render(); toast('Thông tin lớp và năm học đã được cập nhật.') }
-        if (kind === 'login') { let r = await api('login', b); user = r.user; go(isAdmin() ? 'manage' : 'overview'); toast('Đăng nhập thành công.') }
-        else if (kind === 'signup') { let r = await api('signup', b); user = r.user; page = 'overview'; render(); toast('Tài khoản đã được tạo. Chào mừng bạn đến Ruby Academy.') }
+        if (kind === 'login' || kind === 'signup') {
+            f.setAttribute('aria-busy', 'true');
+            const modeButton = $('.portal-switch button');
+            if (modeButton) modeButton.disabled = true;
+            try {
+                const result = await api(kind, b);
+                await enterPortal(result.user);
+                if (kind === 'signup') toast('Chào mừng bạn đến Ruby Academy!');
+            } finally {
+                f.removeAttribute('aria-busy');
+                if (modeButton) modeButton.disabled = false;
+            }
+        }
         else if (kind === 'student') { await api('students', b); closeModal(); await loadManage(); toast('Đã tạo tài khoản học viên.') }
         else if (kind === 'newaccount') { await api('admin', { ...b, action: 'user-create' }); closeModal(); await loadManage(); toast('Đã tạo tài khoản.') }
         else if (kind === 'newtest') { await api('tests', b); catalog = await api('catalog'); closeModal(); await loadManage(); toast('Đã tạo đề luyện tập.') }
@@ -328,9 +561,17 @@ document.addEventListener('submit', async e => {
             for (const file of picked) await uploadLessonFile(b.id, file);
             catalog = await api('catalog'); closeModal(); render(); toast('Đã cập nhật bài giảng.');
         }
-        else if (kind === 'edituser') { const self = b.id === user.id, changedPassword = !!b.password; await api('admin', { ...b, action: 'user-save' }); closeModal(); if (self && changedPassword) { await api('logout', {}); user = null; manageData = null; page = 'login'; render(); toast('Mật khẩu đã đổi. Đăng nhập lại bằng mật khẩu mới.') } else { await loadManage(); toast('Đã cập nhật tài khoản.') } }
-        else if (kind === 'password') { await api('password', b); user = null; manageData = null; page = 'login'; render(); toast('Đã đổi mật khẩu. Vui lòng đăng nhập lại.') }
-        else if (kind === 'quiz') { let level = f.dataset.level, draft = readDraft(level) || saveDraft(f), answers = Object.keys(b).filter(k => k.startsWith('q')).sort((a, c) => Number(a.slice(1)) - Number(c.slice(1))).map(k => Number(b[k])); let r = isAdmin() ? await api('check', { level, answers }) : await updateAction('grade', { level, answers, attemptId: draft?.attemptId }); clearDraft(level); render(); modal('Kết quả luyện tập', '<p class="notice">Bạn trả lời đúng <strong>' + r.result.score + '/' + r.result.total + '</strong> câu.</p>' + r.result.details.map((d, i) => '<p>Câu ' + (i + 1) + ' · ' + (d.correct === d.chosen ? 'Đúng' : 'Sai') + ' · Đáp án ' + String.fromCharCode(65 + d.correct) + '</p>').join('') + '<button class="blue-button" data-action="close">Hoàn tất</button>') }
+        else if (kind === 'edituser') { const self = b.id === user.id, changedPassword = !!b.password; await api('admin', { ...b, action: 'user-save' }); closeModal(); if (self && changedPassword) { await api('logout', {}); await enterPortal(null); toast('Mật khẩu đã đổi. Đăng nhập lại bằng mật khẩu mới.') } else { await loadManage(); toast('Đã cập nhật tài khoản.') } }
+        else if (kind === 'password') { await api('password', b); await enterPortal(null); toast('Đã đổi mật khẩu. Vui lòng đăng nhập lại.') }
+        else if (kind === 'quiz') {
+            const level = f.dataset.level, draft = saveDraft(f);
+            const answers = draft.questions.map((_, i) => Number(b['q' + i]));
+            const r = isAdmin() ? await api('check', { level, answers }) : await updateAction('grade', { level, answers, attemptId: draft.attemptId });
+            clearDraft(level);
+            render();
+            if (f.isConnected) showResult(r.result, draft.questions);
+            else toast('Đã chấm bài. Kết quả ' + r.result.score + '/' + r.result.total + '.');
+        }
     } catch (ex) { if (err) err.textContent = ex.message; else toast(ex.message) } finally { if (submit) submit.disabled = false }
 });
 function openEditLesson(id) {
@@ -350,7 +591,46 @@ async function uploadLessonFile(lessonId, file) {
     if (!r.ok) throw Error(v.error || 'Không thể tải tệp ' + (file.name || ''));
     return v;
 }
-document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeModal(); $('.sidebar')?.classList.remove('open'); $('.sidebar-backdrop')?.classList.remove('open'); if (menuOpen) { menuOpen = false; render() } return } if (activeLessonId && $('#modal-root .slide-content, #modal-root .mini-quiz, #modal-root .slide-file-view, #modal-root .doc-card')) { const slides = lessonSlides(catalog.lessons.find(x => x.id === activeLessonId)); if (e.key === 'ArrowRight' && activeLessonSlide < slides.length - 1) { activeLessonSlide++; showLesson(activeLessonId) } else if (e.key === 'ArrowLeft' && activeLessonSlide > 0) { activeLessonSlide--; showLesson(activeLessonId) } return } if (page === 'vocabulary' && vocabMode === 'flash' && !e.target.closest?.('input,textarea,select,button')) { if (e.code === 'Space') { e.preventDefault(); flashFlipped = !flashFlipped; render() } else if (e.key === 'ArrowRight' && flashIndex < flashQueue.length) { flashIndex++; flashFlipped = false; render() } else if (e.key === 'ArrowLeft' && flashIndex > 0) { flashIndex--; flashFlipped = false; render() } } });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeModal(); $('.sidebar')?.classList.remove('open'); $('.sidebar-backdrop')?.classList.remove('open'); if (menuOpen) { menuOpen = false; render() } return } if (activeLessonId && $('#modal-root .slide-content, #modal-root .mini-quiz, #modal-root .slide-file-view, #modal-root .doc-card')) { const slides = lessonSlides(catalog.lessons.find(x => x.id === activeLessonId)); if (e.key === 'ArrowRight' && activeLessonSlide < slides.length - 1) { activeLessonSlide++; showLesson(activeLessonId) } else if (e.key === 'ArrowLeft' && activeLessonSlide > 0) { activeLessonSlide--; showLesson(activeLessonId) } return } if (!$('#modal-root').firstChild && page === 'vocabulary' && vocabMode === 'flash' && !e.target.closest?.('input,textarea,select,button')) { if (e.code === 'Space') { e.preventDefault(); flashFlipped = !flashFlipped; render() } else if (e.key === 'ArrowRight' && flashIndex < flashQueue.length) { flashIndex++; flashFlipped = false; render() } else if (e.key === 'ArrowLeft' && flashIndex > 0) { flashIndex--; flashFlipped = false; render() } } });
 $('#modal-root').addEventListener('click', e => { if (e.target.classList.contains('modal-overlay')) closeModal() });
-async function init() { try { applyTheme(); let [c, m] = await Promise.all([api('catalog'), api('me')]); catalog = c; user = m.user; page = user ? (isAdmin() ? 'manage' : 'overview') : 'login'; render(); if (page === 'manage') loadManage() } catch (e) { $('#app').innerHTML = '<main class="content"><h1>Ruby Academy</h1><p>Không thể kết nối máy chủ. Vui lòng tải lại trang.</p></main>' } }
+function statusPage(message, retry = false) {
+    $('#app').innerHTML = `<main class="portal-status" role="status">${portalBrand}
+        <p>${esc(message)}</p>${retry ? '<button class="blue-button" data-action="retry">Thử lại</button><button data-action="contact">Liên hệ Ruby</button>' : ''}</main>`;
+}
+
+async function enterPortal(account) {
+    closeModal();
+    user = account;
+    authMode = 'login';
+    if (!user) {
+        page = 'login';
+        catalog = manageData = wordSource = null;
+        menuOpen = false;
+        activeQuizAnswers = {};
+        activeQuiz = []; wordQuiz = []; normalizedWords = []; flashQueue = [];
+        adminUserSearch = lessonSearch = vocabSearch = '';
+        adminGradeFilter = adminYearFilter = vocabTopic = vocabGrade = vocabLevel = lessonStatusFilter = 'all';
+        startVocabMode('grid');
+        render();
+        return;
+    }
+    statusPage('Đang tải nội dung học tập…');
+    try {
+        catalog = await api('catalog');
+        go(isAdmin() ? 'manage' : 'overview');
+    } catch {
+        statusPage('Chưa tải được nội dung học tập. Hãy kiểm tra kết nối và thử lại.', true);
+    }
+}
+
+async function init() {
+    applyTheme();
+    statusPage('Đang mở Ruby Academy…');
+    try {
+        const session = await api('me');
+        await enterPortal(session.user);
+    } catch {
+        statusPage('Chưa kết nối được với Ruby Academy. Hãy kiểm tra kết nối và thử lại.', true);
+    }
+}
 init();

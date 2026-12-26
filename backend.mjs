@@ -111,6 +111,10 @@ export async function api(request,env) {
   const path=url.pathname;
   if(request.method==='GET') {
    if(path==='/api/catalog') {
+    if(url.searchParams.get('view')==='welcome'){
+     const years=await one(db,"SELECT value FROM site_settings WHERE key='schoolYears'");
+     return json({levels,settings:{schoolYears:years?.value||'[]'}});
+    }
     const split=splitLearningContent(await all(db,'SELECT * FROM lessons ORDER BY rowid'));
     const [rewardOverrides,notices,settingsRows,files]=await Promise.all([all(db,'SELECT * FROM reward_overrides'),all(db,'SELECT * FROM announcements WHERE active=1 ORDER BY created DESC'),all(db,'SELECT key,value FROM site_settings'),all(db,'SELECT id,lesson_id,title,mime FROM lesson_files ORDER BY rowid')]);
     const settings=Object.fromEntries(settingsRows.map(s=>[s.key,s.value]));

@@ -58,6 +58,10 @@ async function call(path,data,cookie){
 try{
  const newStudent=await call('signup',{name:'New Student',username:'newstudent',password:'password123'});
  assert.equal(newStudent.status,201);assert.equal(newStudent.body.user.role,'student');assert.ok(newStudent.cookie);
+ const welcome=(await call('catalog?view=welcome')).body;
+ assert.equal(welcome.levels.length,5);
+ assert.deepEqual(Object.keys(welcome.settings),['schoolYears']);
+ assert.ok(!('vocabulary' in welcome));
  const imported=(await call('catalog')).body.tests.find(t=>t.audioCount);
  assert.ok(imported&&imported.size>=1);
  const importedQuestions=(await call('quiz/'+imported.id)).body;

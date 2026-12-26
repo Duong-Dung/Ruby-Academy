@@ -30,7 +30,7 @@ const FILES={
 };
 const code=process.env.RUBY_SETUP_CODE||randomBytes(18).toString('hex');
 const env={...process.env,DB,FILES,RUBY_SETUP_CODE:code};
-const files={'/':['index.html','text/html; charset=utf-8'],'/style.css':['style.css','text/css; charset=utf-8'],'/app.js':['app.js','text/javascript; charset=utf-8'],'/hero.svg':['hero.svg','image/svg+xml'],'/ruby-mark.svg':['ruby-mark.svg','image/svg+xml']};
+import {assets as files} from './assets.mjs';
 const port=Number(process.env.PORT||3000),host=process.env.HOST||'127.0.0.1';
 createServer(async(req,res)=>{
  try{
@@ -47,6 +47,7 @@ createServer(async(req,res)=>{
   const audioMatch=url.pathname.match(/^\/audio\/tatoeba-(\d+)\.mp3$/);
   if(audioMatch){const audioPath=join(root,'public','audio','tatoeba-'+audioMatch[1]+'.mp3');if(!existsSync(audioPath)){res.writeHead(404);res.end('Not found');return}const audio=readFileSync(audioPath);res.writeHead(200,{'content-type':'audio/mpeg','x-content-type-options':'nosniff','cache-control':'public, max-age=86400'});res.end(audio);return}
   const f=files[url.pathname];if(!f){res.writeHead(404);res.end('Not found');return}
+  if(f[1]==='image/webp'||f[1]==='font/woff2')res.setHeader('cache-control','public, max-age=86400');
   res.writeHead(200,{'content-type':f[1],'x-content-type-options':'nosniff'});res.end(readFileSync(join(root,'public',f[0])));
  }catch(e){res.writeHead(500);res.end('Server error')}
 }).listen(port,host,()=>{

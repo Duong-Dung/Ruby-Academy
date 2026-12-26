@@ -129,6 +129,10 @@ export async function supabaseApi(request,env) {
   if(request.method==='GET'){
    if(path==='/api/me')return json({user:u?await profile(db,u):null,setupMode:'code',setupAvailable:!!env.RUBY_SETUP_CODE&&!(await db.first('ruby_profiles',{role:'eq.teacher'})),storage:'supabase'});
    if(path==='/api/catalog'){
+    if(url.searchParams.get('view')==='welcome'){
+     const years=await db.first('ruby_site_settings',{select:'value',key:'eq.schoolYears'});
+     return json({levels,settings:{schoolYears:years?.value||'[]'}});
+    }
     const [ls,ts,files]=await Promise.all([all(db,'ruby_lessons'),all(db,'ruby_tests'),all(db,'ruby_files')]);
     const split=splitLearningContent(ls);
     const [rewardOverrides,notices,settingsRows]=await Promise.all([all(db,'ruby_reward_overrides'),all(db,'ruby_announcements',{active:'eq.true',order:'created.desc'}),all(db,'ruby_site_settings')]);

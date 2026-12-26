@@ -1,5 +1,11 @@
 # Ruby Academy
 
+Trước khi đăng nhập, học viên có thể chọn **Khám phá lộ trình** để thử một câu hỏi ở mỗi cấp độ từ Starters đến PET. Các câu này không tính điểm. Mục **Quên mật khẩu?** hiển thị số liên hệ của trung tâm để phụ huynh nhờ hỗ trợ.
+
+Trang đăng nhập kiểm tra phiên qua `/api/me`. Phần đăng ký và học thử chỉ tải cấp độ và năm học qua `/api/catalog?view=welcome`. Sau khi đăng nhập, ứng dụng tải danh mục đầy đủ. Danh sách tệp tĩnh dùng chung cho máy chủ Node và Worker nằm trong `assets.mjs`.
+
+Trong **Từ vựng**, có thể tìm tiếng Việt không dấu, lọc theo cấp độ, lớp và chủ đề, rồi ôn riêng các từ trả lời sai bằng flashcard. Trong **Luyện đề**, nút **Tiếp tục** cho biết số câu đã trả lời trên thiết bị hiện tại. Khi nộp bài, học viên có thể đối chiếu từng câu với đáp án đúng.
+
 Đăng nhập và đăng ký học viên bằng tên đăng nhập/mật khẩu hoạt động trên cả SQLite lẫn Supabase. Google OAuth đã được gỡ khỏi ứng dụng.
 
 Khu học tập có bài giảng chia theo slide và mục từ vựng với từ loại, nghĩa tiếng Việt, định nghĩa tiếng Anh cùng ví dụ song ngữ. Giáo viên thêm bài giảng và từ mới trong **Quản trị trung tâm**. Định nghĩa mẫu được viết riêng cho Ruby Academy.
