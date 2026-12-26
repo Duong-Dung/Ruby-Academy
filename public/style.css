@@ -309,3 +309,150 @@ body:has(.modal-overlay) {overflow: hidden}
   .confetti-layer {display: none}
   .flashcard-inner,.sidebar,.portal button {transition: none}
 }
+
+/* Grade library and classroom slides */
+.class-tools {display:grid;grid-template-columns:minmax(190px,2fr) repeat(3,minmax(120px,1fr));gap:10px;margin:18px 0}
+.class-tools svg,.lesson-cta svg,.class-cover svg,.unit-slide svg {width:20px;height:20px}
+.class-tools select {min-width:0;border:1px solid var(--line);border-radius:12px;background:white;color:var(--navy);padding:10px;font-weight:700;font-size:14px}
+.class-tools input {min-width:0}
+.lesson-search:focus-within {box-shadow:0 0 0 3px #88acff}
+.class-covers,.unit-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:18px 0}
+.grade-art {background:#d3e6fc url(/grades.webp) var(--x) var(--y) / 300% 300% no-repeat;aspect-ratio:1;width:100%}
+.class-cover {display:grid;grid-template-columns:1fr auto;overflow:hidden;padding:0;align-items:center;text-align:left;color:var(--navy)}
+.class-cover .grade-art {grid-column:1/-1;aspect-ratio:1.9;position:relative;background:none;overflow:hidden}
+.class-cover .grade-art:before {content:"";position:absolute;left:0;top:-27%;width:100%;aspect-ratio:1;background:url(/grades.webp) var(--x) var(--y) / 300% 300% no-repeat}
+.class-cover span {padding:13px 18px}
+.class-cover strong,.unit-title h3 {display:block;font-size:21px;font-weight:900;line-height:1.25}
+.class-cover small,.unit-title small,.unit-meta {font-size:13px;color:#566b8b;font-weight:700}
+.class-cover svg {margin-right:17px;color:var(--blue)}
+.class-cover:hover,.unit-card:hover {border-color:#91ace1;box-shadow:0 6px 20px #17315c10}
+.class-intro {display:flex;align-items:center;gap:24px;overflow:hidden;padding:0 16px 0 0}
+.class-intro .grade-art {width:160px;flex-shrink:0}
+.class-intro>div:last-child {padding:15px 0}
+.class-intro h2 {font-size:26px;letter-spacing:-.6px;margin:6px 0}
+.class-intro p {margin:3px 0;color:var(--muted)}
+.back-grades {padding:0;color:var(--blue);font-size:14px;font-weight:800}
+.class-intro a {font-size:14px}
+.unit-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+.unit-card {padding:20px;display:flex;flex-direction:column}
+.unit-title {display:flex;gap:14px;align-items:center}
+.unit-title h3 {margin:4px 0 0;letter-spacing:-.4px}
+.unit-icon {border-radius:15px;background:#fff4d9;width:60px;height:60px;flex-shrink:0;display:grid;place-items:center;font-size:32px}
+.unit-card p {margin:15px 0;line-height:1.55;flex:1}
+.unit-meta {display:flex;justify-content:space-between;flex-wrap:wrap;margin-bottom:9px}
+.unit-meta span {color:#946113}
+.unit-card .lesson-cta {display:flex;align-items:center}
+.modal:has(.unit-slide),.modal:has(.mini-quiz) {width:min(840px,100%)}
+.modal:has(.slide-actions) .lesson-modal-head {margin:0 0 10px;gap:8px;flex-wrap:wrap}
+.expand-slide {margin-left:auto;font-weight:800;color:var(--blue);padding:5px}
+.modal.presenting {width:100%;height:100%;max-height:none;padding:clamp(16px,3vw,52px);display:flex;flex-direction:column;gap:8px}
+.presenting .unit-slide {flex:1;min-height:fit-content;font-size:clamp(20px,2.2vw,34px)}
+.presenting .mini-question :is(h3,button,p) {font-size:clamp(17px,1.65vw,26px)}
+.presenting .slide-actions {margin-top:auto;padding-top:15px}
+.unit-slide {padding:clamp(18px,3vw,38px);border-radius:20px;background:linear-gradient(120deg,#eef6ff,#f6f4ff);min-height:330px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;color:#173569;font-size:19px;line-height:1.5;overflow-wrap:anywhere}
+.unit-cover {display:grid;grid-template-columns:38% minmax(0,1fr);gap:5%;align-items:center}
+.unit-cover .grade-art {border-radius:18px}
+.unit-label {color:#334fb1;font-size:.78em;font-weight:900;text-transform:uppercase;letter-spacing:.06em}
+.unit-slide h3 {font-size:1.6em;line-height:1.24;letter-spacing:-.025em;margin:10px 0 16px}
+.unit-slide p {margin:0 0 16px}
+.unit-slide .unit-task {font-size:1.15em}
+.unit-slide summary {color:var(--blue);font-weight:800;cursor:pointer}
+.unit-slide details p {margin:12px 0}
+.listen-line,.unit-tip,.term-list button,.role-line {display:flex;align-items:center;gap:12px;border-radius:13px;padding:12px 17px;background:white;text-align:left}
+.listen-line {font-weight:800;font-size:.9em;color:#224eb2}
+.unit-tip {margin-top:20px;background:#fff2ce;color:#684712;font-size:.92em}
+.role-line,.term-list,.term-list button {width:100%}
+.role-line,.term-list button {margin-bottom:10px;border:1px solid #dbe4f3}
+.unit-slide button:hover {box-shadow:0 0 0 2px #8aa6eb}
+.role-line strong {background:#e4edff;border-radius:50%;width:2em;height:2em;display:grid;place-items:center;flex-shrink:0}
+.role-line:nth-of-type(2) strong {background:#ffead6}
+.role-line span {font-weight:700}
+.term-list button {display:grid;grid-template-columns:1fr 1fr auto}
+.term-list strong {font-size:1.12em}
+.unit-slide svg {margin-left:auto}
+.quiz-choice {overflow-wrap:anywhere}
+html[data-theme=dark] :is(.unit-title small,.unit-meta,.unit-meta span,.class-cover small,.class-intro p,.back-grades,.expand-slide,.class-intro a,.class-cover svg) {color:#c3d6f5}
+html[data-theme=dark] .unit-slide {background:#26364e;color:#eff5ff}
+html[data-theme=dark] :is(.unit-label,.unit-slide summary,.quiz-feedback.right,.quiz-feedback.try-again) {color:#b5d5ff}
+html[data-theme=dark] :is(.role-line,.term-list button,.quiz-intro,.notice) {color:#173569}
+html[data-theme=dark] .quiz-intro p {color:#45516a}
+@media(max-width:1100px){
+ .class-tools {grid-template-columns:repeat(3,minmax(0,1fr))}
+ .class-tools .lesson-search {grid-column:1/-1}
+ .class-covers {gap:12px}
+ .class-cover span {padding:10px 12px}
+}
+@media(max-width:700px){
+ .unit-grid {grid-template-columns:minmax(0,1fr);gap:12px}
+ .class-covers {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .class-cover .grade-art {aspect-ratio:1.35}
+ .class-cover svg {display:none}
+ .class-cover strong {font-size:18px}
+ .class-cover small {font-size:11px}
+ .class-intro {gap:12px;padding:10px}
+ .class-intro .grade-art {width:30%;border-radius:12px}
+ .class-intro h2 {font-size:19px;margin:3px 0}
+ .class-intro p,.class-intro a,.back-grades {font-size:13px}
+ .class-intro>div:last-child {padding:0}
+ .unit-card {padding:16px}
+ .unit-title h3 {font-size:19px}
+ .unit-title small {font-size:12px}
+ .unit-icon {width:48px;height:48px;font-size:26px}
+ .class-tools {gap:7px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .class-tools select {font-size:14px;padding:9px 6px}
+ .class-tools select:last-child {grid-column:1/-1}
+ .modal-overlay:has(.slide-actions) {padding:8px}
+ .modal:has(.slide-actions) {padding:14px;max-height:96svh}
+ .modal:has(.slide-actions) .modal-head {margin-bottom:10px}
+ .modal:has(.slide-actions) .modal-head h2 {font-size:20px}
+ .unit-slide,.presenting .unit-slide {font-size:16px;min-height:280px;padding:15px}
+ .unit-cover {display:flex;gap:14px}
+ .unit-cover .grade-art {width:min(54%,180px);align-self:center}
+ .unit-slide h3 {font-size:1.35em}
+ .role-line,.term-list button {padding:10px;gap:8px}
+ .term-list button {grid-template-columns:minmax(0,1fr) auto}
+ .term-list button span {grid-area:2/1}
+ .term-list button svg {grid-area:1/2/3/3}
+ .slide-actions {gap:6px}
+ .slide-actions button {font-size:13px;padding:10px}
+ .slide-actions button:last-child {flex:1}
+ .lesson-modal-head .badge {font-size:11px}
+ .expand-slide {font-size:12px}
+}
+
+
+/* Keep labels legible across the dashboard, flashcards and practice views. */
+.unit-card [data-materials] {margin-top:10px}
+.profile-name {display:block;max-width:min(26vw,220px);text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+.flashcard-face,.panel,.notice-card {overflow-wrap:anywhere}
+html[data-theme=dark] {
+  --line:#41516b;
+  --muted:#b5c5df;
+}
+html[data-theme=dark] :is(.stat,.level-card,.flashcard-face,.help-card,.empty,.vocab-mode,.chip:not(.selected),.auth-card) {
+  background:#1b2638;color:#eef4ff;border-color:#41516b;
+}
+html[data-theme=dark] :is(.stat-value,.brand-name,.nav-label,.text-button,.brand-sub,.help-card span,.field,.auth-copy,.profile-caption,.date-label,.vocab-attribution a,.vocab-pagination,.vocab-grid-pron,.part-of-speech,.flash-ipa,.flash-type,.flash-definition,.flip-hint,.profile-button>svg,.stat-label,.stat-value small,.level-card p,.activity-card p,.section-heading p,.vocab-attribution,.flash-topic,.xp-reward p,.slide-body) {color:#bfd0ea}
+html[data-theme=dark] :is(.chip.selected,.vocab-mode.active,.profile-menu button:hover) {background:#304a82;color:white;border-color:#7faaf9}
+html[data-theme=dark] :is(input,textarea)::placeholder {color:#a4b5d0}
+html[data-theme=dark] .lesson-progress {background:#3e4e67}
+html[data-theme=dark] .vocab-example {color:#162d55}
+html[data-theme=dark] .quiz-feedback.right {color:#82e6b7}
+html[data-theme=dark] .quiz-feedback.try-again {color:#ffca83}
+@media(max-height:760px) and (min-width:851px) {
+  .sidebar {padding-block:14px}
+  .sidebar .nav-group {margin-top:14px}
+  .sidebar .nav-item {padding-block:9px;min-height:39px}
+  .side-bottom {padding-top:12px}
+  .side-bottom .help-card {display:flex;align-items:center;gap:8px;padding:10px}
+  .side-bottom .help-card span:last-child {display:none}
+  .side-bottom .help-card :is(strong,.help-icon) {margin:0}
+  .modal.presenting {padding:20px 28px}
+}
+@media(max-width: 520px){
+  .profile-button>span:nth-child(2) {display:none}
+  .profile-button {gap:4px}
+  .crumb {min-width:0}
+  .crumb strong {overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  .class-intro p {text-wrap:balance}
+}

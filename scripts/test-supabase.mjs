@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
 import {supabaseApi} from '../supabase-backend.mjs';
+import {retiredLesson} from '../catalog.mjs';
+import {testCourseApi} from './test-course-api.mjs';
 const tables=Object.fromEntries(['profiles','sessions','attendance','completions','attempts','redemptions','lessons','tests','files','account_archive','reward_overrides','announcements','site_settings','student_academic'].map(x=>['ruby_'+x,[]]));
 const auth=[],objects=new Map(),realFetch=globalThis.fetch;
 const response=(v,status=200)=>new Response(v===null?null:JSON.stringify(v),{status,headers:{'content-type':'application/json'}});
@@ -58,6 +60,9 @@ async function call(path,data,cookie){
 try{
  const newStudent=await call('signup',{name:'New Student',username:'newstudent',password:'password123'});
  assert.equal(newStudent.status,201);assert.equal(newStudent.body.user.role,'student');assert.ok(newStudent.cookie);
+ tables.ruby_lessons.push({id:retiredLesson,title:'test',level:'primary',content:'{}'});
+ tables.ruby_files.push({id:crypto.randomUUID(),lesson_id:retiredLesson,title:'test.pdf'});
+ await testCourseApi(call, newStudent.cookie);
  const welcome=(await call('catalog?view=welcome')).body;
  assert.equal(welcome.levels.length,5);
  assert.deepEqual(Object.keys(welcome.settings),['schoolYears']);
@@ -77,9 +82,10 @@ try{
  const attemptId=crypto.randomUUID(),submission={level:'starters',answers:[1,0,0,1,1,0,2,1,0,0],attemptId};
  let a=await call('grade',submission,student.cookie);assert.equal(a.body.result.score,10);assert.equal(a.body.result.total,10);assert.equal(a.body.user.points,15);
  a=await call('grade',submission,student.cookie);assert.equal(a.body.user.attempts.length,1);assert.equal(a.body.user.points,15);
- const createdLesson=await call('lessons',{level:'starters',title:'Hello Lesson',slides:'',hasFiles:true},teacher.cookie);
+ const createdLesson=await call('lessons',{level:'starters',grade:'2',title:'Hello Lesson',slides:'',hasFiles:true},teacher.cookie);
  assert.equal(createdLesson.status,200);assert.ok(createdLesson.body.id);
  const lessonId=createdLesson.body.id;
+ assert.equal((await call('catalog')).body.lessons.find(l=>l.id===lessonId).grade,2);
  const form=new FormData();form.set('lessonId',lessonId);form.set('title','Lesson PDF');form.set('file',new Blob(['%PDF-test'],{type:'application/pdf'}),'lesson.pdf');
  assert.equal((await call('files',form,student.cookie)).status,403);
  assert.equal((await call('files',form,teacher.cookie)).status,200);assert.equal(objects.size,1);

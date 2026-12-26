@@ -1,5 +1,6 @@
 import {openListening} from './open-listening.mjs';
 import {generatedVocabulary} from './data/vocabulary.generated.mjs';
+import {courseLessons} from './curriculum.mjs';
 export {openListening};
 export const listeningTest={
  id:'open-listening',title:'Nghe hiểu · Bộ tổng hợp',level:'starters',
@@ -50,7 +51,20 @@ export const vocabulary = [
  makeVocabulary('v-pet-evidence','pet','evidence','/ˈevɪdəns/','noun','bằng chứng','Facts, objects or information that help show whether something is true.','The writer gives evidence to support the main idea.','Tác giả đưa ra bằng chứng để hỗ trợ ý chính.','Học tập','🔍','Evidence helps you decide if a claim is true.','proof'),
  makeVocabulary('v-pet-environment','pet','environment','/ɪnˈvaɪrənmənt/','noun','môi trường','The natural world, including the air, land, water, plants and animals.','We can help the environment by using less plastic.','Chúng ta có thể giúp môi trường bằng cách dùng ít nhựa hơn.','Thiên nhiên','🌍','Think of the air, land and living things around us.','nature')
 ];
-export const lessons = [];
+export const lessons = courseLessons;
+
+// Retire the original trial upload only. A new teacher lesson named "test" is unaffected.
+export const retiredLesson = 'b1e549a56f235c5fa55b791a1bddd321bc9fad3169a68779';
+
+export function lessonGrade(value) {
+ return /^[1-9]$/.test(String(value)) ? Number(value) : null;
+}
+
+export function validLessonAnswers(lesson, answers) {
+ const questions = JSON.parse(lesson.content).slides.at(-1).questions;
+ return Array.isArray(answers) && answers.length === questions.length &&
+   questions.every((question, index) => answers[index] === question.correct);
+}
 export const quizzes = {
  starters:[
   ['What colour is a banana?',['Blue','Yellow','Green'],1],['I ___ a student.',['am','is','are'],0],['How are you?',['I am fine.','My name is Ben.','It is red.'],0],['There ___ a cat under the chair.',['are','is','am'],1],['What is the plural of “box”?',['boxs','boxes','box'],1],['Choose the correct greeting.',['Good morning!','Good night!','Good bye!'],0],['My sister ___ eight years old.',['am','are','is'],2],['Which word is a fruit?',['Pencil','Apple','Window'],1],['We ___ football after school.',['play','plays','playing'],0],['Where is the book? It is ___ the desk.',['on','at','to'],0]
@@ -89,7 +103,12 @@ export function publicCatalog(custom=[],customVocabulary=[],hiddenVocabulary=[],
  for(const id of hiddenVocabulary)words.delete(id);
  const rewardMap=new Map(rewards.map(r=>[r.id,r]));
  for(const r of rewardOverrides){if(r.deleted||r.active===false)rewardMap.delete(r.id);else rewardMap.set(r.id,{...r,cost:Number(r.cost),active:true})}
- return {levels,programs,lessons:[...lessons,...custom],vocabulary:[...words.values()],rewards:[...rewardMap.values()],announcements:notices.filter(n=>n.active!==false),settings,rewardsSeed:rewards,examFormats,quizSizes:Object.fromEntries(Object.entries(quizzes).map(([k,v])=>[k,v.length]))};
+ const teacherLessons = custom.filter(l=>l.id!==retiredLesson).map(l=>{
+  let grade = null;
+  try {grade = lessonGrade(JSON.parse(l.content)?.grade)} catch {}
+  return {...l,grade};
+ });
+ return {levels,programs,lessons:[...teacherLessons,...lessons],vocabulary:[...words.values()],rewards:[...rewardMap.values()],announcements:notices.filter(n=>n.active!==false),settings,rewardsSeed:rewards,examFormats,quizSizes:Object.fromEntries(Object.entries(quizzes).map(([k,v])=>[k,v.length]))};
 }
 export function grade(level,answers) {
  const q=quizzes[level];

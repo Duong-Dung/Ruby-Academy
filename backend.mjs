@@ -1,4 +1,4 @@
-import {levels,programs,lessons,vocabulary,rewards,publicCatalog,publicQuiz,grade,listeningTest} from './catalog.mjs';
+import {levels,programs,lessons,retiredLesson,lessonGrade,validLessonAnswers,vocabulary,rewards,publicCatalog,publicQuiz,grade,listeningTest} from './catalog.mjs';
 const enc=new TextEncoder();
 const hex=b=>Array.from(new Uint8Array(b),v=>v.toString(16).padStart(2,'0')).join('');
 const random=()=>hex(crypto.getRandomValues(new Uint8Array(24)));
@@ -120,7 +120,7 @@ export async function api(request,env) {
     const settings=Object.fromEntries(settingsRows.map(s=>[s.key,s.value]));
     const catalog=publicCatalog(split.customLessons,split.customVocabulary,split.hiddenVocabulary,rewardOverrides.map(r=>({...r,deleted:!!r.deleted})),notices,settings);
     catalog.tests=[{id:listeningTest.id,title:listeningTest.title,level:listeningTest.level,size:listeningTest.items.length,audioCount:listeningTest.items.length,audioUrl:listeningTest.items[0]?.audioUrl},...(await all(db,'SELECT * FROM practice_tests ORDER BY rowid DESC')).map(t=>({id:t.id,title:t.title,level:t.level,size:JSON.parse(t.questions).length}))];
-    catalog.files=files;
+    catalog.files=files.filter(f=>f.lesson_id!==retiredLesson);
     return json({...catalog,storage:'d1',uploadsEnabled:!!env.FILES});
    }
    if(path==='/api/me') {
@@ -145,7 +145,7 @@ export async function api(request,env) {
    if(path.startsWith('/api/files/')) {
     requireUser(u);if(!env.FILES)fail('Kho lưu tệp chưa được bật trên máy chủ này.',503);
     const id=path.split('/').pop();
-    const f=await one(db,'SELECT * FROM lesson_files WHERE id=?',id);if(!f)fail('Không tìm thấy tệp.',404);
+    const f=await one(db,'SELECT * FROM lesson_files WHERE id=?',id);if(!f||f.lesson_id===retiredLesson)fail('Không tìm thấy tệp.',404);
     const bytes=await env.FILES.get(f.storage_path);if(!bytes)fail('Không tìm thấy tệp trên máy chủ.',404);
     const ext=f.storage_path.split('.').pop()||'bin';
     const baseName=f.title.replace(/[\r\n"\\]/g,' ').trim()||'tai-lieu';
@@ -172,6 +172,7 @@ export async function api(request,env) {
    const form=await request.formData(),file=form.get('file'),lessonId=String(form.get('lessonId')||'');
    if(!(file instanceof Blob)||file.size<1||file.size>26214400)fail('Chọn tệp tối đa 25 MB.');
    const {ext,mime}=resolveUploadType(file);
+   if(lessonId===retiredLesson)fail('Bài học đã được gỡ.');
    if(!lessons.some(l=>l.id===lessonId)&&!(await one(db,'SELECT id FROM lessons WHERE id=?',lessonId)))fail('Không tìm thấy bài học.');
    const title=textField(String(form.get('title')||file.name||'Tài liệu'),2,120,'Tên tệp');
    const id=crypto.randomUUID(),storagePath=id+'.'+ext;
@@ -254,8 +255,9 @@ export async function api(request,env) {
     await run(db,'INSERT INTO lessons(id,level,title,content) VALUES(?,?,?,?) ON CONFLICT(id) DO UPDATE SET level=excluded.level,title=excluded.title,content=excluded.content',id,level,word,JSON.stringify(content));return json({ok:true});
    }
    if(action==='file-delete'){const id=textField(b.id,1,100,'Tệp');const f=await one(db,'SELECT * FROM lesson_files WHERE id=?',id);if(!f)fail('Không tìm thấy tệp.',404);await run(db,'DELETE FROM lesson_files WHERE id=?',id);try{await env.FILES?.delete(f.storage_path)}catch{}return json({ok:true});}
+   if(['lesson-delete','lesson-save'].includes(action)&&(b.id===retiredLesson||lessons.some(l=>l.id===b.id)))fail('Bài học này không thể chỉnh sửa trực tiếp.');
    if(action==='lesson-delete'){const id=textField(b.id,1,100,'Bài giảng');const attached=await all(db,'SELECT id,storage_path FROM lesson_files WHERE lesson_id=?',id);await run(db,'DELETE FROM lesson_files WHERE lesson_id=?',id);await run(db,'DELETE FROM lessons WHERE id=?',id);for(const f of attached){try{await env.FILES?.delete(f.storage_path)}catch{}}return json({ok:true});}
-   if(action==='lesson-save') {const id=textField(b.id,1,100,'Bài giảng'),level=String(b.level||'');if(![...levels,...programs].some(x=>x.id===level))fail('Cấp độ không hợp lệ.');const existingFiles=await all(db,'SELECT id FROM lesson_files WHERE lesson_id=?',id);const slides=parseSlides(b.slides,Boolean(b.hasFiles)||existingFiles.length>0);await run(db,'UPDATE lessons SET level=?,title=?,content=? WHERE id=?',level,textField(b.title,2,100,'Tiêu đề'),JSON.stringify({type:'slides',slides}),id);return json({ok:true});}
+   if(action==='lesson-save') {const id=textField(b.id,1,100,'Bài giảng'),level=String(b.level||'');if(![...levels,...programs].some(x=>x.id===level))fail('Cấp độ không hợp lệ.');const existingFiles=await all(db,'SELECT id FROM lesson_files WHERE lesson_id=?',id);const slides=parseSlides(b.slides,Boolean(b.hasFiles)||existingFiles.length>0);await run(db,'UPDATE lessons SET level=?,title=?,content=? WHERE id=?',level,textField(b.title,2,100,'Tiêu đề'),JSON.stringify({type:'slides',grade:lessonGrade(b.grade),slides}),id);return json({ok:true});}
    if(action==='test-delete'){await run(db,'DELETE FROM practice_tests WHERE id=?',textField(b.id,1,100,'Đề'));return json({ok:true});}
    if(action==='test-save'){const id=textField(b.id,1,100,'Đề'),level=String(b.level||'');if(!levels.some(x=>x.id===level))fail('Cấp độ không hợp lệ.');await run(db,'UPDATE practice_tests SET title=?,level=?,questions=? WHERE id=?',textField(b.title,3,100,'Tên đề'),level,JSON.stringify(parseQuestions(b.questions)),id);return json({ok:true});}
    if(action==='reward-save'||action==='reward-delete'){const id=textField(b.id,2,80,'Mã quà');if(action==='reward-delete'){await run(db,'INSERT INTO reward_overrides(id,name,cost,icon,deleted) VALUES(?,?,? ,?,1) ON CONFLICT(id) DO UPDATE SET deleted=1',id,String(b.name||id),Math.max(1,Number(b.cost)||1),String(b.icon||'gift'));return json({ok:true})}const name=textField(b.name,2,100,'Tên quà'),cost=Number(b.cost),iconName=textField(b.icon||'gift',2,30,'Biểu tượng');if(!Number.isInteger(cost)||cost<1||cost>1000000)fail('Điểm đổi quà không hợp lệ.');await run(db,'INSERT INTO reward_overrides(id,name,cost,icon,deleted) VALUES(?,?,?,?,0) ON CONFLICT(id) DO UPDATE SET name=excluded.name,cost=excluded.cost,icon=excluded.icon,deleted=0',id,name,cost,iconName);return json({ok:true})}
@@ -289,7 +291,7 @@ export async function api(request,env) {
    requireUser(u,'teacher'); if(![...levels,...programs].some(x=>x.id===b.level))fail('Cấp độ không hợp lệ.');
    const slides=parseSlides(b.slides,Boolean(b.hasFiles));
    const id=random();
-   await run(db,'INSERT INTO lessons(id,level,title,content) VALUES(?,?,?,?)',id,b.level,textField(b.title,2,100,'Tiêu đề'),JSON.stringify({type:'slides',slides}));
+   await run(db,'INSERT INTO lessons(id,level,title,content) VALUES(?,?,?,?)',id,b.level,textField(b.title,2,100,'Tiêu đề'),JSON.stringify({type:'slides',grade:lessonGrade(b.grade),slides}));
    return json({ok:true,id});
   }
   if(path==='/api/vocabulary') {
@@ -322,10 +324,14 @@ export async function api(request,env) {
   } else if(path==='/api/complete' || path==='/api/grade') {
    let item,score;
    if(path==='/api/complete') {
-    const custom=await one(db,'SELECT id,content FROM lessons WHERE id=?',String(b.id));
-    let customIsLesson=false;
-    if(custom){try{const parsed=JSON.parse(custom.content);customIsLesson=parsed?.type!=='vocabulary'&&parsed?.type!=='vocabulary_deleted';}catch{customIsLesson=true;}}
-    if(!lessons.some(x=>x.id===b.id)&&!customIsLesson)fail('Không tìm thấy bài học.');
+    const builtIn=lessons.find(l=>l.id===b.id);
+    if(b.id===retiredLesson)fail('Bài học đã được gỡ.');
+    if(builtIn){
+     if(!validLessonAnswers(builtIn,b.answers))fail('Hãy trả lời đúng các câu hỏi cuối bài.');
+    }else{
+     const row=await one(db,'SELECT id,content FROM lessons WHERE id=?',String(b.id));
+     if(!row||!splitLearningContent([row]).customLessons.length)fail('Không tìm thấy bài học.');
+    }
     item='lesson:'+b.id;score=1;
    } else {
     let result;try{result=await gradeFor(db,b.level,b.answers);}catch(e){fail(e.message);}

@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { levels, publicCatalog } from '../catalog.mjs';
+import { levels, publicCatalog, lessons, retiredLesson, validLessonAnswers } from '../catalog.mjs';
 import { samples, searchKey, wordQuizData } from '../public/learning.js';
 
 assert.equal(searchKey('  Quyển SÁCH '), 'quyen sach');
@@ -13,6 +13,34 @@ for (const level of levels) {
 }
 
 const words = publicCatalog().vocabulary;
+assert.equal(lessons.length, 36);
+assert.equal(new Set(lessons.map(l => l.id)).size, lessons.length);
+for (let grade = 1; grade <= 9; grade++) {
+    const group = lessons.filter(l => l.grade === grade);
+    assert.deepEqual(group.map(l => l.unit), [1, 2, 3, 4]);
+    for (const lesson of group) {
+        assert.ok(levels.some(l => l.id === lesson.level));
+        assert.equal(new URL(lesson.resource.url).hostname, 'www.teachingenglish.org.uk');
+        const { slides } = JSON.parse(lesson.content);
+        assert.deepEqual(slides.map(s => s.type), ['intro','terms','model','dialogue','task','quiz']);
+        assert.equal(slides[1].terms.length, 3);
+        assert.ok(slides[1].terms.every(pair => pair.length === 2 && pair.every(Boolean)));
+        assert.ok(slides[2].translation && slides[2].model && slides[2].tip);
+        assert.equal(slides[3].lines.length, 2);
+        const questions = slides.at(-1).questions;
+        assert.equal(questions.length, 2);
+        for (const q of questions) {
+            assert.equal(new Set(q.options).size, 3);
+            assert.ok(q.question && q.explanation && q.options[q.correct]);
+        }
+        assert.ok(validLessonAnswers(lesson, questions.map(q => q.correct)));
+        assert.ok(!validLessonAnswers(lesson, questions.map(q => (q.correct + 1) % 3)));
+    }
+}
+const visible = publicCatalog([{id:retiredLesson,title:'test'},{id:'other',title:'test'}]).lessons;
+assert.ok(!visible.some(l => l.id === retiredLesson));
+assert.ok(visible.some(l => l.id === 'other'));
+console.log('PASS: 36 lessons, 216 slides, 72 quiz questions and targeted retirement');
 const quiz = wordQuizData(words, words);
 assert.equal(quiz.length, 10);
 assert.equal(new Set(quiz.map(item => item.word.word.toLowerCase())).size, 10);

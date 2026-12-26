@@ -7,6 +7,7 @@ export const assets = {
     '/hero.svg': ['hero.svg', 'image/svg+xml'],
     '/ruby-mark.svg': ['ruby-mark.svg', 'image/svg+xml'],
     '/ruby-london.webp': ['ruby-london.webp', 'image/webp'],
+    '/grades.webp': ['grades.webp', 'image/webp'],
     '/nunito-vi.woff2': ['nunito-vi.woff2', 'font/woff2'],
     '/nunito-latin.woff2': ['nunito-latin.woff2', 'font/woff2'],
     '/nunito-LICENSE.txt': ['nunito-LICENSE.txt', 'text/plain; charset=utf-8']

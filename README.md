@@ -14,6 +14,12 @@ Khi đặt `SUPABASE_URL`, ứng dụng dùng Supabase Auth, Postgres và Storag
 
 Cổng học tiếng Anh cho học sinh tiểu học và THCS. Gồm bài học theo cấp độ, thông tin kỳ thi Cambridge, câu hỏi luyện tập, điểm danh, điểm Ruby, đổi quà và trang quản lý giáo viên.
 
+## Bài giảng lớp 1 đến lớp 9
+
+Trong **Lớp học của tôi**, chọn **Tất cả các lớp** để chuyển khối. Bộ khởi đầu trong `curriculum.mjs` có 4 bài mỗi khối. Mỗi bài gồm 6 slide với từ vựng, mẫu câu, hội thoại, hoạt động nói và 2 câu ôn tập. Cấp độ Cambridge là gợi ý. Thiết bị cần có giọng đọc tiếng Anh để dùng chức năng nghe.
+
+Giáo viên có thể đính kèm tài liệu vào bài có sẵn hoặc tạo bài riêng và chọn khối. Khi sửa nội dung trong mã nguồn, giữ nguyên mã bài để bảo toàn liên kết với tài liệu và tiến độ. Không cần đổi cấu trúc cơ sở dữ liệu. Hằng số `retiredLesson` trong `catalog.mjs` ẩn bài thử cũ và tệp đi kèm theo đúng mã bài, dữ liệu gốc vẫn còn trong kho lưu trữ.
+
 ## Chạy trên máy
 
 Cần Node.js 22.13 trở lên (đã kiểm tra với Node.js 24).
