@@ -16,7 +16,32 @@ for (const level of levels) {
 
 const words = publicCatalog().vocabulary;
 assert.deepEqual(generatedVocabulary, JSON.parse(readFileSync(new URL('../data/vocabulary.json', import.meta.url),'utf8')));
+const normalizeSentence = s => s.toLowerCase().replace(/[^a-z]+/g, ' ').trim();
+for (const card of words) {
+    for (const key of ['word','type','meaningVi','exampleEn','exampleVi']) {
+        assert.ok(card[key]?.trim(), card.id + ' missing ' + key);
+    }
+    const key = normalizeSentence(card.word);
+    const forms = [key, key+'s', key+'es', key+'d', key+'ed', key+'ing'];
+    if (key.endsWith('e')) forms.push(key.slice(0,-1)+'ing');
+    if (key.endsWith('y')) forms.push(key.slice(0,-1)+'ies', key.slice(0,-1)+'ied');
+    const sentence = ' ' + normalizeSentence(card.exampleEn) + ' ';
+    assert.ok(forms.some(form => sentence.includes(' '+form+' ')), card.id + ' — ' + card.exampleEn);
+    assert.doesNotMatch(card.exampleEn, /^I (learned the word|know the number) /i);
+    assert.doesNotMatch(card.exampleVi, /^Hôm nay tôi đã học (được )?từ /i);
+}
+for (const card of generatedVocabulary) {
+    const c = card.exampleCredit;
+    assert.ok(c?.source, card.id);
+    if (c.source === 'Tatoeba') {
+        assert.ok(Number.isInteger(c.id) && c.author, card.id);
+        assert.ok(c.translation === 'local' || (Number.isInteger(c.viId) && c.viAuthor), card.id);
+    }
+}
+console.log('PASS: bilingual examples and headwords on ' + words.length + ' cards');
 for (const [word, type, meaning] of [
+    ['store','n.','cửa hàng'], ['battery','n.','pin'], ['pass','v.','thi đỗ, vượt qua'],
+    ['change','n.','tiền thừa, tiền trả lại'], ['fifth','num.','thứ năm'],
     ['disagree','v.','không đồng ý'], ['desert','n.','sa mạc'], ['park','n.','công viên'],
     ['screen','n.','màn hình'], ['nurse','n.','y tá'], ['pet','n.','thú cưng'],
     ['instrument','n.','nhạc cụ'], ['tent','n.','lều'], ['like','v.','thích'],
@@ -29,6 +54,8 @@ for (const [word, type, meaning] of [
     assert.equal(q.choices[q.correct], meaning, word);
 }
 assert.ok(words.find(x => x.word === 'disagree').exampleVi.includes('không đồng ý'));
+assert.match(words.find(x => x.word === 'July').exampleVi, /tháng bảy/i);
+assert.match(words.find(x => x.word === 'change').exampleVi, /tiền thừa/i);
 assert.ok(!words.find(x => x.word === 'date').exampleVi.includes('chà là'));
 assert.ok(!words.some(x => /^I learned the word .+ today\.$/.test(x.exampleEn)));
 assert.ok(!words.some(x => /^The word .+ is used in English\.$/.test(x.definitionEn)));

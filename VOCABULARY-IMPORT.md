@@ -2,6 +2,8 @@
 
 ## Refresh dictionary evidence for existing cards
 
+Run `python scripts/check_examples.py` to compare credited examples against public source files. It downloads missing files to the ignored `scripts/sources` directory. Use `--refresh` to fetch updated copies. The check covers Tatoeba sentence IDs, authors and direct translation links, EnglishCue examples by topic, Skypedia example IDs and Wiktionary pairs. It reports changes without overwriting reviewed wording. Locally translated or edited Vietnamese text still requires editorial review. Existing catalog examples are counted separately.
+
 Use Python 3.10+ and the standard library. Run `npm run vocabulary:review -- --refresh` to download Skypedia and Wiktionary data, check the selected senses and generate `scripts/sources/sense-review.csv` locally. Run without `--refresh` to reuse the download cache. There are no LLM calls. The script fetches public dictionary terms only. Raw sources, including the Kaikki extracts, stay out of Git.
 
 Review each ambiguous case against the English definition, example and part of speech. The report lists dictionary candidates matching the part of speech. A match alone does not prove the intended meaning. Avoid automatically selecting the first gloss. Update the approved card in `data/vocabulary.json` and retain its ID, source, license and entry URL. The optional `translationEntry` records a direct translation lookup, including spelling variants and synonyms. `omitExample` and `omitDefinition` suppress unrelated material until it can be replaced. Run `npm run vocabulary:review -- --export` to validate sources and write the web module, then `npm test`. A missing selection requires review before export.

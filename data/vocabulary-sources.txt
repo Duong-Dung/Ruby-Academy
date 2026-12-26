@@ -1,4 +1,5 @@
 Sources used by scripts/fetch_vocab.py
+- Example sources and translation credits are documented in data/vocabulary-attribution.txt. scripts/check_examples.py checks the selected sentences against EnglishCue, Tatoeba, Skypedia and Vietnamese Wiktionary.
 - Cambridge YLE CSV: https://raw.githubusercontent.com/ozbonus/yle-vocabulary-dataset/main/yle-vocabulary-dataset.csv (repository marks it CC BY-SA 4.0).
 - Cambridge official 2025 word-list PDF: https://www.cambridgeenglish.org/images/506166-starters-movers-flyers-word-list-2025.pdf.
 - Latest Cambridge test vocabulary repository: https://github.com/ozbonus/cambridge-english-test-vocabulary
